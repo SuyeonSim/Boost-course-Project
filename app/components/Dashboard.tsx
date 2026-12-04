@@ -20,15 +20,23 @@ function GradeBadge({ grade }: { grade: Grade }) {
   return <span className={`badge grade-${grade}`}>{grade}</span>;
 }
 
-function ScoreBar({ score }: { score: number }) {
+function ScoreBar({ score, coverage }: { score: number; coverage?: number | null }) {
   return (
-    <div className="score">
-      <div className="bar" aria-hidden>
-        <div className="fill" style={{ width: `${Math.max(0, Math.min(100, score))}%` }} />
+    <div>
+      <div className="score">
+        <div className="bar" aria-hidden>
+          <div className="fill" style={{ width: `${Math.max(0, Math.min(100, score))}%` }} />
+        </div>
+        <span className="num">{score.toFixed(1)}</span>
       </div>
-      <span className="num">{score.toFixed(1)}</span>
+      {coverage != null && <div className="cov">키워드 일치 {coverage}%</div>}
     </div>
   );
+}
+
+function SourceTag({ source }: { source?: string }) {
+  if (!source || !/미확인|외부/.test(source)) return null;
+  return <span className="tag">{/미확인/.test(source) ? "본문 미확인" : "외부 정보 기준"}</span>;
 }
 
 function StatusSelect({ value, onChange }: { value: Status; onChange: (s: Status) => void }) {
@@ -236,8 +244,9 @@ export default function Dashboard() {
                     <td>
                       <div className="company">{j.company}</div>
                       <div className="title">{j.title}</div>
+                      <SourceTag source={j.jd_source} />
                     </td>
-                    <td><ScoreBar score={j.score} /></td>
+                    <td><ScoreBar score={j.score} coverage={j.keyword_coverage} /></td>
                     <td className="muted">{j.reason}</td>
                     <td className="muted">{j.missing_keywords}</td>
                     <td><StatusSelect value={statuses[id] ?? "미지원"} onChange={(s) => updateStatus(id, s)} /></td>
@@ -261,9 +270,10 @@ export default function Dashboard() {
                   <div className="card-titles">
                     <div className="company">{j.company}</div>
                     <div className="title">{j.title}</div>
+                    <SourceTag source={j.jd_source} />
                   </div>
                 </div>
-                <ScoreBar score={j.score} />
+                <ScoreBar score={j.score} coverage={j.keyword_coverage} />
                 <dl>
                   <dt>매칭 이유</dt>
                   <dd>{j.reason}</dd>

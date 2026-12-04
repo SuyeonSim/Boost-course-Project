@@ -146,3 +146,5 @@ dd { margin: 0 0 6px; color: var(--muted); font-size: 13px; }
   .stat:nth-child(5) { border-left: 0; }
   .stat:nth-child(n + 5) { border-top: 1px solid var(--border); }
 }
+.cov { font-size: 12px; color: var(--faint); margin-top: 4px; white-space: nowrap; }
+.tag { display: inline-block; font-size: 11px; color: #b4441b; border: 1px solid currentColor; border-radius: 4px; padding: 0 5px; margin-top: 6px; white-space: nowrap; }

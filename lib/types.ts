@@ -8,6 +8,11 @@ export interface Job {
   grade: Grade;
   reason: string;
   missing_keywords: string;
+  /** career-ops keyword-match coverage (%), null when the JD body could not be scored */
+  keyword_coverage?: number | null;
+  /** where the JD came from: 본문, 본문(이미지), 외부검색, 이미지-미확인 */
+  jd_source?: string;
+  breakdown?: Record<string, number>;
 }
 
 export const STATUSES = ["미지원", "지원", "서류통과", "불합격"] as const;
