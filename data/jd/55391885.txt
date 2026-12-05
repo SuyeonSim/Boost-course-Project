@@ -1,0 +1,28 @@
+채용공고 상세 
+ What we do 
+ 전략 & 디자인 : 경험 디자인, 디지털 혁신 및 비즈니스 전환 전략 수립 
+ 디지털 마케팅 & 이커머스 : 플랫폼 구축·운영 및 글로벌 확산 관리 
+ 엔터프라이즈 기술 (Tech) : AI 솔루션 도입, CX 기술 통합 및 데이터 분석 
+ 디지털 운영 (Operations) : 마케팅 캠페인, 고객 서비스 및 세일즈 최적화 
+ CONCENTRIX Korea 
+ https://kr.concentrix.com 
+ CONCENTRIX Global 
+ https://www.concentrix.com 
+ 데이터 분석가 
+ - GA4 등 고객 행동 데이터 기반 Funnel/Conversion/Retention 분석
+- 고객 행동과 캠페인·콘텐츠·상품·매출 성과 통합 분석
+- 고객 Segment/Cohort 및 성과 Driver 분석
+- 데이터 기반 마케팅 기회 발굴 및 의사결정 지원
+- 분석 자동화 및 AI 기반 데이터 분석 환경 구축
+- 향후 ML/DL 기반 고객 행동·매출 예측 및 추천 모델 개발
+ - SQL/Python 기반 데이터 분석 역량
+ - GA4 등 고객 행동 데이터 분석 경험
+ - 통계 및 데이터 분석에 대한 기본 이해
+ - 분석 결과를 실제 비즈니스/마케팅 Action으로 연결하는 역량
+ - Vibe Coding 필수 : AI Coding 도구를 활용해 분석·자동화·프로토타입을 직접 구현할 수 있는 역량
+ - BigQuery, CRM/CDP 등 데이터 분석 경험
+ - 머신러닝/딥러닝 모델 개발 경험
+ - 시계열 Forecasting 및 고객 행동 Sequence Modeling 경험
+ - 추천/예측/Next Best Action 모델 경험
+ - LLM/Agent를 데이터 분석 업무에 활용한 경험 
+ 면접시 업무에 AI를 활용한 사례와 활용 역량에 대한 설명 시간이 주어집니다.

@@ -3,3 +3,5 @@ node_modules/
 next-env.d.ts
 *.tsbuildinfo
 data/status.json.tmp
+data/cv.md
+artifact/job-dashboard.html

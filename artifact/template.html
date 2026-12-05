@@ -80,6 +80,60 @@ a.ln:hover{text-decoration:underline}
 .cf{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto}
 .empty{color:var(--muted);text-align:center;padding:48px 0}
 .note{margin-top:28px;font-size:13px;color:var(--faint)}
+.acts{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.deep{height:32px;padding:0 10px;border:1px solid var(--acc);border-radius:6px;background:var(--bg);color:var(--acc-ink);font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
+.deep:hover{background:var(--acc-soft)}
+.deep.has{background:var(--acc);color:#fff}
+.cf .acts{flex-direction:row;align-items:center}
+.ov{position:fixed;inset:0;background:color-mix(in srgb,var(--ink) 35%,transparent);display:none;z-index:20}
+.ov.on{display:block}
+.dr{position:fixed;top:0;right:0;bottom:0;width:min(820px,100%);background:var(--bg);border-left:1px solid var(--line);overflow-y:auto;z-index:21;transform:translateX(100%);visibility:hidden}
+.dr.on{transform:none;visibility:visible}
+@media(prefers-reduced-motion:no-preference){.dr{transition:transform .25s ease,visibility .25s}}
+.drh{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:14px max(3vw,16px);display:flex;gap:12px;align-items:flex-start;justify-content:space-between;z-index:1}
+.drh h2{margin:0;font-size:20px;line-height:1.25;letter-spacing:-.01em}
+.drh .ti{font-size:14px}
+.drb{padding:20px max(3vw,16px) 56px}
+.btns{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.btn{height:36px;padding:0 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);cursor:pointer;font-size:14px;white-space:nowrap}
+.btn:hover{background:var(--panel)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.rp h3{font-size:17px;margin:28px 0 10px;letter-spacing:-.01em}
+.rp h3:first-child{margin-top:0}
+.rp p,.rp li{font-size:15px}
+.rp ul{margin:0;padding-left:18px}
+.rp li{margin:3px 0}
+.vd{border:1px solid var(--line);border-radius:10px;padding:16px;display:grid;gap:8px}
+.vd .dec{display:inline-block;font-weight:700;font-size:15px;padding:2px 10px;border-radius:5px;background:var(--acc);color:#fff;justify-self:start}
+.vd .dec.mid{background:var(--acc-soft);color:var(--acc-ink)}
+.vd .dec.low{background:var(--d);color:var(--d-ink)}
+.kv{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 14px;font-size:14px;margin-top:4px}
+.kv dt{color:var(--faint)}
+.kv dd{margin:0}
+.axes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}
+.ax{border:1px solid var(--line);border-radius:8px;padding:12px}
+.ax b{display:block;font-size:14px;margin-bottom:4px}
+.ax li{font-size:14px;color:var(--muted)}
+.rt td,.rt th{font-size:14px;padding:9px 10px}
+.m{font-weight:600;white-space:nowrap}
+.m.strong{color:var(--acc-ink)}.m.partial{color:var(--c-ink)}.m.missing{color:var(--warn)}
+.imp{font-size:12px;color:var(--faint);white-space:nowrap}
+.ed{border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-bottom:8px}
+.ed .sec{font-size:13px;color:var(--faint)}
+.ed .cur{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--faint);font-size:14px;margin:6px 0 2px}
+.ed .new{font-weight:500;margin:2px 0 6px}
+.ed .why{font-size:14px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+.star{border-top:1px solid var(--line);padding:12px 0}
+.star dl{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:3px 8px;margin:6px 0 0;font-size:14px}
+.star dt{color:var(--faint);font-weight:600}
+.star dd{margin:0}
+.src a{color:var(--acc-ink);word-break:break-all}
+.meta{font-size:13px;color:var(--faint);margin-top:28px}
+.gen{display:grid;gap:12px;justify-items:start;padding:24px 0}
+.gen .prog{font-size:14px;color:var(--muted)}
+.gen .err{color:var(--warn);font-size:14px}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding:12px 4px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:4px 10px}.stack td.lnk{padding-top:8px}.stat .v{font-size:20px}}
 @media(prefers-reduced-motion:no-preference){.bar i{transition:width .4s ease}}
 </style>
@@ -117,6 +171,22 @@ a.ln:hover{text-decoration:underline}
   <p class="note" id="note"></p>
 </main>
 
+<div class="ov" id="ov"></div>
+<aside class="dr" id="dr" role="dialog" aria-modal="true" aria-labelledby="drt">
+  <div class="drh">
+    <div>
+      <h2 id="drt">심층조사</h2>
+      <div class="ti" id="drs"></div>
+    </div>
+    <div class="btns">
+      <button class="btn" id="dcopy">마크다운 복사</button>
+      <button class="btn" id="dregen">다시 분석</button>
+      <button class="btn" id="dclose" aria-label="닫기">닫기</button>
+    </div>
+  </div>
+  <div class="drb" id="drb"></div>
+</aside>
+
 <script id="jobdata" type="application/json">__DATA__</script>
 <script>
 {
@@ -137,6 +207,10 @@ a.ln:hover{text-decoration:underline}
 
   const jobs = DATA.jobs || [];
   const statuses = { ...ls.get("status", {}), ...(DATA.statuses || {}) };
+  const reports = { ...ls.get("reports", {}), ...(DATA.reports || {}) };
+  const research = DATA.research || {};
+  const jdText = DATA.jd || {};
+  const deepBtn = (id) => `<button class="deep${reports[id] ? " has" : ""}" data-deep="${esc(id)}">${reports[id] ? "보고서 보기" : "심층조사"}</button>`;
   const ui = { q: "", sort: "score", view: "table", grades: [...GRADES], ...ls.get("ui", {}) };
 
   let art = null;
@@ -204,15 +278,15 @@ a.ln:hover{text-decoration:underline}
     $("vc").setAttribute("aria-pressed", ui.view === "card");
     if (!list.length) { $("list").innerHTML = `<p class="empty">조건에 맞는 공고가 없어요.</p>`; return; }
     if (ui.view === "table") {
-      $("list").innerHTML = `<div class="tw"><table class="stack"><thead><tr><th>등급</th><th>회사 · 직무</th><th style="width:150px">점수</th><th>매칭 이유</th><th>부족 키워드</th><th>상태</th><th></th></tr></thead><tbody>${list.map((j) => {
+      $("list").innerHTML = `<div class="tw"><table class="stack"><thead><tr><th>등급</th><th>회사 · 직무</th><th style="width:150px">점수</th><th>매칭 이유</th><th>부족 키워드</th><th>상태</th><th style="width:120px"></th></tr></thead><tbody>${list.map((j) => {
         const id = idOf(j);
-        return `<tr><td><span class="g g${esc(j.grade)}">${esc(j.grade)}</span></td><td><div class="co">${esc(j.company)}</div><div class="ti">${esc(j.title)}</div>${srcTag(j)}</td><td>${scoreCell(j)}</td><td class="mu">${esc(j.reason)}</td><td class="mu">${esc(j.missing_keywords)}</td><td>${statusSel(id)}</td><td class="lnk"><a class="ln" href="${esc(safeUrl(j.url))}" target="_blank" rel="noreferrer">원본 ↗</a></td></tr>`;
+        return `<tr><td><span class="g g${esc(j.grade)}">${esc(j.grade)}</span></td><td><div class="co">${esc(j.company)}</div><div class="ti">${esc(j.title)}</div>${srcTag(j)}</td><td>${scoreCell(j)}</td><td class="mu">${esc(j.reason)}</td><td class="mu">${esc(j.missing_keywords)}</td><td>${statusSel(id)}</td><td class="lnk"><div class="acts">${deepBtn(id)}<a class="ln" href="${esc(safeUrl(j.url))}" target="_blank" rel="noreferrer">원본 ↗</a></div></td></tr>`;
       }).join("")}</tbody></table></div>`;
     } else {
       $("list").innerHTML = `<div class="cards">${list.map((j) => {
         const id = idOf(j);
         const bd = j.breakdown ? `<div class="bd">${Object.entries(j.breakdown).map(([k, v]) => `<span><b>${esc(v)}</b>${esc(k.replace("적합도", "").replace("스택", ""))}</span>`).join("")}</div>` : "";
-        return `<article class="card"><div class="ch"><span class="g g${esc(j.grade)}">${esc(j.grade)}</span><div><div class="co">${esc(j.company)}</div><div class="ti">${esc(j.title)}</div>${srcTag(j)}</div></div>${scoreCell(j)}${bd}<dl><dt>매칭 이유</dt><dd>${esc(j.reason)}</dd><dt>부족 키워드</dt><dd>${esc(j.missing_keywords)}</dd></dl><div class="cf">${statusSel(id)}<a class="ln" href="${esc(safeUrl(j.url))}" target="_blank" rel="noreferrer">원본 공고 ↗</a></div></article>`;
+        return `<article class="card"><div class="ch"><span class="g g${esc(j.grade)}">${esc(j.grade)}</span><div><div class="co">${esc(j.company)}</div><div class="ti">${esc(j.title)}</div>${srcTag(j)}</div></div>${scoreCell(j)}${bd}<dl><dt>매칭 이유</dt><dd>${esc(j.reason)}</dd><dt>부족 키워드</dt><dd>${esc(j.missing_keywords)}</dd></dl><div class="cf">${statusSel(id)}<div class="acts">${deepBtn(id)}<a class="ln" href="${esc(safeUrl(j.url))}" target="_blank" rel="noreferrer">원본 ↗</a></div></div></article>`;
       }).join("")}</div>`;
     }
   }
@@ -221,11 +295,12 @@ a.ln:hover{text-decoration:underline}
   let timer = null;
   function persist() {
     ls.set("status", statuses);
+    ls.set("reports", reports);
     if (!art) { say("이 브라우저에만 저장됨"); return; }
     say("저장 중…");
     clearTimeout(timer);
     timer = setTimeout(async () => {
-      const block = JSON.stringify({ ...DATA, statuses }).replace(/</g, "\\u003c");
+      const block = JSON.stringify({ ...DATA, statuses, reports }).replace(/</g, "\\u003c");
       const open = '<script id="jobdata" type="application/json">';
       const s = SRC.indexOf(open), e = SRC.indexOf("</" + "script>", s);
       if (s < 0 || e < 0) { say("저장 실패 · 브라우저에만 저장됨", true); return; }
@@ -253,6 +328,10 @@ a.ln:hover{text-decoration:underline}
     ui.grades = ui.grades.includes(g) ? ui.grades.filter((x) => x !== g) : [...ui.grades, g];
     saveUi(); renderGradeButtons(); renderList();
   });
+  $("list").addEventListener("click", (e) => {
+    const b = e.target.closest("button.deep");
+    if (b) openDeep(b.dataset.deep);
+  });
   $("list").addEventListener("change", (e) => {
     const sel = e.target.closest("select.st");
     if (!sel) return;
@@ -262,10 +341,172 @@ a.ln:hover{text-decoration:underline}
     persist();
   });
 
+  // ---------- 심층조사 (career-ops deep + gonggo A-H, custom report) ----------
+  let sample = null;
+  let current = null;
+  let busy = null;
+  const dr = $("dr"), ov = $("ov"), body = $("drb");
+  const jobById = (id) => jobs.find((j) => idOf(j) === id);
+  const L = (arr) => (Array.isArray(arr) ? arr : []);
+  const decCls = (d) => (/지원/.test(d) && !/건너/.test(d) ? "" : /검토|조사/.test(d) ? "mid" : "low");
+  const MATCH = { strong: "충족", partial: "일부", missing: "부족" };
+  const IMP = { critical: "필수", high: "중요", meaningful: "우대" };
+
+  function openDeep(id) {
+    const j = jobById(id);
+    if (!j) return;
+    current = id;
+    $("drt").textContent = j.company;
+    $("drs").textContent = `${j.title} · ${j.grade}등급 ${j.score}점`;
+    if (location.hash !== "#deep-" + id) history.replaceState(null, "", "#deep-" + id);
+    try { sessionStorage.setItem(LS + ":open", id); } catch {}
+    renderDeep();
+    ov.classList.add("on"); dr.classList.add("on");
+    $("dclose").focus();
+  }
+  function closeDeep() {
+    if (busy) busy.abort();
+    current = null;
+    ov.classList.remove("on"); dr.classList.remove("on");
+    history.replaceState(null, "", location.pathname + location.search);
+    try { sessionStorage.removeItem(LS + ":open"); } catch {}
+  }
+  function renderDeep() {
+    const r = reports[current];
+    $("dcopy").hidden = !r;
+    $("dregen").hidden = !r;
+    if (r) { body.innerHTML = reportHtml(jobById(current), r); return; }
+    const hasRes = !!research[current];
+    body.innerHTML = `<div class="gen"><p>이 공고는 아직 심층조사 보고서가 없어요. 공고 본문과 이력서를 career-ops 방식으로 분석해 공고·회사 분석과 이력서 수정 인사이트를 만들어요.</p><p class="prog">${hasRes ? "미리 조사한 회사 정보도 함께 반영해요." : "웹 조사 자료가 없어 회사 정보는 공고 본문 기준이에요(확인 필요 표시)."} 1~2분 걸릴 수 있어요.</p><button class="btn pri" id="dgo">심층조사 시작</button><p class="err" id="derr" role="alert"></p></div>`;
+    $("dgo").addEventListener("click", generate);
+  }
+
+  function reportHtml(j, r) {
+    const li = (a) => `<ul>${L(a).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
+    const role = r.role || {};
+    return `<div class="rp">
+      <div class="vd"><span class="dec ${decCls(r.verdict?.decision || "")}">${esc(r.verdict?.decision || "판단 보류")}</span><div>${esc(r.verdict?.reason || "")}</div><div class="mu">${esc(r.tldr || "")}</div>
+        <dl class="kv"><dt>직무 유형</dt><dd>${esc(role.archetype)}</dd><dt>역할</dt><dd>${esc(role.function)}</dd><dt>레벨</dt><dd>${esc(role.seniority)}</dd><dt>근무</dt><dd>${esc(role.work)}</dd><dt>보상</dt><dd>${esc(role.comp)}</dd></dl></div>
+      <h3>회사 심층 분석</h3><div class="axes">${L(r.company).map((a) => `<div class="ax"><b>${esc(a.axis)}</b>${li(a.points)}</div>`).join("")}</div>
+      <h3>공고 요건 ↔ 내 이력서</h3><div class="tw"><table class="rt stack"><thead><tr><th>요건</th><th>중요도</th><th>매칭</th><th>근거 / 부족한 점</th></tr></thead><tbody>${L(r.match).map((m) => `<tr><td>${esc(m.requirement)}</td><td><span class="imp">${esc(IMP[m.importance] || m.importance)}</span></td><td><span class="m ${esc(m.match)}">${esc(MATCH[m.match] || m.match)}</span></td><td class="mu">${esc(m.evidence)}</td></tr>`).join("")}</tbody></table></div>
+      <h3>보완 전략</h3>${L(r.gaps).map((g) => `<div class="ed"><div class="sec">${g.blocker ? "지원 요건 미달 위험" : "보완 가능"}</div><div class="new">${esc(g.gap)}</div><div class="why">${esc(g.mitigation)}</div></div>`).join("")}
+      <h3>이력서 수정 인사이트</h3>${L(r.resume_edits).map((e, i) => `<div class="ed"><div class="sec">${i + 1}. ${esc(e.section)}</div><div class="cur">${esc(e.current)}</div><div class="new">→ ${esc(e.proposed)}</div><div class="why">${esc(e.why)}</div></div>`).join("")}
+      ${L(r.keywords_to_add).length ? `<h3>이력서에 드러낼 키워드</h3><div class="chips">${L(r.keywords_to_add).map((k) => `<span class="chip">${esc(k)}</span>`).join("")}</div>` : ""}
+      <h3>면접 스토리 (STAR+R)</h3>${L(r.stories).map((t) => `<div class="star"><b>${esc(t.title)}</b> <span class="imp">· ${esc(t.requirement)}</span><dl><dt>S</dt><dd>${esc(t.s)}</dd><dt>T</dt><dd>${esc(t.t)}</dd><dt>A</dt><dd>${esc(t.a)}</dd><dt>R</dt><dd>${esc(t.r)}</dd><dt>+R</dt><dd>${esc(t.reflection)}</dd></dl></div>`).join("")}
+      <h3>예상 질문과 답변 전략</h3>${L(r.interview_questions).map((q) => `<div class="ed"><div class="new">${esc(q.q)}</div><div class="why">${esc(q.strategy)}</div></div>`).join("")}
+      <h3>공고 신뢰도 · ${esc(r.legitimacy?.assessment || "")}</h3>${li(r.legitimacy?.notes)}
+      <h3>면접에서 물어볼 것</h3>${li(r.questions_to_ask)}
+      ${L(r.sources).length ? `<h3>출처</h3><ul class="src">${L(r.sources).map((x) => `<li><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noreferrer">${esc(x.label || x.url)}</a></li>`).join("")}</ul>` : ""}
+      <p class="meta">${esc(r.generated || "")} · ${esc(r.by || "")} · 근거는 이력서·경력기술서와 공고 본문뿐이며, 없는 경력은 만들지 않았어요.</p></div>`;
+  }
+
+  function toMarkdown(j, r) {
+    const out = [`# 심층조사: ${j.company} — ${j.title}`, "", `**${r.verdict?.decision || ""}** ${r.verdict?.reason || ""}`, "", r.tldr || "", "", "## 회사 심층 분석"];
+    L(r.company).forEach((a) => { out.push(`### ${a.axis}`); L(a.points).forEach((p) => out.push(`- ${p}`)); });
+    out.push("", "## 공고 요건 ↔ 내 이력서", "| 요건 | 중요도 | 매칭 | 근거 |", "|---|---|---|---|");
+    L(r.match).forEach((m) => out.push(`| ${m.requirement} | ${IMP[m.importance] || m.importance} | ${MATCH[m.match] || m.match} | ${m.evidence} |`));
+    out.push("", "## 보완 전략"); L(r.gaps).forEach((g) => out.push(`- **${g.gap}**: ${g.mitigation}`));
+    out.push("", "## 이력서 수정 인사이트"); L(r.resume_edits).forEach((e, i) => out.push(`${i + 1}. **${e.section}**`, `   - 현재: ${e.current}`, `   - 제안: ${e.proposed}`, `   - 이유: ${e.why}`));
+    out.push("", "## 면접 스토리"); L(r.stories).forEach((t) => out.push(`### ${t.title}`, `- S: ${t.s}`, `- T: ${t.t}`, `- A: ${t.a}`, `- R: ${t.r}`, `- Reflection: ${t.reflection}`));
+    out.push("", "## 예상 질문"); L(r.interview_questions).forEach((q) => out.push(`- **${q.q}** — ${q.strategy}`));
+    out.push("", `## 공고 신뢰도: ${r.legitimacy?.assessment || ""}`); L(r.legitimacy?.notes).forEach((n) => out.push(`- ${n}`));
+    out.push("", "## 면접에서 물어볼 것"); L(r.questions_to_ask).forEach((q) => out.push(`- ${q}`));
+    if (L(r.sources).length) { out.push("", "## 출처"); L(r.sources).forEach((x) => out.push(`- [${x.label}](${x.url})`)); }
+    return out.join("\n");
+  }
+
+  function buildPrompt(j) {
+    const id = idOf(j);
+    const res = research[id];
+    return `너는 한국 채용 시장에 밝은 커리어 코치이자 데이터 분석 채용 담당자야. 오픈소스 career-ops의 평가 방식(deep 모드의 회사 6개 축 + gonggo 모드의 A-H 블록)으로, 아래 공고 하나를 심층 분석하고 이력서 수정 인사이트를 만들어.
+
+반드시 지킬 규칙:
+1. 두 단계로 생각해: 먼저 공고 본문만 보고 요건과 중요도(critical=공고에 필수로 명시, high=업무 구조상 핵심, meaningful=우대/추론)를 정하고, 그다음에 이력서를 읽고 매칭을 채워. 이력서를 본 뒤 중요도를 바꾸지 마.
+2. 매칭 근거는 아래 이력서에 있는 사실만. 이력서에 없는 경력·수치·툴은 절대 만들지 마. 없으면 missing.
+3. 이력서 수정 제안은 '있는 경험을 공고 언어로 다시 쓰기'만 허용. 키워드는 재구성할 뿐 지어내지 않아.
+4. 회사 정보는 '회사 조사 자료'와 공고 본문에 있는 것만 사실로 쓰고, 일반적 추론은 끝에 '(추론)'이라고 붙이고, 모르는 것은 '확인 필요'라고 써.
+5. 모든 문장은 한국어, 짧고 구체적으로. 지원자는 CRM·그로스 마케터(약 2년 9개월)로 데이터 분석가 전환을 노리고 있어.
+
+출력: 아래 형식의 JSON 객체 하나만. 설명이나 코드펜스 없이.
+{"verdict":{"decision":"지원|검토|먼저 조사|건너뛰기","reason":"한 문장"},"tldr":"2~3문장","role":{"archetype":"","function":"","seniority":"","work":"","comp":""},"company":[{"axis":"사업·제품|최근 동향|데이터·조직 문화|예상 과제|경쟁·차별점","points":["..."]}],"match":[{"requirement":"","importance":"critical|high|meaningful","match":"strong|partial|missing","evidence":""}],"gaps":[{"gap":"","blocker":false,"mitigation":""}],"resume_edits":[{"section":"","current":"이력서의 현재 문장","proposed":"수정 문장","why":""}],"keywords_to_add":[""],"stories":[{"requirement":"","title":"","s":"","t":"","a":"","r":"","reflection":""}],"interview_questions":[{"q":"","strategy":""}],"legitimacy":{"assessment":"High Confidence|Proceed with Caution|Suspicious","notes":[""]},"questions_to_ask":[""]}
+개수: company 5개 축, match 6~12행(critical·high는 모두), gaps 2~4, resume_edits 정확히 5, stories 3~4, interview_questions 3~4, questions_to_ask 3~5.
+
+[공고 메타]
+회사: ${j.company}
+직무: ${j.title}
+대시보드 점수: ${j.score}점(${j.grade}) / 항목별 ${JSON.stringify(j.breakdown || {})}
+매칭 이유(1차 평가): ${j.reason}
+부족 키워드(1차 평가): ${j.missing_keywords}
+career-ops 키워드 일치율: ${j.keyword_coverage == null ? "측정 불가" : j.keyword_coverage + "%"}
+
+[공고 본문]
+${jdText[id] || "(본문을 가져오지 못함 — 제목과 메타만으로 분석하고, 불확실하다고 명시)"}
+
+[회사 조사 자료]
+${res ? L(res.facts).map((f) => "- " + f).join("\n") : "(없음 — 회사 정보는 공고 본문 기준으로만)"}
+
+[지원자 이력서]
+${DATA.cv || "(이력서 없음)"}`;
+  }
+
+  function parseJson(t) {
+    const s = t.indexOf("{"), e = t.lastIndexOf("}");
+    if (s < 0 || e <= s) throw new Error("JSON을 찾지 못했어요");
+    return JSON.parse(t.slice(s, e + 1));
+  }
+
+  async function generate() {
+    const id = current, j = jobById(id);
+    if (!sample) { $("derr").textContent = "이 화면에서는 Claude 분석을 쓸 수 없어요. claude.ai에서 아티팩트를 열어 주세요."; return; }
+    const go = $("dgo");
+    go.disabled = true; go.textContent = "분석 중…";
+    const prog = body.querySelector(".prog");
+    busy = new AbortController();
+    try {
+      const out = await sample(buildPrompt(j), {
+        modelTier: "complex",
+        signal: busy.signal,
+        onText: ({ text }) => { if (prog) prog.textContent = `보고서 작성 중… ${text.length.toLocaleString()}자`; },
+      });
+      const r = parseJson(out.text);
+      const res = research[id];
+      r.sources = [{ label: "사람인 공고 원문", url: j.url }, ...L(res?.sources)];
+      r.generated = new Date().toLocaleDateString("sv-SE");
+      r.by = res ? "대시보드 Claude 분석 (사전 웹 조사 반영)" : "대시보드 Claude 분석 (공고 본문 기준)";
+      reports[id] = r;
+      if (current === id) renderDeep();
+      renderList();
+      persist();
+    } catch (err) {
+      const code = String(err?.code || err?.message || err);
+      if (current !== id) return;
+      go.disabled = false; go.textContent = "다시 시도";
+      $("derr").textContent = /not_granted/.test(code) ? "Claude 분석 권한이 허용되지 않았어요." : /rate_limited/.test(code) ? "요청이 많아요. 잠시 뒤에 다시 시도해 주세요." : /abort/i.test(code) ? "" : "분석에 실패했어요. 다시 시도해 주세요.";
+    } finally { busy = null; }
+  }
+
+  $("dclose").addEventListener("click", closeDeep);
+  ov.addEventListener("click", closeDeep);
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && current) closeDeep(); });
+  $("dregen").addEventListener("click", () => { if (!current) return; delete reports[current]; renderDeep(); renderList(); });
+  $("dcopy").addEventListener("click", async () => {
+    const j = jobById(current), r = reports[current];
+    if (!j || !r) return;
+    try { await navigator.clipboard.writeText(toMarkdown(j, r)); $("dcopy").textContent = "복사됨"; }
+    catch { $("dcopy").textContent = "복사 실패"; }
+    setTimeout(() => { $("dcopy").textContent = "마크다운 복사"; }, 1500);
+  });
+
   $("note").textContent = `점수 = 직무 적합도×3 + 기술스택×2 + 경력연차 + 근무조건 + 성장성 (각 0~5점, 100점 환산). A 80점 이상 · B 60점 이상 · C 40점 이상 · D 40점 미만. 키워드 일치는 career-ops keyword-match 결과예요.`;
   renderStats();
   renderGradeButtons();
   renderList();
+  const h = location.hash.match(/^#deep-(\d+)$/);
+  let reopen = null;
+  try { reopen = sessionStorage.getItem(LS + ":open"); } catch {}
+  if (h) openDeep(h[1]); else if (reopen && jobById(reopen)) openDeep(reopen);
+  window.addEventListener("hashchange", () => { const m = location.hash.match(/^#deep-(\d+)$/); if (m && m[1] !== current) openDeep(m[1]); });
+  (window.claude && window.claude.use ? window.claude.use("sample") : Promise.resolve(null)).then((s) => { sample = s; }).catch(() => { sample = null; });
 
   (window.claude && window.claude.use ? window.claude.use("artifact") : Promise.resolve(null))
     .then((a) => { art = a; })

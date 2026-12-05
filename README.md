@@ -27,3 +27,12 @@ ranked-jobs.json을 갱신한 뒤 이 HTML을 다시 발행하면 아티팩트�
 
 직무 적합도×3 + 기술스택×2 + 경력연차 + 근무조건 + 성장성 (각 0~5점, 100점 환산).
 A 80+ · B 60+ · C 40+ · D 40 미만. `keyword_coverage`는 career-ops `keyword-match.mjs` 결과.
+
+## 심층조사 (공고별 보고서)
+
+대시보드 각 공고의 **심층조사** 버튼 → career-ops `deep`(회사 6축) + `gonggo`(A-H: 요건 매칭, 이력서 수정 계획, STAR+R 면접 스토리, 공고 신뢰도) 기반 커스텀 보고서.
+
+- 사전 보고서: `data/reports.json` (Claude Code가 웹 조사까지 해서 작성)
+- 회사 조사 자료: `data/research.json` (출처 포함)
+- 공고 본문: `data/jd/<rec_idx>.txt`
+- 보고서가 없는 공고는 아티팩트 안에서 Claude가 공고 본문·이력서(`data/cv.md`, git 제외)로 즉석 분석하고, 결과를 아티팩트에 저장

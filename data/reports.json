@@ -1,0 +1,63 @@
+{
+  "55391885": {
+    "generated": "2026-12-05",
+    "by": "Claude Code (웹 조사 포함)",
+    "verdict": {"decision": "지원", "reason": "JD의 필수 요건 5개 중 4개를 이력서 근거로 충족하고, 나머지 1개(AI 코딩 도구 활용)도 실제 경험으로 일부 증명할 수 있어 막히는 요건이 없어요."},
+    "tldr": "글로벌 CX 기업 한국 법인의 디지털 마케팅 분석 조직에서, GA4·BigQuery로 고객 행동을 분석하고 그 결과를 마케팅 액션으로 연결하는 자리예요. CRM 마케터로 '분석 → 실행 → 성과'를 직접 해 온 경험이 거의 그대로 맞고, 차이는 AI 코딩 도구 활용과 ML 고도화 경험이에요.",
+    "role": {"archetype": "마케팅 데이터 분석가 (CRM·그로스 분석)", "function": "분석 + 고객사 컨설팅", "seniority": "주니어~미드 (연차 미기재, 경력직)", "work": "서울 용산구 표기 / 본사 주소는 강남구 테헤란로 509 — 실제 근무지 확인 필요", "comp": "공고에 연봉 미기재"},
+    "company": [
+      {"axis": "사업·제품", "points": ["나스닥 상장 글로벌 CX·기술 서비스 기업의 한국 법인", "디지털 마케팅·이커머스 구축·운영, AI 솔루션·데이터 분석을 고객사에 제공하는 B2B 구조"]},
+      {"axis": "최근 동향", "points": ["데이터 분석가·AX PM·GA/AA 분석·데이터 엔지니어를 동시에 채용 중 → 분석 조직 확장기", "생성형 AI로 분석을 자동화하는 AX(AI 전환) 과제가 늘고 있음"]},
+      {"axis": "데이터·조직 문화", "points": ["주 스택은 GA4·BigQuery, 태깅(Adobe·Google Analytics)까지 다룸", "'Vibe Coding 필수', 면접에서 AI 활용 사례 설명 시간 → AI 활용이 실제 평가 항목", "사람인 '워라밸 Good' 태그"]},
+      {"axis": "예상 과제", "points": ["고객사마다 데이터 환경이 달라 분석 프레임을 표준화·자동화해야 함", "분석을 '보고서'가 아닌 고객사의 마케팅 액션으로 연결해야 함", "공고에 '향후 ML/DL 기반 예측·추천 모델 개발'이 명시 → 1~2년 안에 모델링 비중이 커질 가능성"]},
+      {"axis": "경쟁·차별점", "points": ["국내 디지털 마케팅 에이전시·GA 파트너사와 경쟁하는 시장 (일반적 구조, 구체 경쟁사는 확인 필요)", "차별점: 글로벌 CX 운영 역량 + 데이터·AI 분석을 한 회사에서 제공"]}
+    ],
+    "match": [
+      {"requirement": "Vibe Coding: AI 코딩 도구로 분석·자동화·프로토타입 직접 구현", "importance": "critical", "match": "partial", "evidence": "경력기술서: 정품 인증 페이지를 AI 활용 퍼블리싱으로 직접 구현, 폼→구글 시트 자동 저장 DB 구축. 분석 업무에 AI 코딩을 쓴 사례는 이력서에 없음"},
+      {"requirement": "SQL/Python 기반 데이터 분석", "importance": "critical", "match": "strong", "evidence": "BigQuery(SQL)·Python 중급, SQL 개발자 자격, Python 랜덤포레스트 재구매 예측 모델"},
+      {"requirement": "GA4 등 고객 행동 데이터 분석 경험", "importance": "critical", "match": "strong", "evidence": "GA4·Cafe24·카카오비즈니스 데이터로 방문→가입→구매 이탈 진단, GA4·라플라스 채널별 퍼널 분석"},
+      {"requirement": "통계·데이터 분석 기본 이해", "importance": "critical", "match": "strong", "evidence": "빅데이터분석기사(2026), ADsP(2024), 모델 성능 평가(AUC 0.7694)·변수 중요도 해석"},
+      {"requirement": "분석 결과를 비즈니스·마케팅 액션으로 연결", "importance": "critical", "match": "strong", "evidence": "첫 구매 전환율 15.4%→44.7%, 재구매 매출 비중 2.5%→18.69%, 프로모션 22회 평균 KPI 125%"},
+      {"requirement": "Funnel·Conversion·Retention 분석", "importance": "high", "match": "strong", "evidence": "가입 후 7일 내 구매율 12.6%→33.0%, 재구매 주기 기반 리텐션 메시지"},
+      {"requirement": "Segment·Cohort·성과 Driver 분석", "importance": "high", "match": "strong", "evidence": "코호트로 재구매 주기 중앙값 27일 도출, 세그먼트 4종 정의, 누적 결제금액 영향 변수(중요도 0.72) 도출"},
+      {"requirement": "분석 자동화·AI 기반 분석 환경 구축", "importance": "high", "match": "partial", "evidence": "CRM 캠페인 자동 발송·월별 성과 보고 운영. 분석 파이프라인·리포트 자동화 구축 경험은 없음"},
+      {"requirement": "BigQuery, CRM/CDP 데이터 분석 경험 (우대)", "importance": "meaningful", "match": "strong", "evidence": "BigQuery 사용, CRM 솔루션(스냅푸시) 운영 AM으로 20여 개 고객사 CRM 데이터 다룸"},
+      {"requirement": "머신러닝/딥러닝 모델 개발 (우대)", "importance": "meaningful", "match": "partial", "evidence": "랜덤포레스트 재구매 예측 1건. 딥러닝 경험 없음"},
+      {"requirement": "시계열 Forecasting·행동 Sequence 모델 (우대)", "importance": "meaningful", "match": "missing", "evidence": "이력서에 근거 없음"},
+      {"requirement": "LLM/Agent를 분석 업무에 활용 (우대)", "importance": "meaningful", "match": "missing", "evidence": "이력서에 근거 없음"}
+    ],
+    "gaps": [
+      {"gap": "Vibe Coding(필수)을 분석 업무로 증명한 사례 부족", "blocker": false, "mitigation": "실제로 한 AI 활용 퍼블리싱·자동화 경험을 이력서 전면에 배치하고, GA4 공개 샘플 데이터(BigQuery)로 'AI 도구로 퍼널·코호트 리포트를 자동 생성'하는 미니 프로젝트를 1개 만들어 면접에서 시연"},
+      {"gap": "분석 자동화 환경 구축 경험", "blocker": false, "mitigation": "스냅푸시 자동 발송 + 월별 성과 보고, 폼→시트 DB 자동화를 '분석·운영 자동화' 언어로 다시 쓰기. 지어내지 말고 한 일의 범위를 정확히"},
+      {"gap": "시계열·추천·LLM 모델 경험", "blocker": false, "mitigation": "우대 항목이라 감점 요인은 작음. '구매 주기 기반 메시지 타이밍'을 Next Best Action의 단순형으로 연결해 설명하고, 학습 계획을 한 문장으로 준비"}
+    ],
+    "resume_edits": [
+      {"section": "Profile (요약)", "current": "데이터 기반으로 고객 행동을 파악하여 전략을 설계하는 마케터", "proposed": "GA4·BigQuery로 고객 퍼널·코호트를 분석하고, 그 결과를 CRM 캠페인으로 실행해 전환·재구매를 개선해 온 마케팅 데이터 분석가", "why": "공고 직무명이 '데이터 분석가'라서, 첫 줄에서 분석가 정체성과 핵심 툴을 바로 보여줘야 해요"},
+      {"section": "Skills", "current": "CRM Expert / Excel Expert / Python·BigQuery·Looker Studio·GA4 Intermediate", "proposed": "분석: SQL(BigQuery), Python, GA4, Looker Studio · 방법론: 퍼널·코호트·세그먼트 분석, A/B 테스트, 예측 모델(랜덤포레스트) · 실행: CRM 자동화, 카카오 메시지·LMS", "why": "JD의 Funnel·Cohort·Segment 표현과 그대로 맞춰 ATS 키워드 일치를 높여요. 모두 이력서에 근거가 있는 항목이에요"},
+      {"section": "블랭크코퍼레이션 – 타겟 설계", "current": "재구매 예측 모델 기반 휴면 고객 발송, 발송 비용 57% 절감", "proposed": "Python 랜덤포레스트(AUC 0.77)로 재구매 가능성을 예측해 휴면 해제 13만 명 중 6만 명 선별 발송 → 발송비 57% 절감, 발송일 매출 전일 대비 +50.3%", "why": "ML 우대 요건에 대응하는 유일한 근거라 모델·성능·비즈니스 결과를 한 줄에 다 보여줘야 해요"},
+      {"section": "스냅컴퍼니 – 고객사 운영", "current": "20여 개 고객사 CRM 전략 수립 및 캠페인 운영", "proposed": "20여 개 이커머스 고객사의 CRM 데이터를 분석해 세그먼트·자동화 시나리오를 설계하고 성과를 보고 (고객사 매출 +153%, 이탈률 20% 미만 유지)", "why": "콘센트릭스는 고객사 대상 분석 조직이라, 고객사 컨설팅형 분석 경험이 가장 큰 차별점이에요"},
+      {"section": "피티코퍼레이션 – UI/UX 자체 구축", "current": "정품 인증 페이지 기획, 노코드 퍼블리싱, DB 구축", "proposed": "AI 도구를 활용해 정품 인증 페이지를 직접 퍼블리싱하고, 폼→구글 시트 자동 저장·승인 체계를 구축 (외주 200만 원 절감)", "why": "필수 요건인 'AI 코딩 도구로 직접 구현'에 대한 실제 근거예요. 경력기술서에만 있던 'AI 활용'을 이력서로 끌어올려요"}
+    ],
+    "keywords_to_add": ["Funnel/Conversion/Retention 분석", "Segment·Cohort 분석", "BigQuery", "CRM 데이터 분석", "AI 도구 활용 자동화"],
+    "stories": [
+      {"requirement": "GA4 고객 행동 분석 → 액션", "title": "가입 후 첫 구매 전환 2.9배", "s": "이오시카 자사몰 회원 첫 구매 전환율이 15.4%로 낮았음", "t": "가입→구매 사이 이탈 구간을 찾아 개선", "a": "GA4·Cafe24·카카오비즈니스 데이터로 단계별 이탈 진단, 배너·카카오 로그인 팝업·가격 영역·쿠폰 랜딩을 5회에 걸쳐 개선, 등급 승급 허들 재설계", "r": "첫 구매 전환율 15.4%→44.7%, 가입 후 7일 내 구매율 12.6%→33.0%", "reflection": "개선을 연달아 넣어 각 조치의 기여도를 분리하기 어려웠음. 다음엔 홀드아웃 그룹을 두고 효과를 나눠 측정하겠음"},
+      {"requirement": "Cohort 분석", "title": "재구매 주기 27일로 리텐션 자동화", "s": "3년 미운영 후 재런칭한 모도리, 재구매 매출 비중 2.5%", "t": "재구매를 늘릴 자동화 시나리오 설계", "a": "2020~2022 주문에서 혜택·사은품 목적 주문을 걸러 재구매 주기 중앙값 27일 도출, 구매 후 3~13일·14~35일 단계 메시지 자동 발송", "r": "2개월 만에 재구매 매출 비중 2.5%→18.69%, 첫 구매 고객 2차 재구매율 +3.25%p", "reflection": "결과를 가른 건 모델보다 데이터 정제였음. 노이즈 주문을 빼지 않았다면 주기가 왜곡됐을 것"},
+      {"requirement": "ML 모델 / 성과 Driver 분석", "title": "예측 모델로 발송비 57% 절감", "s": "휴면 해제 고객 13만 명 전체 발송에 약 300만 원 소요", "t": "비용을 줄이면서 매출은 지키기", "a": "랜덤포레스트(AUC 0.7694)로 재구매 가능성 예측, 누적 결제금액이 핵심 변수(중요도 0.72)임을 확인하고 기준 이상 6만 명 선별", "r": "발송 대상 54% 축소, 비용 약 130만 원으로 절감, 발송일 매출 전일 대비 +50.3%", "reflection": "한 변수 의존도가 높았음. 다음엔 행동 변수를 추가하고 업리프트(발송 효과) 관점으로 검증하겠음"},
+      {"requirement": "실험 설계 / 고객사 대응", "title": "카피 A/B 테스트를 전 고객사 가이드로", "s": "스냅컴퍼니 고객사 온사이트 팝업 카피 성과 편차", "t": "더 나은 카피 방향을 데이터로 결정", "a": "제품 기능형 vs 공감 질문형 소재 설계, 클릭률·전환율·ROAS 비교", "r": "공감 질문형 클릭률 19.94% vs 18.30%, ROAS 22,036% vs 14,519% → 전 고객사 카피라이팅 가이드라인에 반영", "reflection": "차이의 통계적 유의성 검증을 함께 제시했다면 설득력이 더 컸을 것"}
+    ],
+    "interview_questions": [
+      {"q": "분석가가 아니라 마케터 경력인데, 분석 역량을 어떻게 증명하나요?", "strategy": "분석으로 문제를 찾고, 실행하고, 숫자로 검증한 end-to-end 사례 2개(첫 구매 2.9배, 재구매 18.69%)로 답하기. 분석 결과가 실행까지 간 게 오히려 강점이라고 정리"},
+      {"q": "업무에 AI를 어떻게 활용했나요? (면접에 설명 시간 있음)", "strategy": "AI 활용 퍼블리싱·자동화 실제 사례 + 미리 만든 GA4 샘플 데이터 미니 프로젝트를 화면으로 보여주기"},
+      {"q": "직전 회사 재직 기간이 3개월인데 이유가 뭔가요?", "strategy": "사실 그대로 한두 문장으로 준비하고, 그 기간에 낸 성과(첫 구매 전환 2.9배)로 바로 연결. 이유를 지어내지 않기"},
+      {"q": "A/B 테스트 결과가 우연이 아니라는 걸 어떻게 확인했나요?", "strategy": "당시 한계를 인정하고, 지금이라면 표본 크기·유의성 검정을 어떻게 설계할지 ADsP·빅데이터분석기사 지식으로 설명"}
+    ],
+    "legitimacy": {"assessment": "High Confidence", "notes": ["업무·자격요건·우대사항이 구체적이고, 면접 방식(AI 활용 설명)까지 명시", "원티드에 같은 포지션과 관련 포지션이 함께 게시되어 실제 채용 신호가 강함", "확인 필요: 근무지(용산 vs 강남 본사), 연봉·고용형태 미기재"]},
+    "questions_to_ask": ["분석팀 규모와 한 사람이 맡는 고객사 수", "고객사 상주 여부와 실제 근무지", "연봉 범위와 고용형태(정규직 여부)", "ML/추천 모델 고도화는 언제부터, 어떤 데이터로 시작하나요?", "팀에서 주로 쓰는 AI 코딩 도구와 분석 자동화 수준"],
+    "sources": [
+      {"label": "사람인 공고 원문", "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55391885"},
+      {"label": "원티드 – 콘센트릭스 데이터 분석가", "url": "https://www.wanted.co.kr/wd/394655"},
+      {"label": "원티드 – 데이터 분석·AI 컨설턴트(AX PM)", "url": "https://www.wanted.co.kr/wd/396528"},
+      {"label": "잡플래닛 – 콘센트릭스서비스코리아", "url": "https://www.jobplanet.co.kr/companies/90944"}
+    ]
+  }
+}
