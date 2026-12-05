@@ -10,9 +10,18 @@
       "면접에서 업무에 AI를 활용한 사례를 설명하는 시간이 주어짐 (사람인 공고 본문)"
     ],
     "sources": [
-      {"label": "원티드 – 콘센트릭스 데이터 분석가", "url": "https://www.wanted.co.kr/wd/394655"},
-      {"label": "원티드 – 데이터 분석·AI 컨설턴트(AX PM)", "url": "https://www.wanted.co.kr/wd/396528"},
-      {"label": "잡플래닛 – 콘센트릭스서비스코리아", "url": "https://www.jobplanet.co.kr/companies/90944"}
+      {
+        "label": "원티드 – 콘센트릭스 데이터 분석가",
+        "url": "https://www.wanted.co.kr/wd/394655"
+      },
+      {
+        "label": "원티드 – 데이터 분석·AI 컨설턴트(AX PM)",
+        "url": "https://www.wanted.co.kr/wd/396528"
+      },
+      {
+        "label": "잡플래닛 – 콘센트릭스서비스코리아",
+        "url": "https://www.jobplanet.co.kr/companies/90944"
+      }
     ]
   },
   "55320107": {
@@ -24,9 +33,18 @@
       "2025년 상반기 매출 전년 대비 130% 증가 보도"
     ],
     "sources": [
-      {"label": "The VC – 메이아이", "url": "https://thevc.kr/mAy-I"},
-      {"label": "와우테일 – 상반기 매출 130% 증가", "url": "https://wowtale.net/2025/07/22/244295/"},
-      {"label": "벤처스퀘어 – 오프라인의 구글 애널리틱스", "url": "https://www.venturesquare.net/1006992/"}
+      {
+        "label": "The VC – 메이아이",
+        "url": "https://thevc.kr/mAy-I"
+      },
+      {
+        "label": "와우테일 – 상반기 매출 130% 증가",
+        "url": "https://wowtale.net/2025/07/22/244295/"
+      },
+      {
+        "label": "벤처스퀘어 – 오프라인의 구글 애널리틱스",
+        "url": "https://www.venturesquare.net/1006992/"
+      }
     ]
   },
   "55715098": {
@@ -38,9 +56,18 @@
       "이 포지션: 계약직 12개월, 경력 3~7년, 서울 구로구 (인크루트·캐치 게시 정보). 마감일 표기가 사이트마다 다름"
     ],
     "sources": [
-      {"label": "디지털데일리 – 엔키AX 사명 변경", "url": "https://www.ddaily.co.kr/page/view/2026080516050398435"},
-      {"label": "전자신문 – 2분기 흑자 전환", "url": "https://www.etnews.com/20260814000154"},
-      {"label": "인크루트 – 그로스 데이터 분석가", "url": "https://job.incruit.com/entry/jobpost.asp?job=2610260000751"}
+      {
+        "label": "디지털데일리 – 엔키AX 사명 변경",
+        "url": "https://www.ddaily.co.kr/page/view/2026080516050398435"
+      },
+      {
+        "label": "전자신문 – 2분기 흑자 전환",
+        "url": "https://www.etnews.com/20260814000154"
+      },
+      {
+        "label": "인크루트 – 그로스 데이터 분석가",
+        "url": "https://job.incruit.com/entry/jobpost.asp?job=2610260000751"
+      }
     ]
   },
   "54426388": {
@@ -51,8 +78,14 @@
       "채용 공고 기준 '2026년 도약을 준비 중'"
     ],
     "sources": [
-      {"label": "게임잡 – 기어세컨드 기업정보", "url": "https://www.gamejob.co.kr/Company/Detail?M=35234551"},
-      {"label": "The VC – 기어세컨드", "url": "https://thevc.kr/gearsecond"}
+      {
+        "label": "게임잡 – 기어세컨드 기업정보",
+        "url": "https://www.gamejob.co.kr/Company/Detail?M=35234551"
+      },
+      {
+        "label": "The VC – 기어세컨드",
+        "url": "https://thevc.kr/gearsecond"
+      }
     ]
   },
   "55710417": {
@@ -63,7 +96,47 @@
       "3개월 근무 후 정규직 전환, 포트폴리오 제출 필수"
     ],
     "sources": [
-      {"label": "머니투데이 – 테이아 소개(2021)", "url": "https://www.mt.co.kr/future/2021/11/26/2021112508373080164"}
+      {
+        "label": "머니투데이 – 테이아 소개(2021)",
+        "url": "https://www.mt.co.kr/future/2021/11/26/2021112508373080164"
+      }
+    ]
+  },
+  "55616713": {
+    "checked": "2026-12-05",
+    "facts": [
+      "OK금융그룹 2026 'AI Native' 채용형 인턴: AX/데이터·기업금융·개인금융·경영관리 4개 부문 40명 내외, 전 지원자 대상 AI 역량평가 첫 도입 (ChatGPT·Claude Code로 과제 수행 후 당일 실무진 면접)",
+      "인턴 8주(1/11~3/5) 동안 현업 AI 과제 수행, 그룹 AI 전환을 맡은 'AI 캡틴'이 멘토. 평가 후 OK저축은행·OK캐피탈·OK홀딩스로 정규직 전환·배치",
+      "OK저축은행은 2026년 6월 미래디지털본부를 AI디지털본부로 개편, 영업·마케팅·심사·리스크관리에 AI 접목 추진",
+      "이미 머신러닝 기반 대출심사모형(CSS), AI 기반 모형으로 CRM 시스템 운영, 40여 개 업무 RPA 적용(2025 보도). 신용평가·CRM 고도화 계획",
+      "2026년 순이익은 유가증권 처분이익 영향으로 크게 늘었지만 대출자산·이자이익은 감소했다는 보도. 고객 정보 유출 사고 보도도 있음",
+      "브랜드 캐릭터 '읏맨'과 2030 대상 팝업·게이미피케이션(OK게임, 멤버십 포인트로 대출 상환) 마케팅"
+    ],
+    "sources": [
+      {
+        "label": "새틀경제 – OK금융, 전 직무 AI 역량평가 도입",
+        "url": "https://sateconomy.co.kr/news/view/1065575121725920"
+      },
+      {
+        "label": "한국센터 – AI 역량평가 첫 도입",
+        "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1443455"
+      },
+      {
+        "label": "딜사이트 – OK저축은행 실적·AI디지털본부",
+        "url": "https://dealsite.co.kr/articles/170077"
+      },
+      {
+        "label": "IB토마토 – 역대급 순익의 그림자, 대출자산 감소",
+        "url": "https://www.newstomato.com/ReadNews.aspx?no=1297860"
+      },
+      {
+        "label": "한국경제 – OK저축은행 AI·CRM 고도화",
+        "url": "https://www.hankyung.com/article/2026062322781"
+      },
+      {
+        "label": "한국경제 – ML 대출심사모형·AI CRM(2025)",
+        "url": "https://www.hankyung.com/article/2025061952351"
+      }
     ]
   }
 }
