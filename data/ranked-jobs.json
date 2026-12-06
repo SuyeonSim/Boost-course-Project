@@ -18,6 +18,63 @@
     }
   },
   {
+    "company": "(주)컬리",
+    "title": "온사이트 그로스 마케터",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747207",
+    "score": 85.0,
+    "grade": "A",
+    "reason": "온사이트 퍼널 UX를 직접 바꿔 전환을 올리는 자리로, 첫 구매 전환 15.4%→44.7%·재구매 비중 7.5배 성과가 요구 역량과 그대로 겹침",
+    "missing_keywords": "경력 3년↑(현재 약 2년 10개월), SQL 숙련 증빙, 신선식품·장보기 도메인, 프로덕트·엔지니어링 협업 사례 / 본문 이미지라 외부 게시본 기준",
+    "keyword_coverage": null,
+    "jd_source": "외부검색",
+    "breakdown": {
+      "직무적합도": 5,
+      "기술스택": 4,
+      "경력연차": 3,
+      "근무조건": 4,
+      "성장성": 4
+    },
+    "collected": "2026-12-07"
+  },
+  {
+    "company": "휴머레인컨설팅 (고객사: 뷰티 대기업)",
+    "title": "Customer Data Scientist (고객 데이터 분석 및 Intelligence)",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55765997",
+    "score": 85.0,
+    "grade": "A",
+    "reason": "세그먼트·LTV·재구매/이탈 예측 모델을 CRM·멤버십에 적용하는 자리로, Random Forest 재구매 예측과 CRM 실행 경험이 핵심과 일치",
+    "missing_keywords": "경력 3년↑(약 2년 10개월), Snowflake·CDP, Braze/Salesforce, 고객사명 비공개(헤드헌팅) / 본문 이미지라 직전 공고 판독본 기준",
+    "keyword_coverage": null,
+    "jd_source": "외부검색",
+    "breakdown": {
+      "직무적합도": 5,
+      "기술스택": 4,
+      "경력연차": 3,
+      "근무조건": 4,
+      "성장성": 4
+    },
+    "collected": "2026-12-07"
+  },
+  {
+    "company": "온리원파트너스 (고객사: No.1 뷰티/화장품기업)",
+    "title": "[No.1 뷰티/화장품기업] 데이터분석가",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751458",
+    "score": 82.5,
+    "grade": "A",
+    "reason": "고객 데이터 통합 분석, 고객가치 평가·ML 예측, 개인화 전략 성과측정이 CRM 분석·예측 모델 경험과 맞음",
+    "missing_keywords": "경력 3~7년(약 2년 10개월), 대규모 데이터 통합 경험, 고객사·연봉 비공개, 마감 12/11",
+    "keyword_coverage": null,
+    "jd_source": "본문",
+    "breakdown": {
+      "직무적합도": 5,
+      "기술스택": 4,
+      "경력연차": 3,
+      "근무조건": 3,
+      "성장성": 4
+    },
+    "collected": "2026-12-07"
+  },
+  {
     "company": "(주)메이아이",
     "title": "Data Analyst (데이터 분석가)",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55320107",
@@ -70,6 +127,25 @@
       "근무조건": 4,
       "성장성": 3
     }
+  },
+  {
+    "company": "(주)뤼튼테크놀로지스",
+    "title": "CRM Marketer (캬라푸 · 일본 유저)",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747427",
+    "score": 72.5,
+    "grade": "B",
+    "reason": "가입→정착→이탈방지→윈백 시나리오, A/B 테스트, SQL 직접 분석이 CRM 자동화 경험과 맞고 JLPT N1이 차별점",
+    "missing_keywords": "일본어 모국어 수준 요구(JLPT N1으로 충분한지 불확실), LINE·Braze·인앱결제 CRM, 서브컬처 이해 / 본문 이미지라 외부 게시본 기준",
+    "keyword_coverage": null,
+    "jd_source": "외부검색",
+    "breakdown": {
+      "직무적합도": 4,
+      "기술스택": 3,
+      "경력연차": 3,
+      "근무조건": 4,
+      "성장성": 4
+    },
+    "collected": "2026-12-07"
   },
   {
     "company": "(주)테이아",
@@ -162,6 +238,44 @@
     }
   },
   {
+    "company": "쿠팡(주)",
+    "title": "[쿠팡] 시니어 비즈니스 분석가 (Compliance·Anti-Fraud·Risk)",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753506",
+    "score": 67.5,
+    "grade": "B",
+    "reason": "SQL·Python 분석과 생성형 AI 자동화를 Anti-Fraud·Risk 도메인에 쓰는 자리로, 관심 분야(리스크·FDS)로 넓히는 발판",
+    "missing_keywords": "Power BI/Tableau, 데이터마트·파이프라인(Airflow, Hive/Redshift), BI 경력 3년↑, SQL Live 테스트, 영어",
+    "keyword_coverage": null,
+    "jd_source": "본문",
+    "breakdown": {
+      "직무적합도": 3,
+      "기술스택": 3,
+      "경력연차": 3,
+      "근무조건": 4,
+      "성장성": 5
+    },
+    "collected": "2026-12-07"
+  },
+  {
+    "company": "(주)맨토스파워 (고객사: 글로벌 브랜드 유통사)",
+    "title": "[화장품/리빙] CRM마케팅 대리과장급",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752652",
+    "score": 67.5,
+    "grade": "B",
+    "reason": "구매이력·LTV 기반 세그먼트, 신규·휴면·VIP 캠페인, 재구매·리텐션 성과분석이 CRM 경력과 직결",
+    "missing_keywords": "영어 커뮤니케이션·영문이력서 필수, 오프라인/백화점 VIP 프로그램, Salesforce Marketing Cloud, 경력 3년↑",
+    "keyword_coverage": null,
+    "jd_source": "본문",
+    "breakdown": {
+      "직무적합도": 4,
+      "기술스택": 3,
+      "경력연차": 3,
+      "근무조건": 3,
+      "성장성": 3
+    },
+    "collected": "2026-12-07"
+  },
+  {
     "company": "메가존클라우드(주)",
     "title": "FinOps 데이터 분석가 (CSP 비용 분석 및 클라우드 오퍼링 운영)",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713758",
@@ -178,6 +292,44 @@
       "근무조건": 3,
       "성장성": 4
     }
+  },
+  {
+    "company": "석세스코리아컨설팅 (고객사: 육아용품 유통기업)",
+    "title": "퍼포먼스/CRM 마케터 (3년~8년)",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766327",
+    "score": 57.49999999999999,
+    "grade": "C",
+    "reason": "세그먼트 타겟 메시지·구매여정 시나리오·CRM 솔루션 운영은 맞지만 퍼포먼스 매체 운영 비중이 큼",
+    "missing_keywords": "퍼포먼스 마케팅 3년 필수(메타·구글·네이버·카카오 매체 운영), 판교 근무, 대행사 경력",
+    "keyword_coverage": null,
+    "jd_source": "본문",
+    "breakdown": {
+      "직무적합도": 3,
+      "기술스택": 3,
+      "경력연차": 2,
+      "근무조건": 3,
+      "성장성": 3
+    },
+    "collected": "2026-12-07"
+  },
+  {
+    "company": "(주)더파운더즈 (ANUA)",
+    "title": "일본 마케팅 데이터 분석 채용전환형 인턴",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746628",
+    "score": 57.49999999999999,
+    "grade": "C",
+    "reason": "일본 시장 마케팅 데이터 분석 + 일본어 우대로 JLPT N1·분석 역량을 살릴 수 있음",
+    "missing_keywords": "신입 인턴(월 250만원, 경력 미인정), 퍼포먼스 광고 분석 중심 / 본문 이미지라 세부 요건 미확인",
+    "keyword_coverage": null,
+    "jd_source": "이미지-미확인",
+    "breakdown": {
+      "직무적합도": 3,
+      "기술스택": 3,
+      "경력연차": 2,
+      "근무조건": 2,
+      "성장성": 4
+    },
+    "collected": "2026-12-07"
   },
   {
     "company": "(주)케이에스비튜젠",
