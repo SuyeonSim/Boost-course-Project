@@ -1,12 +1,31 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { STATUSES, jobId, type Grade, type Job, type Status, type StatusMap } from "@/lib/types";
+import { STATUSES, jobId, type CareerLevel, type Grade, type Job, type Status, type StatusMap } from "@/lib/types";
 
 const LS_KEY = "job-dashboard:status";
 const GRADES: Grade[] = ["A", "B", "C", "D"];
 type SortKey = "score" | "company" | "latest";
 type View = "table" | "card";
+type Tab = "explore" | "applied";
+const CAREER_FILTERS: [CareerLevel | "all", string][] = [["all", "전체"], ["신입", "신입·인턴·계약직"], ["1-2년", "1–2년차"], ["3년+", "3년차+"]];
+
+function todayKST(): string {
+  return new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+}
+
+function MetaLine({ job }: { job: Job }) {
+  const bits: React.ReactNode[] = [];
+  if (job.career_text) bits.push(job.career_text);
+  const d = job.deadline;
+  if (d) {
+    const isDate = /^\d{4}-\d{2}-\d{2}$/.test(d);
+    const short = isDate ? d.slice(5).replace("-", "/") : d;
+    bits.push(isDate && d < todayKST() ? <span key="x" className="closed">마감 {short} 지남</span> : `마감 ${short}`);
+  }
+  if (!bits.length) return null;
+  return <div className="meta">{bits.map((b, i) => <span key={i}>{i > 0 && " · "}{b}</span>)}</div>;
+}
 
 function readLocal(): StatusMap {
   try {
@@ -67,6 +86,8 @@ export default function Dashboard() {
   const [sort, setSort] = useState<SortKey>("score");
   const [grades, setGrades] = useState<Set<Grade>>(new Set(GRADES));
   const [query, setQuery] = useState("");
+  const [career, setCareer] = useState<CareerLevel | "all">("all");
+  const [tab, setTab] = useState<Tab>("explore");
 
   useEffect(() => {
     (async () => {
@@ -136,6 +157,9 @@ export default function Dashboard() {
   const visible = useMemo(() => {
     const q = query.trim().toLowerCase();
     const list = jobs.filter((j) => {
+      const isApplied = (statuses[jobId(j)] ?? "미지원") !== "미지원";
+      if ((tab === "applied") !== isApplied) return false;
+      if (career !== "all" && j.career_level !== career) return false;
       if (!grades.has(j.grade)) return false;
       if (!q) return true;
       return [j.company, j.title, j.reason, j.missing_keywords].some((f) => f.toLowerCase().includes(q));
@@ -145,7 +169,7 @@ export default function Dashboard() {
       if (sort === "latest") return Number(jobId(b)) - Number(jobId(a));
       return b.score - a.score;
     });
-  }, [jobs, grades, query, sort]);
+  }, [jobs, grades, query, sort, statuses, tab, career]);
 
   const toggleGrade = (g: Grade) =>
     setGrades((prev) => {
@@ -188,6 +212,15 @@ export default function Dashboard() {
         </div>
       </section>
 
+      <nav className="tabs" role="tablist" aria-label="공고 구분">
+        {(["explore", "applied"] as Tab[]).map((k) => (
+          <button key={k} role="tab" aria-selected={tab === k} className={tab === k ? "on" : ""} onClick={() => setTab(k)}>
+            {k === "explore" ? "탐색 중" : "지원한 공고"}
+            <span className="n">{k === "explore" ? jobs.length - summary.applied : summary.applied}</span>
+          </button>
+        ))}
+      </nav>
+
       <section className="toolbar">
         <input
           className="search"
@@ -195,6 +228,13 @@ export default function Dashboard() {
           value={query}
           onChange={(e) => setQuery(e.target.value)}
         />
+        <div className="seg careers" role="group" aria-label="요구 연차 필터">
+          {CAREER_FILTERS.map(([k, label]) => (
+            <button key={k} className={career === k ? "on" : ""} onClick={() => setCareer(k)} aria-pressed={career === k}>
+              {label}
+            </button>
+          ))}
+        </div>
         <div className="seg" role="group" aria-label="등급 필터">
           {GRADES.map((g) => (
             <button key={g} className={grades.has(g) ? "on" : ""} onClick={() => toggleGrade(g)} aria-pressed={grades.has(g)}>
@@ -219,7 +259,11 @@ export default function Dashboard() {
 
       {loading && <p className="empty">불러오는 중…</p>}
       {error && <p className="empty err">{error}</p>}
-      {!loading && !error && visible.length === 0 && <p className="empty">조건에 맞는 공고가 없어요.</p>}
+      {!loading && !error && visible.length === 0 && (
+        <p className="empty">
+          {tab === "applied" && summary.applied === 0 ? "아직 지원한 공고가 없어요. 상태를 '지원'으로 바꾸면 여기로 옮겨져요." : "조건에 맞는 공고가 없어요."}
+        </p>
+      )}
 
       {!loading && !error && visible.length > 0 && view === "table" && (
         <div className="tablewrap">
@@ -244,6 +288,7 @@ export default function Dashboard() {
                     <td>
                       <div className="company">{j.company}</div>
                       <div className="title">{j.title}</div>
+                      <MetaLine job={j} />
                       <SourceTag source={j.jd_source} />
                     </td>
                     <td><ScoreBar score={j.score} coverage={j.keyword_coverage} /></td>
@@ -270,6 +315,7 @@ export default function Dashboard() {
                   <div className="card-titles">
                     <div className="company">{j.company}</div>
                     <div className="title">{j.title}</div>
+                    <MetaLine job={j} />
                     <SourceTag source={j.jd_source} />
                   </div>
                 </div>

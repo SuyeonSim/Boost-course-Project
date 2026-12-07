@@ -10,6 +10,9 @@ npm run dev   # http://localhost:3000
 - 공고 데이터: `data/ranked-jobs.json` — 요청마다 새로 읽으므로 파일을 바꾸고 새로고침하면 반영
 - 지원 상태: `data/status.json`에 저장 (`{ "<rec_idx>": "지원" }`), 브라우저 localStorage에 백업
 - 상태 저장은 서버 API(`/api/status`)를 쓰므로 `next dev` 또는 `next build && next start`로 실행
+- **탭**: `탐색 중`(상태가 미지원인 공고) / `지원한 공고`(지원·서류통과·불합격). 상태를 바꾸면 해당 탭으로 옮겨져요
+- **요구 연차 필터**: 전체 / 신입·인턴·계약직 / 1–2년차 / 3년차+ — `career_level`은 사람인 `경력` 값의 최소 연차 기준(신입·경력무관·신입/경력 → 신입)
+- 각 공고에 요구 연차(`career_text`)와 마감일(`deadline`) 표시, 마감이 지난 공고는 "마감 지남"으로 표시
 
 ![테이블 보기](docs/dashboard-table.png)
 
@@ -22,6 +25,10 @@ npm run build:artifact   # data/*.json → artifact/job-dashboard.html
 ```
 
 ranked-jobs.json을 갱신한 뒤 이 HTML을 다시 발행하면 아티팩트에 반영돼요.
+
+## 수집 기준
+
+데이터 분석이 핵심 업무인 공고를 분야와 상관없이 모아요(마케팅·CRM 외에 커머스·핀테크·게임·제조·헬스케어 등). 리포트 작성·정기 보고·대시보드 운영이 주 업무인 공고는 넣지 않아요.
 
 ## 점수 기준
 

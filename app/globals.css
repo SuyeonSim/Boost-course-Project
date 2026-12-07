@@ -74,6 +74,15 @@ h1 { font-size: 22px; font-weight: 650; letter-spacing: -0.01em; margin: 0; }
   cursor: pointer;
 }
 .seg button:first-child { border-left: 0; }
+.seg button { white-space: nowrap; }
+.seg.careers { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--border); margin: 24px 0 14px; }
+.tabs button { height: 38px; padding: 0 14px; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; background: none; color: var(--muted); cursor: pointer; font: inherit; font-weight: 500; }
+.tabs button.on { color: var(--text); border-bottom-color: var(--accent); font-weight: 600; }
+.tabs .n { margin-left: 6px; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.tabs button.on .n { color: var(--accent); }
+.meta { font-size: 12px; color: var(--muted); margin-top: 4px; }
+.meta .closed { color: #b4441b; }
 .seg button.on { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
 
 .badge {

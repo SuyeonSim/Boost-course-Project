@@ -15,7 +15,10 @@
       "경력연차": 4,
       "근무조건": 4,
       "성장성": 3
-    }
+    },
+    "career_text": "경력 5년 이상",
+    "career_level": "3년+",
+    "deadline": "2026-12-25"
   },
   {
     "company": "(주)컬리",
@@ -34,7 +37,10 @@
       "근무조건": 4,
       "성장성": 4
     },
-    "collected": "2026-12-07"
+    "collected": "2026-12-07",
+    "career_text": "경력 3년 이상",
+    "career_level": "3년+",
+    "deadline": "채용시"
   },
   {
     "company": "휴머레인컨설팅 (고객사: 뷰티 대기업)",
@@ -43,9 +49,9 @@
     "score": 85.0,
     "grade": "A",
     "reason": "세그먼트·LTV·재구매/이탈 예측 모델을 CRM·멤버십에 적용하는 자리로, Random Forest 재구매 예측과 CRM 실행 경험이 핵심과 일치",
-    "missing_keywords": "경력 3년↑(약 2년 10개월), Snowflake·CDP, Braze/Salesforce, 고객사명 비공개(헤드헌팅) / 본문 이미지라 직전 공고 판독본 기준",
+    "missing_keywords": "경력 3년↑(약 2년 10개월), Snowflake·CDP, Braze/Salesforce, 고객사명 비공개 — 같은 문구의 에이치알코어스 공고(12/18 마감)로 본문 확인",
     "keyword_coverage": null,
-    "jd_source": "외부검색",
+    "jd_source": "본문",
     "breakdown": {
       "직무적합도": 5,
       "기술스택": 4,
@@ -53,7 +59,10 @@
       "근무조건": 4,
       "성장성": 4
     },
-    "collected": "2026-12-07"
+    "collected": "2026-12-07",
+    "career_text": "경력 3년 이상",
+    "career_level": "3년+",
+    "deadline": "2026-12-21"
   },
   {
     "company": "온리원파트너스 (고객사: No.1 뷰티/화장품기업)",
@@ -72,7 +81,32 @@
       "근무조건": 3,
       "성장성": 4
     },
-    "collected": "2026-12-07"
+    "collected": "2026-12-07",
+    "career_text": "경력 3~7년",
+    "career_level": "3년+",
+    "deadline": "2026-12-11"
+  },
+  {
+    "company": "(주)비바리퍼블리카 (토스플레이스)",
+    "title": "[토스플레이스] Data Analyst",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55282344",
+    "score": 82.5,
+    "grade": "A",
+    "reason": "목표를 지표로 정량화하고 가설·레버를 세워 문제를 푸는 비즈니스 DA로, 퍼널·코호트 진단→실행→성과 검증 경험이 그대로 통함 (마케팅 아닌 오프라인 결제 도메인)",
+    "missing_keywords": "오프라인 결제·가맹점 도메인, SQL 쿼리 테스트 대비, 토스식 지표 설계 사례 / 본문 이미지라 외부 게시본 기준·자격요건 미확인",
+    "keyword_coverage": null,
+    "jd_source": "외부검색",
+    "breakdown": {
+      "직무적합도": 4,
+      "기술스택": 4,
+      "경력연차": 4,
+      "근무조건": 4,
+      "성장성": 5
+    },
+    "collected": "2026-12-07",
+    "career_text": "경력무관",
+    "career_level": "신입",
+    "deadline": "채용시"
   },
   {
     "company": "(주)메이아이",
@@ -90,7 +124,10 @@
       "경력연차": 5,
       "근무조건": 4,
       "성장성": 4
-    }
+    },
+    "career_text": "경력 1년 이상",
+    "career_level": "1-2년",
+    "deadline": "2026-12-16"
   },
   {
     "company": "(주)엔키에이엑스",
@@ -108,7 +145,10 @@
       "경력연차": 2,
       "근무조건": 3,
       "성장성": 3
-    }
+    },
+    "career_text": "경력 3~7년",
+    "career_level": "3년+",
+    "deadline": "2026-12-31"
   },
   {
     "company": "(주)기어세컨드",
@@ -126,7 +166,10 @@
       "경력연차": 5,
       "근무조건": 4,
       "성장성": 3
-    }
+    },
+    "career_text": "경력무관",
+    "career_level": "신입",
+    "deadline": "2026-12-15"
   },
   {
     "company": "(주)뤼튼테크놀로지스",
@@ -145,7 +188,10 @@
       "근무조건": 4,
       "성장성": 4
     },
-    "collected": "2026-12-07"
+    "collected": "2026-12-07",
+    "career_text": "경력 3년 이상",
+    "career_level": "3년+",
+    "deadline": "2027-01-02"
   },
   {
     "company": "(주)테이아",
@@ -163,7 +209,10 @@
       "경력연차": 5,
       "근무조건": 4,
       "성장성": 3
-    }
+    },
+    "career_text": "경력무관",
+    "career_level": "신입",
+    "deadline": "2026-12-30"
   },
   {
     "company": "(주)우아한청년들",
@@ -181,7 +230,10 @@
       "경력연차": 2,
       "근무조건": 4,
       "성장성": 5
-    }
+    },
+    "career_text": "경력 3년 이상",
+    "career_level": "3년+",
+    "deadline": "2026-12-15"
   },
   {
     "company": "(주)넵튠",
@@ -199,7 +251,10 @@
       "경력연차": 2,
       "근무조건": 5,
       "성장성": 4
-    }
+    },
+    "career_text": "경력 3년 이상",
+    "career_level": "3년+",
+    "deadline": "채용시"
   },
   {
     "company": "(주)에이비스",
@@ -217,7 +272,10 @@
       "경력연차": 3,
       "근무조건": 4,
       "성장성": 3
-    }
+    },
+    "career_text": "경력 3년 이상",
+    "career_level": "3년+",
+    "deadline": "채용시"
   },
   {
     "company": "(주)오케이금융그룹 (OK저축은행·OK캐피탈·OK홀딩스)",
@@ -235,7 +293,10 @@
       "경력연차": 2,
       "근무조건": 3,
       "성장성": 4
-    }
+    },
+    "career_text": "신입",
+    "career_level": "신입",
+    "deadline": "2026-12-06"
   },
   {
     "company": "쿠팡(주)",
@@ -254,7 +315,10 @@
       "근무조건": 4,
       "성장성": 5
     },
-    "collected": "2026-12-07"
+    "collected": "2026-12-07",
+    "career_text": "경력 3~7년",
+    "career_level": "3년+",
+    "deadline": "채용시"
   },
   {
     "company": "(주)맨토스파워 (고객사: 글로벌 브랜드 유통사)",
@@ -273,7 +337,10 @@
       "근무조건": 3,
       "성장성": 3
     },
-    "collected": "2026-12-07"
+    "collected": "2026-12-07",
+    "career_text": "경력 3년 이상",
+    "career_level": "3년+",
+    "deadline": "2026-12-07"
   },
   {
     "company": "메가존클라우드(주)",
@@ -291,13 +358,38 @@
       "경력연차": 5,
       "근무조건": 3,
       "성장성": 4
-    }
+    },
+    "career_text": "신입/경력",
+    "career_level": "신입",
+    "deadline": "채용시"
+  },
+  {
+    "company": "(주)인터엑스",
+    "title": "데이터 사이언티스트 (제조 AI)",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55717331",
+    "score": 60.0,
+    "grade": "B",
+    "reason": "예측·분류 ML 프로젝트를 끝까지 수행한 경험(Random Forest 재구매 예측)이 필수 요건 일부와 맞고, 신입·경력 모두 지원 가능",
+    "missing_keywords": "PyTorch/TensorFlow 직접 구현, 논문 재현, 시계열 딥러닝·이상탐지, 제조 공정 데이터, 금천·울산 근무",
+    "keyword_coverage": null,
+    "jd_source": "본문",
+    "breakdown": {
+      "직무적합도": 3,
+      "기술스택": 2,
+      "경력연차": 4,
+      "근무조건": 3,
+      "성장성": 4
+    },
+    "collected": "2026-12-07",
+    "career_text": "신입/경력",
+    "career_level": "신입",
+    "deadline": "2026-12-30"
   },
   {
     "company": "석세스코리아컨설팅 (고객사: 육아용품 유통기업)",
     "title": "퍼포먼스/CRM 마케터 (3년~8년)",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55766327",
-    "score": 57.49999999999999,
+    "score": 57.5,
     "grade": "C",
     "reason": "세그먼트 타겟 메시지·구매여정 시나리오·CRM 솔루션 운영은 맞지만 퍼포먼스 매체 운영 비중이 큼",
     "missing_keywords": "퍼포먼스 마케팅 3년 필수(메타·구글·네이버·카카오 매체 운영), 판교 근무, 대행사 경력",
@@ -310,13 +402,16 @@
       "근무조건": 3,
       "성장성": 3
     },
-    "collected": "2026-12-07"
+    "collected": "2026-12-07",
+    "career_text": "경력 3~8년",
+    "career_level": "3년+",
+    "deadline": "2026-12-22"
   },
   {
     "company": "(주)더파운더즈 (ANUA)",
     "title": "일본 마케팅 데이터 분석 채용전환형 인턴",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746628",
-    "score": 57.49999999999999,
+    "score": 57.5,
     "grade": "C",
     "reason": "일본 시장 마케팅 데이터 분석 + 일본어 우대로 JLPT N1·분석 역량을 살릴 수 있음",
     "missing_keywords": "신입 인턴(월 250만원, 경력 미인정), 퍼포먼스 광고 분석 중심 / 본문 이미지라 세부 요건 미확인",
@@ -329,7 +424,32 @@
       "근무조건": 2,
       "성장성": 4
     },
-    "collected": "2026-12-07"
+    "collected": "2026-12-07",
+    "career_text": "신입",
+    "career_level": "신입",
+    "deadline": "2027-01-02"
+  },
+  {
+    "company": "(주)이큐브랩",
+    "title": "Haulla Business Analyst Intern (경력무관)",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757280",
+    "score": 57.5,
+    "grade": "C",
+    "reason": "북미 플랫폼의 운영 문제를 데이터로 정리·분석해 해결책까지 실행하는 BA 인턴으로, 분석→실행 경험을 살릴 수 있음",
+    "missing_keywords": "영어 업무 필수, 인턴(월 220만원), 6개월 이상 근무 / 본문 이미지라 과거 동일 포지션 공고 기준",
+    "keyword_coverage": null,
+    "jd_source": "이미지-미확인",
+    "breakdown": {
+      "직무적합도": 3,
+      "기술스택": 3,
+      "경력연차": 3,
+      "근무조건": 2,
+      "성장성": 3
+    },
+    "collected": "2026-12-07",
+    "career_text": "경력무관",
+    "career_level": "신입",
+    "deadline": "2026-12-31"
   },
   {
     "company": "(주)케이에스비튜젠",
@@ -347,7 +467,10 @@
       "경력연차": 5,
       "근무조건": 5,
       "성장성": 3
-    }
+    },
+    "career_text": "경력무관",
+    "career_level": "신입",
+    "deadline": "2027-01-31"
   },
   {
     "company": "부자고래디자인",
@@ -365,7 +488,10 @@
       "경력연차": 4,
       "근무조건": 4,
       "성장성": 2
-    }
+    },
+    "career_text": "경력 1~10년",
+    "career_level": "1-2년",
+    "deadline": "2027-01-29"
   },
   {
     "company": "(주)오픈메이트",
@@ -383,7 +509,10 @@
       "경력연차": 1,
       "근무조건": 3,
       "성장성": 3
-    }
+    },
+    "career_text": "경력 5년 이상",
+    "career_level": "3년+",
+    "deadline": "2026-12-05"
   },
   {
     "company": "바이오플러스(주)",
@@ -401,7 +530,10 @@
       "경력연차": 1,
       "근무조건": 4,
       "성장성": 3
-    }
+    },
+    "career_text": "신입/경력",
+    "career_level": "신입",
+    "deadline": "2026-12-31"
   },
   {
     "company": "농업회사법인두레팜(주)",
@@ -419,7 +551,10 @@
       "경력연차": 4,
       "근무조건": 1,
       "성장성": 1
-    }
+    },
+    "career_text": "신입/경력",
+    "career_level": "신입",
+    "deadline": "채용시"
   },
   {
     "company": "삼진제약(주)",
@@ -437,7 +572,10 @@
       "경력연차": 1,
       "근무조건": 3,
       "성장성": 4
-    }
+    },
+    "career_text": "신입/경력",
+    "career_level": "신입",
+    "deadline": "2026-12-12"
   },
   {
     "company": "코닝정밀소재(주)",
@@ -455,7 +593,10 @@
       "경력연차": 1,
       "근무조건": 1,
       "성장성": 5
-    }
+    },
+    "career_text": "신입",
+    "career_level": "신입",
+    "deadline": "2026-12-15"
   },
   {
     "company": "(주)우진플라임",
@@ -473,7 +614,10 @@
       "경력연차": 4,
       "근무조건": 1,
       "성장성": 3
-    }
+    },
+    "career_text": "신입/경력",
+    "career_level": "신입",
+    "deadline": "2027-01-01"
   },
   {
     "company": "(주)숨빗에이아이",
@@ -491,7 +635,10 @@
       "경력연차": 1,
       "근무조건": 4,
       "성장성": 3
-    }
+    },
+    "career_text": "경력 3~10년",
+    "career_level": "3년+",
+    "deadline": "2026-12-06"
   },
   {
     "company": "스마트이앤씨(주)",
@@ -509,7 +656,10 @@
       "경력연차": 1,
       "근무조건": 4,
       "성장성": 2
-    }
+    },
+    "career_text": "경력 3년 이상",
+    "career_level": "3년+",
+    "deadline": "2026-12-20"
   },
   {
     "company": "(주)코아칩스",
@@ -527,6 +677,9 @@
       "경력연차": 1,
       "근무조건": 2,
       "성장성": 3
-    }
+    },
+    "career_text": "신입/경력",
+    "career_level": "신입",
+    "deadline": "2026-12-31"
   }
 ]

@@ -13,7 +13,17 @@ export interface Job {
   /** where the JD came from: 본문, 본문(이미지), 외부검색, 이미지-미확인 */
   jd_source?: string;
   breakdown?: Record<string, number>;
+  /** required experience bucket, from Saramin's 경력 field: 신입(신입·경력무관·신입/경력) / 1-2년 / 3년+ */
+  career_level?: CareerLevel;
+  /** Saramin's 경력 text, e.g. "경력 3~7년" */
+  career_text?: string;
+  /** YYYY-MM-DD, or text such as 채용시 */
+  deadline?: string;
+  collected?: string;
 }
+
+export const CAREER_LEVELS = ["신입", "1-2년", "3년+"] as const;
+export type CareerLevel = (typeof CAREER_LEVELS)[number];
 
 export const STATUSES = ["미지원", "지원", "서류통과", "불합격"] as const;
 export type Status = (typeof STATUSES)[number];
