@@ -257,6 +257,28 @@
     "deadline": "채용시"
   },
   {
+    "company": "하나손해보험(주)",
+    "title": "2027년 신입사원 채용(채용연계형 인턴)(AI/데이터)",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713542",
+    "score": 70.0,
+    "grade": "B",
+    "reason": "보험데이터 분석·디지털 전환 기획이 주 업무로, 예측 모델·세그먼트 분석과 AI 활용 경험을 금융(보험) 데이터로 옮겨갈 수 있는 신입 공채",
+    "missing_keywords": "신입 채용연계형 인턴(2개월 평가, 경력 인정 불확실), 보험 도메인(손해율·계약·보상 데이터), 인적성 전형, 마감 12/13 23:59",
+    "keyword_coverage": null,
+    "jd_source": "본문",
+    "breakdown": {
+      "직무적합도": 4,
+      "기술스택": 3,
+      "경력연차": 2,
+      "근무조건": 4,
+      "성장성": 4
+    },
+    "collected": "2026-12-10",
+    "career_text": "신입",
+    "career_level": "신입",
+    "deadline": "2026-12-13"
+  },
+  {
     "company": "(주)에이비스",
     "title": "데이터 분석가(Data Analyst) 채용",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55417564",
