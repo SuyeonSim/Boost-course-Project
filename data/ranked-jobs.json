@@ -65,6 +65,28 @@
     "deadline": "2026-12-21"
   },
   {
+    "company": "(주)아모레퍼시픽",
+    "title": "[경력] '26년_고객 데이터 분석 및 Intelligence 전문가 담당",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816827",
+    "score": 85.0,
+    "grade": "A",
+    "reason": "휴머레인 CDS(85점)의 실제 고객사 직접 공고. 세그먼트·LTV·재구매/이탈 예측 모델을 CRM·멤버십에 연결하는 업무로, 재구매 예측 모델(RF)·코호트 분석·CRM 실행 경험이 그대로 맞음",
+    "missing_keywords": "경력 3년↑(약 2년 10개월), Snowflake·CDP, Gen AI 분석 자동화",
+    "keyword_coverage": null,
+    "jd_source": "본문",
+    "breakdown": {
+      "직무적합도": 5,
+      "기술스택": 4,
+      "경력연차": 3,
+      "근무조건": 4,
+      "성장성": 4
+    },
+    "collected": "2026-12-13",
+    "career_text": "경력 (Data Analytics/Science 3년 이상)",
+    "career_level": "3년+",
+    "deadline": "2026-12-17"
+  },
+  {
     "company": "온리원파트너스 (고객사: No.1 뷰티/화장품기업)",
     "title": "[No.1 뷰티/화장품기업] 데이터분석가",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751458",
@@ -107,6 +129,28 @@
     "career_text": "경력무관",
     "career_level": "신입",
     "deadline": "채용시"
+  },
+  {
+    "company": "(주)카카오페이",
+    "title": "마케터 - 데이터 마케팅 전략/실행",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820064",
+    "score": 80.0,
+    "grade": "A",
+    "reason": "데이터로 타겟·세그먼트를 발굴하고 전환·리텐션 CRM 캠페인과 A/B 테스트를 돌리는 자리. CRM end-to-end·SQL·CDP 우대가 이력과 일치, 금융 플랫폼이라 성장성 높음",
+    "missing_keywords": "총 경력 3–7년, 금융/플랫폼 마케팅 경험, Paid Media",
+    "keyword_coverage": null,
+    "jd_source": "본문",
+    "breakdown": {
+      "직무적합도": 4,
+      "기술스택": 4,
+      "경력연차": 3,
+      "근무조건": 4,
+      "성장성": 5
+    },
+    "collected": "2026-12-13",
+    "career_text": "경력 3년 이상",
+    "career_level": "3년+",
+    "deadline": null
   },
   {
     "company": "(주)메이아이",
@@ -279,6 +323,28 @@
     "deadline": "2026-12-13"
   },
   {
+    "company": "(주)에스엠엔터테인먼트",
+    "title": "글로벌 마케팅 센터 데이터 분석 담당자 채용(경력)",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55813494",
+    "score": 70.0,
+    "grade": "B",
+    "reason": "아티스트 마케팅 캠페인 성과 분석·애드혹 딥다이브·지표 정의/대시보드 설계. 마케팅 데이터 분석 경험은 맞지만 정기 리포팅 비중이 있고 연차 요건이 높음",
+    "missing_keywords": "경력 4년↑, 비정형·멀티소스 데이터 수집 자동화, 콘텐츠/음악 도메인, 권역별 플랫폼 데이터",
+    "keyword_coverage": null,
+    "jd_source": "본문",
+    "breakdown": {
+      "직무적합도": 4,
+      "기술스택": 3,
+      "경력연차": 2,
+      "근무조건": 4,
+      "성장성": 4
+    },
+    "collected": "2026-12-13",
+    "career_text": "경력 4년 이상",
+    "career_level": "3년+",
+    "deadline": "2026-12-31"
+  },
+  {
     "company": "(주)에이비스",
     "title": "데이터 분석가(Data Analyst) 채용",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55417564",
@@ -363,6 +429,72 @@
     "career_text": "경력 3년 이상",
     "career_level": "3년+",
     "deadline": "2026-12-07"
+  },
+  {
+    "company": "네이버제트(주)",
+    "title": "[NAVER Z] 1월 전분야 체험형 인턴(제페토 Home/CRM 운영)",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55813559",
+    "score": 67.5,
+    "grade": "B",
+    "reason": "제페토 인앱 팝업·푸시·보상 등 CRM 캠페인 운영과 CTR·전환율 성과 분석. CRM 실무와 바로 맞지만 체험형 인턴이라 경력자에겐 다운그레이드",
+    "missing_keywords": "체험형(전환 미보장), 글로벌 서비스, 홈 구좌 운영",
+    "keyword_coverage": null,
+    "jd_source": "본문",
+    "breakdown": {
+      "직무적합도": 3,
+      "기술스택": 4,
+      "경력연차": 3,
+      "근무조건": 3,
+      "성장성": 4
+    },
+    "collected": "2026-12-13",
+    "career_text": "신입 (체험형 인턴)",
+    "career_level": "신입",
+    "deadline": "2026-12-20"
+  },
+  {
+    "company": "NICE정보통신(주)",
+    "title": "[NICE정보통신] 리스크관리(RM) 채용(신입/경력)",
+    "url": "https://nice.career.greetinghr.com/ko/o/239783",
+    "score": 67.5,
+    "grade": "B",
+    "reason": "VAN 1위·PG 대형사의 리스크관리실. 이상·부정거래 모니터링, 가맹점 리스크·한도 관리처럼 거래 데이터로 위험을 찾는 일이라 예측 모델·세그먼트 분석 경험을 옮길 수 있음. 다만 규제·AML·심사 업무 비중이 커서 순수 분석 직무는 아님",
+    "missing_keywords": "PG/전자금융 리스크관리, AML·내부통제, 가맹점 심사·여신(신용) 리스크, 금융 규제(전자금융거래법) 이해",
+    "keyword_coverage": null,
+    "jd_source": "본문 (NICE그룹 채용 사이트)",
+    "breakdown": {
+      "직무적합도": 3,
+      "기술스택": 3,
+      "경력연차": 4,
+      "근무조건": 4,
+      "성장성": 4
+    },
+    "collected": "2026-12-13",
+    "career_text": "신입/경력 (경력직은 5년 이상)",
+    "career_level": "신입",
+    "deadline": null
+  },
+  {
+    "company": "(주)마루에이치알 (현대카드 카드Collection기획팀)",
+    "title": "[현대카드 카드Collection기획팀] 데이터분석 및 모니터링 담당자",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820474",
+    "score": 62.5,
+    "grade": "B",
+    "reason": "카드 연체 Collection 데이터 분석·모니터링 계약직(연 3,610만원). 금융 데이터 경험을 쌓을 수 있으나 본문 이미지를 못 읽어 분석 비중이 불확실",
+    "missing_keywords": "본문 미확인 — 모니터링·리포트 위주일 가능성, 파견 계약직",
+    "keyword_coverage": null,
+    "jd_source": "이미지-미확인",
+    "breakdown": {
+      "직무적합도": 3,
+      "기술스택": 3,
+      "경력연차": 4,
+      "근무조건": 3,
+      "성장성": 3
+    },
+    "collected": "2026-12-13",
+    "career_text": "경력무관 (계약직)",
+    "career_level": "신입",
+    "deadline": null
   },
   {
     "company": "메가존클라우드(주)",
@@ -493,6 +625,72 @@
     "career_text": "경력무관",
     "career_level": "신입",
     "deadline": "2027-01-31"
+  },
+  {
+    "company": "(주)피플케어코리아",
+    "title": "데이터 사이언티스트 경력직",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55813957",
+    "score": 55.0,
+    "grade": "C",
+    "reason": "수요예측 모델 개발·고도화. 경력무관 표기지만 본문은 분석/DS 3년↑ 요구. 예측 모델 경험은 있으나 시계열·Spark 파이프라인은 부족",
+    "missing_keywords": "시계열/수요예측, LightGBM·XGBoost, PySpark·Hive·Airflow, SMAPE·MASE",
+    "keyword_coverage": null,
+    "jd_source": "본문",
+    "breakdown": {
+      "직무적합도": 3,
+      "기술스택": 2,
+      "경력연차": 3,
+      "근무조건": 3,
+      "성장성": 3
+    },
+    "collected": "2026-12-13",
+    "career_text": "경력무관 (본문: 3년 이상)",
+    "career_level": "신입",
+    "deadline": "2026-12-26"
+  },
+  {
+    "company": "디비생명보험(주)",
+    "title": "DB생명 경력사원 채용 — 디지털마케팅/제휴 담당",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816164",
+    "score": 55.0,
+    "grade": "C",
+    "reason": "보험사 디지털·DB·CRM마케팅 기획 운영. CRM 경험과 GA4 우대는 맞지만 분석보다 마케팅 실행·대행사 관리 중심",
+    "missing_keywords": "디지털마케팅 3년↑, 보험업 광고/제휴, 매체 집행",
+    "keyword_coverage": null,
+    "jd_source": "이미지",
+    "breakdown": {
+      "직무적합도": 2,
+      "기술스택": 3,
+      "경력연차": 3,
+      "근무조건": 4,
+      "성장성": 3
+    },
+    "collected": "2026-12-13",
+    "career_text": "경력 (디지털마케팅 3년 이상)",
+    "career_level": "3년+",
+    "deadline": "2026-12-24"
+  },
+  {
+    "company": "고려해운(주)",
+    "title": "2027년 채용연계형 인턴 채용 (DT 전략/기획·AI 업무개선 부문)",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55802981",
+    "score": 52.5,
+    "grade": "C",
+    "reason": "정규직 전환형 인턴, DT/AI 프로젝트·데이터 분석이 업무에 포함되나 부문이 넓고 해운 도메인",
+    "missing_keywords": "TOEIC 700↑, 해운·항로 도메인, 2027 졸업예정자 중심",
+    "keyword_coverage": null,
+    "jd_source": "본문",
+    "breakdown": {
+      "직무적합도": 2,
+      "기술스택": 2,
+      "경력연차": 4,
+      "근무조건": 4,
+      "성장성": 3
+    },
+    "collected": "2026-12-13",
+    "career_text": "신입",
+    "career_level": "신입",
+    "deadline": "2026-12-28"
   },
   {
     "company": "부자고래디자인",

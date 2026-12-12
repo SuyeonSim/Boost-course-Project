@@ -215,7 +215,8 @@ a.ln:hover{text-decoration:underline}
   const LS = "job-dashboard";
   const $ = (id) => document.getElementById(id);
   const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const idOf = (j) => (String(j.url).match(/rec_idx=(\d+)/) || [])[1] || j.url;
+  const idOf = (j) => { const u = String(j.url), m = u.match(/rec_idx=(\d+)/); if (m) return m[1]; const g = u.match(/greetinghr\.com\/(?:[a-z]{2}\/)?o\/(\d+)/); return g ? "g" + g[1] : u; };
+  const newer = (a, b) => String(b.collected || "").localeCompare(String(a.collected || "")) || Number(idOf(b).replace(/\D/g, "")) - Number(idOf(a).replace(/\D/g, ""));
   const safeUrl = (u) => (/^https:\/\//.test(u) ? u : "#");
   const ls = {
     get(k, d) { try { const v = localStorage.getItem(LS + ":" + k); return v ? JSON.parse(v) : d; } catch { return d; } },
@@ -304,7 +305,7 @@ a.ln:hover{text-decoration:underline}
       .filter((j) => !q || [j.company, j.title, j.reason, j.missing_keywords].some((f) => String(f).toLowerCase().includes(q)))
       .sort((a, b) =>
         ui.sort === "company" ? strip(a.company).localeCompare(strip(b.company), "ko")
-        : ui.sort === "latest" ? Number(idOf(b)) - Number(idOf(a))
+        : ui.sort === "latest" ? newer(a, b)
         : b.score - a.score);
   }
 

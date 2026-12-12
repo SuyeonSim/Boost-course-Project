@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { STATUSES, jobId, type CareerLevel, type Grade, type Job, type Status, type StatusMap } from "@/lib/types";
+import { STATUSES, compareNewest, jobId, type CareerLevel, type Grade, type Job, type Status, type StatusMap } from "@/lib/types";
 
 const LS_KEY = "job-dashboard:status";
 const GRADES: Grade[] = ["A", "B", "C", "D"];
@@ -166,7 +166,7 @@ export default function Dashboard() {
     });
     return list.sort((a, b) => {
       if (sort === "company") return a.company.replace(/\(주\)|㈜/g, "").localeCompare(b.company.replace(/\(주\)|㈜/g, ""), "ko");
-      if (sort === "latest") return Number(jobId(b)) - Number(jobId(a));
+      if (sort === "latest") return compareNewest(a, b);
       return b.score - a.score;
     });
   }, [jobs, grades, query, sort, statuses, tab, career]);

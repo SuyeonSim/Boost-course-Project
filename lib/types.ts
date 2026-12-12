@@ -29,10 +29,17 @@ export const STATUSES = ["미지원", "지원", "서류통과", "불합격"] as 
 export type Status = (typeof STATUSES)[number];
 export type StatusMap = Record<string, Status>;
 
-/** Saramin rec_idx grows with posting time, so it doubles as the job id and the "latest" sort key. */
+/** Saramin rec_idx is the job id; postings from a company's Greeting careers page get "g" + their opening id. */
 export function jobId(job: Job): string {
   const m = job.url.match(/rec_idx=(\d+)/);
-  return m ? m[1] : job.url;
+  if (m) return m[1];
+  const g = job.url.match(/greetinghr\.com\/(?:[a-z]{2}\/)?o\/(\d+)/);
+  return g ? `g${g[1]}` : job.url;
+}
+
+/** Newest first: by collection date, then by posting id (Saramin rec_idx grows with posting time). */
+export function compareNewest(a: Job, b: Job): number {
+  return (b.collected ?? "").localeCompare(a.collected ?? "") || Number(jobId(b).replace(/\D/g, "")) - Number(jobId(a).replace(/\D/g, ""));
 }
 
 export function isStatus(v: unknown): v is Status {

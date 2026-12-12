@@ -12,7 +12,8 @@ const reports = readJson("data/reports.json", {});
 const research = readJson("data/research.json", {});
 const jd = {};
 for (const j of jobs) {
-  const id = (j.url.match(/rec_idx=(\d+)/) || [])[1];
+  const m = j.url.match(/rec_idx=(\d+)/) || j.url.match(/greetinghr\.com\/(?:[a-z]{2}\/)?o\/(\d+)/);
+  const id = m && (m[0].startsWith("rec_idx") ? m[1] : `g${m[1]}`);
   const f = path.join(root, "data/jd", `${id}.txt`);
   if (id && existsSync(f)) jd[id] = readFileSync(f, "utf8");
 }
