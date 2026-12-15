@@ -1002,5 +1002,280 @@
         "url": "https://jasoseol.com/companies/6516"
       }
     ]
+  },
+  "55816827": {
+    "verdict": {
+      "decision": "지원",
+      "reason": "핵심 업무인 세그먼트·재구매 예측 모델·CRM/멤버십 연계에 직접 근거가 있어, 연차와 Snowflake·CDP 공백이 있어도 '이에 준하는 전문성' 조건으로 도전할 만합니다."
+    },
+    "tldr": "고객 세그먼트, 재구매·이탈 예측 모델, CRM·멤버십 연계 효과 검증이 중심인 고객 분석 직무로, 지원자의 RF 재구매 모델과 코호트 분석 경험이 핵심 업무와 바로 맞닿아 있습니다. 약점은 3년 미만 연차, 마케터 직함, Snowflake·CDP·Gen AI 자동화 경험 부재입니다. 이력서를 '마케팅 성과'가 아니라 '분석·모델·효과 검증' 언어로 다시 쓰는 것이 핵심입니다.",
+    "role": {
+      "archetype": "고객 데이터 분석가 (Customer Analytics / Data Science)",
+      "function": "고객 데이터 결합·분석, 세그먼트·LTV·재구매/이탈 예측 모델 개발, CRM·멤버십 연계 효과 검증, Gen AI 기반 분석 자동화",
+      "seniority": "경력 3년 이상 또는 이에 준하는 전문성 (실무 중급)",
+      "work": "정규직 / 서울 근무 / 재택 여부 확인 필요",
+      "comp": "면접 후 결정 (구체 수준 확인 필요)"
+    },
+    "company": [
+      {
+        "axis": "사업·제품",
+        "points": [
+          "공고 기준 회사명은 (주)아모레퍼시픽이며, 공고에 사업 설명은 없음",
+          "뷰티·화장품 중심 기업으로 알려져 있어 브랜드 다수 운영 가능성 (추론)",
+          "공고에 멤버십·개인화·고객성장 전략이 명시되어 자사 회원 기반 CRM 운영 중으로 보임 (추론)"
+        ]
+      },
+      {
+        "axis": "최근 동향",
+        "points": [
+          "최근 사업·조직 변화는 확인 필요",
+          "주요업무에 Gen AI/AI Agent 기반 분석·리포팅 자동화가 명시됨",
+          "전형에 AI활용능력 검사가 포함되어 AI 활용 역량을 중시하는 기조 (추론)"
+        ]
+      },
+      {
+        "axis": "데이터·조직 문화",
+        "points": [
+          "자격요건에 CDP, Snowflake가 언급되어 해당 플랫폼을 쓰고 있을 가능성 (추론)",
+          "Business 조직과 Data/Tech 조직 간 협업 구조가 공고에 명시됨",
+          "팀 규모, 분석가 구성, 보고 라인은 확인 필요"
+        ]
+      },
+      {
+        "axis": "예상 과제",
+        "points": [
+          "구매·행동·외부 데이터를 결합한 통합 고객 뷰 구축",
+          "LTV·이탈 예측 모델을 멤버십·개인화 캠페인에 연결하고 효과 검증",
+          "반복 리포팅을 Gen AI로 자동화하는 분석 프로세스 고도화"
+        ]
+      },
+      {
+        "axis": "경쟁·차별점",
+        "points": [
+          "경쟁사 대비 데이터 역량·차별점은 확인 필요",
+          "1차 평가에 적힌 '휴머레인 CDS 고객사' 관계는 공고·조사 자료로 검증되지 않아 확인 필요"
+        ]
+      }
+    ],
+    "match": [
+      {
+        "requirement": "Data Analytics/Data Science 관련 3년 이상 또는 이에 준하는 전문성",
+        "importance": "critical",
+        "match": "partial",
+        "evidence": "CRM 마케터·CRM 솔루션 AM 경력 약 2년 9~10개월(2023.10~2026.11). 분석 업무는 포함되지만 직함은 분석가가 아님"
+      },
+      {
+        "requirement": "학사 이상 (전공무관)",
+        "importance": "critical",
+        "match": "strong",
+        "evidence": "경기대학교 경영학과 (2021–2024, GPA 3.76)"
+      },
+      {
+        "requirement": "SQL, Python 기반 대규모 데이터 추출·가공·분석 및 통계·ML 모델링",
+        "importance": "critical",
+        "match": "partial",
+        "evidence": "Skills에 Python, SQL, BigQuery, Machine Learning 기재. 재구매 예측 모델(Random Forest, AUC 0.7694). 빅데이터분석기사·ADsP·SQL 개발자 보유. 데이터 규모와 SQL·Python 사용 맥락은 경력 기술에 없음"
+      },
+      {
+        "requirement": "CDP, Snowflake 등 데이터 플랫폼 구조 이해 및 활용",
+        "importance": "critical",
+        "match": "partial",
+        "evidence": "BigQuery가 Skills에만 기재됨. CDP·Snowflake 경험은 이력서에 없음"
+      },
+      {
+        "requirement": "비즈니스 문제를 데이터로 구조화하고 Insight·Action 도출",
+        "importance": "critical",
+        "match": "strong",
+        "evidence": "퍼널 이탈 진단·KPI 정의 후 온사이트 개선으로 첫 구매 전환율 15.4%→44.7%. 재구매 주기 분석(중앙값 27일)을 자동화 시나리오로 연결"
+      },
+      {
+        "requirement": "Business 요구사항을 데이터·기술 요건으로 구체화하고 유관 조직과 협업 프로젝트 수행",
+        "importance": "critical",
+        "match": "partial",
+        "evidence": "정품 인증 페이지 기획·노코드 퍼블리싱·DB 구축(Google Sheets), 20여 개 고객사 CRM 전략 운영. Data/Tech 조직과의 협업은 명시되지 않음"
+      },
+      {
+        "requirement": "고객 Segmentation 및 재구매·전환 분석, 예측 모델 개발·검증·비즈니스 적용",
+        "importance": "high",
+        "match": "strong",
+        "evidence": "코호트 기반 재구매 주기 분석, RF 재구매 예측 모델로 휴면 고객 타겟 선별(발송 비용 57% 절감), 세그먼트 타겟팅 프로모션 22회"
+      },
+      {
+        "requirement": "LTV·이탈 예측 및 고객 Profiling",
+        "importance": "high",
+        "match": "partial",
+        "evidence": "퍼널 이탈 진단과 휴면 고객 타겟팅 경험은 있음. LTV 분석, 이탈 예측 모델, Profiling은 이력서에 없음"
+      },
+      {
+        "requirement": "분석 결과를 CRM·멤버십·개인화 전략에 연계하고 적용효과 검증",
+        "importance": "high",
+        "match": "strong",
+        "evidence": "재구매 매출 비중 2.5%→18.69%, 멤버십 혜택 설계로 첫 구매 전환율 40%(KPI 133%), 팝업 카피 A/B 테스트 설계·분석(CTR, CVR, ROAS)"
+      },
+      {
+        "requirement": "구매·행동·외부 데이터 등 다양한 고객 데이터 결합·가공",
+        "importance": "high",
+        "match": "partial",
+        "evidence": "GA4, Cafe24, 카카오비즈니스, Laplace 데이터로 퍼널 분석. 외부 데이터 결합과 대규모 가공 경험은 명시되지 않음"
+      },
+      {
+        "requirement": "Gen AI/AI Agent 활용 데이터 탐색·분석·리포팅 자동화",
+        "importance": "meaningful",
+        "match": "missing",
+        "evidence": "이력서에 Gen AI·AI Agent 활용 경험 없음"
+      },
+      {
+        "requirement": "전형상 AI 온라인 검사(영어·AI활용능력) 대응",
+        "importance": "meaningful",
+        "match": "missing",
+        "evidence": "영어 역량 근거 없음(JLPT N1만 기재). AI 활용 근거 없음"
+      }
+    ],
+    "gaps": [
+      {
+        "gap": "DA/DS 경력 3년 미만이고 직함이 CRM 마케터",
+        "blocker": false,
+        "mitigation": "'이에 준하는 전문성' 조건을 겨냥합니다. 모델 개발·검증, 코호트 분석, 효과 검증 성과를 이력서 상단에 배치하고 빅데이터분석기사·ADsP를 함께 노출합니다."
+      },
+      {
+        "gap": "Snowflake·CDP 실무 경험 없음",
+        "blocker": false,
+        "mitigation": "BigQuery 사용 경험을 실제 범위 안에서 구체화합니다. Snowflake 무료 체험으로 간단한 고객 데이터 모델링을 해보고, 면접에서는 학습 중이라고 정직하게 말합니다. 이력서에는 쓰지 않습니다."
+      },
+      {
+        "gap": "LTV·이탈 예측 모델 및 대규모 데이터 처리 근거 부족",
+        "blocker": false,
+        "mitigation": "공개 이커머스 데이터로 LTV·이탈 예측 포트폴리오를 만들어 GitHub에 올리고, 자기소개서에 링크합니다."
+      },
+      {
+        "gap": "Gen AI 분석 자동화 경험 없음, 피티코퍼레이션 재직 3개월",
+        "blocker": false,
+        "mitigation": "LLM으로 SQL 작성이나 리포트 요약을 자동화하는 작은 실습을 해둡니다. 단기 재직 사유는 한 문장으로 정리해 면접에 대비합니다."
+      }
+    ],
+    "resume_edits": [
+      {
+        "section": "Summary",
+        "current": "고객 데이터를 분석해 세그먼트를 정의하고, 구매 주기와 고객 여정에 맞춘 개인화 CRM으로 전환과 재구매를 개선하는 CRM 마케터.",
+        "proposed": "구매·행동 데이터로 고객 세그먼트를 정의하고, 재구매 예측 모델(Random Forest)과 코호트 분석 결과를 CRM·멤버십 전략에 연결해 비즈니스 효과를 검증해 온 고객 데이터 분석 실무자.",
+        "why": "직함을 마케터에서 분석 실무자로 바꾸고, 공고의 '예측 모델·CRM·멤버십 연계·효과 검증' 언어와 맞춥니다."
+      },
+      {
+        "section": "Experience - 블랭크코퍼레이션",
+        "current": "재구매 예측 모델(Random Forest, AUC 0.7694)로 휴면 고객 타겟 선별, 발송 비용 57% 절감",
+        "proposed": "휴면 고객 재구매 예측 모델(Random Forest) 개발·검증(AUC 0.7694) 후 CRM 타겟 선별에 적용, 발송 비용 57% 절감",
+        "why": "공고의 '예측 모델 개발, 검증 및 비지니스 적용' 순서를 그대로 보여줍니다. 모델을 본인이 직접 만들었을 때만 '개발'이라고 쓰세요."
+      },
+      {
+        "section": "Experience - 블랭크코퍼레이션",
+        "current": "코호트 기반 재구매 주기 분석(중앙값 27일) → 자동화 시나리오, 재구매 매출 비중 2.5% → 18.69%",
+        "proposed": "코호트 분석으로 재구매 주기(중앙값 27일)를 도출하고 CRM 자동화 시나리오에 적용, 재구매 매출 비중 2.5%→18.69%로 적용효과 검증",
+        "why": "분석에서 인사이트, 실행, 효과 검증으로 이어지는 흐름이 드러나 공고의 Insight·Action 요건에 맞습니다."
+      },
+      {
+        "section": "Experience - 피티코퍼레이션",
+        "current": "고객 여정 분석: GA4, Cafe24, 카카오비즈니스 데이터로 방문→가입→구매 퍼널 이탈 진단, KPI 정의",
+        "proposed": "GA4·Cafe24·카카오비즈니스의 행동·구매 데이터를 결합해 방문→가입→구매 전환 이탈 구간을 진단하고 분석 KPI 정의",
+        "why": "공고의 '다양한 고객 데이터의 결합·가공' 표현에 맞춰 다시 씁니다."
+      },
+      {
+        "section": "Skills",
+        "current": "CRM (Expert), Excel (Expert), Python, SQL, BigQuery, Looker Studio, GA4, A/B Testing, Cohort Analysis, Funnel Analysis, Segmentation, Random Forest, Machine Learning, Kakao Message, LMS/SMS, Cafe24, Laplace",
+        "proposed": "분석: SQL, Python, BigQuery, Excel / 모델링·통계: Machine Learning(Random Forest), A/B Testing, Cohort·Funnel Analysis, Segmentation / 시각화: Looker Studio, GA4 / CRM 실행: Kakao Message, LMS/SMS, Cafe24, Laplace",
+        "why": "분석 스택을 앞에 두고 CRM 툴을 뒤로 보내, 분석가 지원자로 읽히게 합니다."
+      }
+    ],
+    "keywords_to_add": [
+      "고객 Segmentation",
+      "재구매 예측 모델",
+      "모델 검증(AUC)",
+      "머신러닝 기반 예측",
+      "코호트 분석",
+      "데이터 결합·가공",
+      "Customer Insight 도출",
+      "비즈니스 적용효과 검증",
+      "멤버십 전략 연계",
+      "A/B 테스트 설계·분석"
+    ],
+    "stories": [
+      {
+        "requirement": "통계·ML 기반 예측 모델 개발·검증 및 비즈니스 적용",
+        "title": "재구매 예측 모델로 휴면 고객 발송 비용 57% 절감",
+        "s": "블랭크코퍼레이션에서 휴면 고객 대상 CRM 발송이 진행되던 상황",
+        "t": "재구매 가능성이 높은 휴면 고객을 골라 발송 효율을 높이는 것",
+        "a": "Random Forest 재구매 예측 모델을 만들고 AUC로 검증한 뒤 타겟 선별에 적용 (사용 피처와 데이터 규모는 본인이 정리해서 말할 것)",
+        "r": "AUC 0.7694, 발송 비용 57% 절감",
+        "reflection": "모델 성능 지표를 비용이라는 비즈니스 지표로 번역하는 것이 핵심이었다고 말합니다. 다음에는 이탈·LTV 모델로 확장하고 싶다는 방향을 덧붙입니다."
+      },
+      {
+        "requirement": "고객 행동 분석을 통한 Insight·Action 도출",
+        "title": "코호트 분석으로 재구매 매출 비중 2.5%→18.69%",
+        "s": "재구매 매출 비중이 2.5%로 낮았던 상황",
+        "t": "재구매를 늘릴 타이밍 근거 찾기",
+        "a": "코호트 기반으로 재구매 주기를 분석해 중앙값 27일을 도출하고, 이를 CRM 자동화 시나리오에 반영",
+        "r": "재구매 매출 비중 18.69%",
+        "reflection": "평균 대신 중앙값을 쓴 이유 등 분석 판단의 근거를 설명할 수 있게 준비합니다."
+      },
+      {
+        "requirement": "데이터 결합 기반 문제 정의·KPI 설계",
+        "title": "퍼널 이탈 진단으로 첫 구매 전환율 15.4%→44.7%",
+        "s": "피티코퍼레이션(이오시카)에서 회원 첫 구매 전환이 낮았던 상황",
+        "t": "방문→가입→구매 중 어디서 이탈하는지 찾아 개선하기",
+        "a": "GA4·Cafe24·카카오비즈니스 데이터로 퍼널 이탈을 진단해 KPI를 정의하고, 배너·카카오 로그인 팝업·쿠폰 랜딩을 개선",
+        "r": "회원 첫 구매 전환율 15.4%→44.7%",
+        "reflection": "측정 기간과 외부 요인 통제 방식에 대한 질문에 대비합니다."
+      },
+      {
+        "requirement": "실험 설계와 효과 검증, 유관 조직 협업",
+        "title": "다수 고객사 A/B 테스트와 생애주기 CRM 운영",
+        "s": "스냅컴퍼니에서 20여 개 이커머스 고객사의 CRM을 운영",
+        "t": "고객사별 성과 개선과 이탈 방지",
+        "a": "온사이트 팝업 카피 A/B 테스트를 설계·분석(CTR, CVR, ROAS 비교)하고 생애주기 기반 CRM 자동화를 운영",
+        "r": "고객사 이탈률 20% 미만, 고객사 매출 +153%, ROAS +1,035%",
+        "reflection": "외부 고객사의 요구사항을 실험·지표로 구체화한 경험을 사내 Business 조직과의 협업 역량으로 연결해 설명합니다."
+      }
+    ],
+    "interview_questions": [
+      {
+        "q": "재구매 예측 모델의 피처, 레이블 정의, 클래스 불균형 처리는 어떻게 했고, AUC 0.77을 어떻게 판단했나요?",
+        "strategy": "실제로 한 범위만 구체적으로 답합니다. 베이스라인 대비 개선과 비용 절감으로 이어진 판단 근거를 말하고, 개선 여지도 스스로 짚습니다."
+      },
+      {
+        "q": "마케터에서 데이터 분석가로 전환하려는 이유와 피티코퍼레이션을 3개월 만에 떠난 이유는 무엇인가요?",
+        "strategy": "분석 결과로 실행과 검증까지 해온 흐름을 근거로 전환 동기를 설명합니다. 단기 재직 사유는 짧고 사실대로 답합니다."
+      },
+      {
+        "q": "Snowflake나 CDP를 써본 적이 없는데 저희 데이터 환경에 어떻게 적응하시겠어요?",
+        "strategy": "BigQuery와 SQL 경험을 실제 범위 안에서 말하고, 현재 학습 중인 내용을 구체적으로 제시합니다."
+      },
+      {
+        "q": "LTV나 이탈 예측을 멤버십 전략에 적용한다면 어떻게 설계하겠어요?",
+        "strategy": "정의, 데이터, 모델, 세그먼트별 액션, A/B 검증 순서로 구조화해 답합니다. 멤버십 혜택 설계 경험을 연결합니다."
+      }
+    ],
+    "legitimacy": {
+      "assessment": "High Confidence",
+      "notes": [
+        "업무·자격요건·전형절차가 구체적으로 공개됨",
+        "홈페이지 지원 방식이므로 공식 채용 사이트에 공고가 있는지 확인 필요",
+        "접수기간이 2026.12.11~12.17로 짧고 채용 시 마감되므로 조기 지원 권장",
+        "급여는 면접 후 결정으로 처우 수준 확인 필요"
+      ]
+    },
+    "questions_to_ask": [
+      "팀에서 실제로 사용하는 데이터 플랫폼(CDP, Snowflake 등)과 데이터 접근 범위는 어떻게 되나요?",
+      "입사 후 첫 6개월 동안 기대하는 핵심 분석 과제나 모델은 무엇인가요?",
+      "분석 결과를 CRM·멤버십 조직이 실행하고 효과를 검증하는 협업 프로세스는 어떻게 운영되나요?",
+      "Gen AI/AI Agent 기반 분석 자동화는 현재 어느 단계까지 진행되어 있나요?",
+      "팀 구성(분석가·데이터 사이언티스트·엔지니어 비율)과 보고 라인은 어떻게 되나요?"
+    ],
+    "sources": [
+      {
+        "label": "사람인 공고 원문",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816827"
+      }
+    ],
+    "generated": "2026-12-14",
+    "by": "대시보드 Claude 분석 (공고 본문 기준)"
   }
 }

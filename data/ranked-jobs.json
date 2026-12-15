@@ -195,6 +195,50 @@
     "deadline": "2026-12-31"
   },
   {
+    "company": "차근차근주식회사",
+    "title": "[차근차근] 그로스 마케터 채용",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829354",
+    "score": 77.5,
+    "grade": "B",
+    "reason": "그로스 실험·전환 최적화·리텐션 관리에 A/B 테스트·퍼널 분석과 SQL 기초를 요구 — 실험·퍼널 경험과 바로 맞고 경력무관이라 연차 부담 없음",
+    "missing_keywords": "META/NAVER 광고 기획(Paid), 자동차·모빌리티·구독 서비스 경험, 구독 전환율 개선",
+    "keyword_coverage": null,
+    "jd_source": "본문",
+    "breakdown": {
+      "직무적합도": 4,
+      "기술스택": 4,
+      "경력연차": 5,
+      "근무조건": 3,
+      "성장성": 3
+    },
+    "collected": "2026-12-15",
+    "career_text": "경력무관 (신입 지원 가능)",
+    "career_level": "신입",
+    "deadline": "2027-02-12"
+  },
+  {
+    "company": "(주)맨토스파워 (고객사: 글로벌 브랜드 유통판매사)",
+    "title": "[글로벌브랜드유통판매사] CRM 마케팅 대리과장급 채용",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55841370",
+    "score": 75.0,
+    "grade": "B",
+    "reason": "구매이력·빈도·객단가·LTV 기반 세그먼트와 신규·휴면·VIP CRM 캠페인, 재구매·리텐션 성과 분석 — 블랭크·스냅 CRM 경험과 거의 일치",
+    "missing_keywords": "경력 3년↑(약 2년 10개월), 영어 커뮤니케이션(본사 콜), 럭셔리·리테일 CRM, 오프라인 VIP 행사",
+    "keyword_coverage": null,
+    "jd_source": "본문",
+    "breakdown": {
+      "직무적합도": 4,
+      "기술스택": 4,
+      "경력연차": 3,
+      "근무조건": 4,
+      "성장성": 3
+    },
+    "collected": "2026-12-15",
+    "career_text": "경력 3년 이상",
+    "career_level": "3년+",
+    "deadline": "2026-12-30"
+  },
+  {
     "company": "(주)기어세컨드",
     "title": "데이터 분석가",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=54426388",
@@ -475,6 +519,50 @@
     "deadline": null
   },
   {
+    "company": "넛지헬스케어(주)",
+    "title": "[캐시워크] 콘텐츠/CRM마케팅 채용전환형 인턴",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836843",
+    "score": 67.5,
+    "grade": "B",
+    "reason": "일간 활성 약 400만 명 앱 캐시워크의 Push·카카오톡 CRM과 세그먼트별 리텐션 — 앱 서비스 CRM 경험을 쌓을 기회. 다만 업무 절반이 SEO·커뮤니티 콘텐츠",
+    "missing_keywords": "SEO·Organic 트래픽, 커뮤니티 운영, Braze, Search Console / 채용전환형 인턴",
+    "keyword_coverage": null,
+    "jd_source": "본문",
+    "breakdown": {
+      "직무적합도": 3,
+      "기술스택": 4,
+      "경력연차": 3,
+      "근무조건": 3,
+      "성장성": 4
+    },
+    "collected": "2026-12-15",
+    "career_text": "신입 (채용전환형 인턴)",
+    "career_level": "신입",
+    "deadline": "2027-02-12"
+  },
+  {
+    "company": "주식회사굿모닝코리아",
+    "title": "[GMK] CRM 마케터 채용",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847890",
+    "score": 67.5,
+    "grade": "B",
+    "reason": "카카오 채널 운영과 세그먼트 기반 알림톡·친구톡 캠페인, A/B 테스트로 효율 개선 — 실무와 그대로 겹치지만 분석보다 메시지 운영·카피 중심",
+    "missing_keywords": "카피라이팅·이미지 콘텐츠 기획, 채널 개설 초기 세팅",
+    "keyword_coverage": null,
+    "jd_source": "본문",
+    "breakdown": {
+      "직무적합도": 3,
+      "기술스택": 4,
+      "경력연차": 5,
+      "근무조건": 3,
+      "성장성": 2
+    },
+    "collected": "2026-12-15",
+    "career_text": "경력 1년 이상",
+    "career_level": "1-2년",
+    "deadline": "2027-01-31"
+  },
+  {
     "company": "(주)마루에이치알 (현대카드 카드Collection기획팀)",
     "title": "[현대카드 카드Collection기획팀] 데이터분석 및 모니터링 담당자",
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820474",
@@ -495,6 +583,28 @@
     "career_text": "경력무관 (계약직)",
     "career_level": "신입",
     "deadline": null
+  },
+  {
+    "company": "(주)컬리",
+    "title": "컬리 평택 물류센터 출고 데이터 담당자 채용",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836309",
+    "score": 62.5,
+    "grade": "B",
+    "reason": "출고 운영 지표 모니터링·생산성 데이터 분석으로 운영 개선안 도출 — 데이터 분석 직무지만 물류 운영 도메인이고 평택 근무. ADsP·SQLD 우대",
+    "missing_keywords": "이커머스 물류센터 경험, 물류관리사·유통관리사, 평택 근무",
+    "keyword_coverage": null,
+    "jd_source": "본문",
+    "breakdown": {
+      "직무적합도": 3,
+      "기술스택": 3,
+      "경력연차": 5,
+      "근무조건": 2,
+      "성장성": 3
+    },
+    "collected": "2026-12-15",
+    "career_text": "신입 또는 관련 경력 3년 이하",
+    "career_level": "신입",
+    "deadline": "2027-02-12"
   },
   {
     "company": "메가존클라우드(주)",
