@@ -212,5 +212,49 @@
         "url": "https://jasoseol.com/companies/6516"
       }
     ]
+  },
+  "55660606": {
+    "checked": "2026-12-16",
+    "facts": [
+      "현대자동차·기아 캡티브 금융사 — 오토 할부·리스·렌트, 개인·주택 대출",
+      "연결 순이익 2024년 4,327억 → 2025년 5,114억 원(+18.2%), 할부금융수익 정체·리스수익 증가(딜사이트)",
+      "전사 AX·에이전틱 AI 추진, 국제인공지능학회 혁신적 AI 응용상 금융사 최초 3회 수상(2026-01)",
+      "2026년 9월 말 모집인 조회페이지 공격으로 모집인 146명 정보 유출, 자체 탐지까지 약 5일 걸렸다는 보도",
+      "금감원 2026년 6월 중고차 대출 사기·할부·리스 차량 담보 불법사금융 소비자경보"
+    ],
+    "sources": [
+      {
+        "label": "사람인 – 현대캐피탈 Anti-fraud팀 계약직 공고(씨아이템프러리)",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55660606"
+      },
+      {
+        "label": "딜사이트 – 현대캐피탈 연결 순이익·할부/리스 수익 구조",
+        "url": "https://dealsite.co.kr/articles/169929"
+      },
+      {
+        "label": "현대자동차그룹 뉴스룸 – 현대캐피탈, AI 금융회사",
+        "url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-capital-ai-financial-company"
+      },
+      {
+        "label": "헤럴드경제 – 금융사 최초 국제인공지능학회 3회 수상(2026-01)",
+        "url": "https://www.heraldk.com/article/2026012618280811458"
+      },
+      {
+        "label": "SBS Biz – 현대캐피탈 해킹 피해, 대출모집인 정보 일부 유출",
+        "url": "https://biz.sbs.co.kr/amp/article/20000338224"
+      },
+      {
+        "label": "중앙일보(stockhub 전재) – 5일간 침해 미인지 보도",
+        "url": "https://stockhub.kr/news/news_d5f3c93557d8"
+      },
+      {
+        "label": "데일리안 – 금감원 중고차 대출 사기 소비자경보",
+        "url": "https://www.dailian.co.kr/news/view/1656366/"
+      },
+      {
+        "label": "아시아경제 – 할부·리스 차량 담보 불법사금융 경보",
+        "url": "https://view.asiae.co.kr/article/2026062507572759474"
+      }
+    ]
   }
 }
