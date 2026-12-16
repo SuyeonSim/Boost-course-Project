@@ -29,6 +29,9 @@ export const STATUSES = ["미지원", "지원", "서류통과", "불합격"] as 
 export type Status = (typeof STATUSES)[number];
 export type StatusMap = Record<string, Status>;
 
+/** Deleted postings: id -> date deleted, or false once restored. */
+export type HiddenMap = Record<string, string | false>;
+
 /** Saramin rec_idx is the job id; postings from a company's Greeting careers page get "g" + their opening id. */
 export function jobId(job: Job): string {
   const m = job.url.match(/rec_idx=(\d+)/);

@@ -13,7 +13,7 @@
    COLOUR white or near-black ground, ink, one indigo accent; grades fade from indigo to grey
    TYPE Inter + Noto Sans KR
    LAYOUT title and finding, then stats strip, toolbar, list; stacks to cards under 600px */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1012);--ink:light-dark(#1b1c1f,#ececee);--muted:light-dark(#6b6f76,#9a9ca3);--faint:light-dark(#9a9ea6,#6c6f76);--line:light-dark(#e7e8eb,#26282c);--panel:light-dark(#f8f8fa,#16171a);--acc:#5e6ad2;--acc-ink:light-dark(#4b55c0,#9aa3ff);--acc-soft:light-dark(#eef0fb,#22253d);--c:light-dark(#eceef1,#2a2c31);--c-ink:light-dark(#4d5158,#c1c3c8);--d:light-dark(#f4f4f6,#1d1e22);--d-ink:light-dark(#a0a3aa,#6f727a);--warn:light-dark(#b4441b,#ff9a76)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1012);--ink:light-dark(#1b1c1f,#ececee);--muted:light-dark(#6b6f76,#9a9ca3);--faint:light-dark(#9a9ea6,#6c6f76);--line:light-dark(#e7e8eb,#26282c);--panel:light-dark(#f8f8fa,#16171a);--acc:#5e6ad2;--acc-ink:light-dark(#4b55c0,#9aa3ff);--acc-soft:light-dark(#eef0fb,#22253d);--c:light-dark(#eceef1,#2a2c31);--c-ink:light-dark(#4d5158,#c1c3c8);--d:light-dark(#f4f4f6,#1d1e22);--d-ink:light-dark(#a0a3aa,#6f727a);--warn:light-dark(#b4441b,#ff9a76);--warn-soft:light-dark(#fdeee8,#3a2219)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -94,6 +94,15 @@ a.ln:hover{text-decoration:underline}
 .deep:hover{background:var(--acc-soft)}
 .deep.has{background:var(--acc);color:#fff}
 .cf .acts{flex-direction:row;align-items:center}
+.cf .del{margin-left:0}
+.del{height:28px;padding:0 8px;margin-left:-8px;border:0;border-radius:6px;background:none;color:var(--faint);font-size:13px;cursor:pointer;white-space:nowrap}
+.del:hover{background:var(--warn-soft);color:var(--warn)}
+.del.rs{color:var(--acc-ink)}
+.del.rs:hover{background:var(--acc-soft);color:var(--acc-ink)}
+.tabs .tdel{margin-left:auto}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);display:flex;gap:12px;align-items:center;padding:10px 12px 10px 16px;border-radius:10px;background:var(--ink);color:var(--bg);font-size:14px;box-shadow:0 6px 24px rgba(0,0,0,.18);z-index:30;max-width:calc(100% - 32px)}
+.toast[hidden]{display:none}
+.toast button{height:30px;padding:0 10px;border:0;border-radius:6px;background:var(--acc);color:#fff;font-weight:600;cursor:pointer;white-space:nowrap}
 .ov{position:fixed;inset:0;background:color-mix(in srgb,var(--ink) 35%,transparent);display:none;z-index:20}
 .ov.on{display:block}
 .dr{position:fixed;top:0;right:0;bottom:0;width:min(820px,100%);background:var(--bg);border-left:1px solid var(--line);overflow-y:auto;z-index:21;transform:translateX(100%);visibility:hidden}
@@ -164,7 +173,9 @@ a.ln:hover{text-decoration:underline}
   <div class="tabs" id="tabs" role="tablist" aria-label="공고 구분">
     <button role="tab" data-tab="explore" aria-selected="true">탐색 중<span class="n" id="n-explore"></span></button>
     <button role="tab" data-tab="applied" aria-selected="false">지원한 공고<span class="n" id="n-applied"></span></button>
+    <button role="tab" data-tab="hidden" aria-selected="false" class="tdel" id="t-hidden" hidden>삭제됨<span class="n" id="n-hidden"></span></button>
   </div>
+  <div class="toast" id="toast" role="status" hidden><span id="toastmsg"></span><button id="undo">되돌리기</button></div>
 
   <div class="tools">
     <label for="q" style="position:absolute;left:-9999px">검색</label>
@@ -226,6 +237,10 @@ a.ln:hover{text-decoration:underline}
   const jobs = DATA.jobs || [];
   const statuses = { ...ls.get("status", {}), ...(DATA.statuses || {}) };
   const reports = { ...ls.get("reports", {}), ...(DATA.reports || {}) };
+  // Deleted postings: id -> date deleted, or false once restored (so a restore wins over an older local copy).
+  const hidden = { ...ls.get("hidden", {}), ...(DATA.hidden || {}) };
+  const isHidden = (j) => !!hidden[idOf(j)];
+  const live = () => jobs.filter((j) => !isHidden(j));
   const research = DATA.research || {};
   const jdText = DATA.jd || {};
   const deepBtn = (id) => `<button class="deep${reports[id] ? " has" : ""}" data-deep="${esc(id)}">${reports[id] ? "보고서 보기" : "심층조사"}</button>`;
@@ -245,7 +260,7 @@ a.ln:hover{text-decoration:underline}
   say(DATA.updated ? `데이터 기준 ${DATA.updated}` : "");
 
   // Lead line: the finding, derived from the data.
-  const top = [...jobs].sort((a, b) => b.score - a.score)[0];
+  const top = live().sort((a, b) => b.score - a.score)[0];
   if (top) {
     const lead = $("lead");
     lead.textContent = "";
@@ -256,6 +271,7 @@ a.ln:hover{text-decoration:underline}
   }
 
   function renderStats() {
+    const jobs = live();
     const cnt = { A: 0, B: 0, C: 0, D: 0 };
     let sum = 0;
     for (const j of jobs) { cnt[j.grade] = (cnt[j.grade] || 0) + 1; sum += j.score; }
@@ -278,8 +294,11 @@ a.ln:hover{text-decoration:underline}
   }
   function renderTabs() {
     for (const b of $("tabs").querySelectorAll("button")) b.setAttribute("aria-selected", b.dataset.tab === ui.tab);
-    $("n-explore").textContent = jobs.filter((j) => !applied(j)).length;
-    $("n-applied").textContent = jobs.filter(applied).length;
+    const js = live(), nh = jobs.length - js.length;
+    $("n-explore").textContent = js.filter((j) => !applied(j)).length;
+    $("n-applied").textContent = js.filter(applied).length;
+    $("n-hidden").textContent = nh;
+    $("t-hidden").hidden = !nh && ui.tab !== "hidden";
   }
 
   function renderGradeButtons() {
@@ -295,11 +314,16 @@ a.ln:hover{text-decoration:underline}
     return `<select class="st s${STATUSES.indexOf(cur)}" data-id="${esc(id)}" aria-label="지원 상태">${STATUSES.map((s) => `<option${s === cur ? " selected" : ""}>${s}</option>`).join("")}</select>`;
   };
 
+  const delBtn = (j) => isHidden(j)
+    ? `<button class="del rs" data-restore="${esc(idOf(j))}">복원</button>`
+    : `<button class="del" data-del="${esc(idOf(j))}" aria-label="${esc(j.company)} 공고 삭제">삭제</button>`;
+
   function visible() {
     const q = ui.q.trim().toLowerCase();
     const strip = (s) => s.replace(/\(주\)|㈜|\(유\)/g, "").trim();
     return jobs
-      .filter((j) => (ui.tab === "applied") === applied(j))
+      .filter((j) => (ui.tab === "hidden") === isHidden(j))
+      .filter((j) => ui.tab === "hidden" || (ui.tab === "applied") === applied(j))
       .filter((j) => ui.career === "all" || j.career_level === ui.career)
       .filter((j) => ui.grades.includes(j.grade))
       .filter((j) => !q || [j.company, j.title, j.reason, j.missing_keywords].some((f) => String(f).toLowerCase().includes(q)))
@@ -314,17 +338,17 @@ a.ln:hover{text-decoration:underline}
     $("vt").setAttribute("aria-pressed", ui.view === "table");
     $("vc").setAttribute("aria-pressed", ui.view === "card");
     renderTabs();
-    if (!list.length) { $("list").innerHTML = `<p class="empty">${ui.tab === "applied" && !jobs.some(applied) ? "아직 지원한 공고가 없어요. 상태를 '지원'으로 바꾸면 여기로 옮겨져요." : "조건에 맞는 공고가 없어요."}</p>`; return; }
+    if (!list.length) { $("list").innerHTML = `<p class="empty">${ui.tab === "hidden" ? "삭제한 공고가 없어요." : ui.tab === "applied" && !live().some(applied) ? "아직 지원한 공고가 없어요. 상태를 '지원'으로 바꾸면 여기로 옮겨져요." : "조건에 맞는 공고가 없어요."}</p>`; return; }
     if (ui.view === "table") {
       $("list").innerHTML = `<div class="tw"><table class="stack"><thead><tr><th>등급</th><th>회사 · 직무</th><th style="width:150px">점수</th><th>매칭 이유</th><th>부족 키워드</th><th>상태</th><th style="width:120px"></th></tr></thead><tbody>${list.map((j) => {
         const id = idOf(j);
-        return `<tr><td><span class="g g${esc(j.grade)}">${esc(j.grade)}</span></td><td><div class="co">${esc(j.company)}</div><div class="ti">${esc(j.title)}</div>${metaLine(j)}${srcTag(j)}</td><td>${scoreCell(j)}</td><td class="mu">${esc(j.reason)}</td><td class="mu">${esc(j.missing_keywords)}</td><td>${statusSel(id)}</td><td class="lnk"><div class="acts">${deepBtn(id)}<a class="ln" href="${esc(safeUrl(j.url))}" target="_blank" rel="noreferrer">원본 ↗</a></div></td></tr>`;
+        return `<tr><td><span class="g g${esc(j.grade)}">${esc(j.grade)}</span></td><td><div class="co">${esc(j.company)}</div><div class="ti">${esc(j.title)}</div>${metaLine(j)}${srcTag(j)}</td><td>${scoreCell(j)}</td><td class="mu">${esc(j.reason)}</td><td class="mu">${esc(j.missing_keywords)}</td><td>${statusSel(id)}</td><td class="lnk"><div class="acts">${deepBtn(id)}<a class="ln" href="${esc(safeUrl(j.url))}" target="_blank" rel="noreferrer">원본 ↗</a>${delBtn(j)}</div></td></tr>`;
       }).join("")}</tbody></table></div>`;
     } else {
       $("list").innerHTML = `<div class="cards">${list.map((j) => {
         const id = idOf(j);
         const bd = j.breakdown ? `<div class="bd">${Object.entries(j.breakdown).map(([k, v]) => `<span><b>${esc(v)}</b>${esc(k.replace("적합도", "").replace("스택", ""))}</span>`).join("")}</div>` : "";
-        return `<article class="card"><div class="ch"><span class="g g${esc(j.grade)}">${esc(j.grade)}</span><div><div class="co">${esc(j.company)}</div><div class="ti">${esc(j.title)}</div>${metaLine(j)}${srcTag(j)}</div></div>${scoreCell(j)}${bd}<dl><dt>매칭 이유</dt><dd>${esc(j.reason)}</dd><dt>부족 키워드</dt><dd>${esc(j.missing_keywords)}</dd></dl><div class="cf">${statusSel(id)}<div class="acts">${deepBtn(id)}<a class="ln" href="${esc(safeUrl(j.url))}" target="_blank" rel="noreferrer">원본 ↗</a></div></div></article>`;
+        return `<article class="card"><div class="ch"><span class="g g${esc(j.grade)}">${esc(j.grade)}</span><div><div class="co">${esc(j.company)}</div><div class="ti">${esc(j.title)}</div>${metaLine(j)}${srcTag(j)}</div></div>${scoreCell(j)}${bd}<dl><dt>매칭 이유</dt><dd>${esc(j.reason)}</dd><dt>부족 키워드</dt><dd>${esc(j.missing_keywords)}</dd></dl><div class="cf">${statusSel(id)}<div class="acts">${deepBtn(id)}<a class="ln" href="${esc(safeUrl(j.url))}" target="_blank" rel="noreferrer">원본 ↗</a>${delBtn(j)}</div></div></article>`;
       }).join("")}</div>`;
     }
   }
@@ -334,11 +358,12 @@ a.ln:hover{text-decoration:underline}
   function persist() {
     ls.set("status", statuses);
     ls.set("reports", reports);
+    ls.set("hidden", hidden);
     if (!art) { say("이 브라우저에만 저장됨"); return; }
     say("저장 중…");
     clearTimeout(timer);
     timer = setTimeout(async () => {
-      const block = JSON.stringify({ ...DATA, statuses, reports }).replace(/</g, "\\u003c");
+      const block = JSON.stringify({ ...DATA, statuses, reports, hidden }).replace(/</g, "\\u003c");
       const open = '<script id="jobdata" type="application/json">';
       const s = SRC.indexOf(open), e = SRC.indexOf("</" + "script>", s);
       if (s < 0 || e < 0) { say("저장 실패 · 브라우저에만 저장됨", true); return; }
@@ -379,6 +404,8 @@ a.ln:hover{text-decoration:underline}
   $("list").addEventListener("click", (e) => {
     const b = e.target.closest("button.deep");
     if (b) openDeep(b.dataset.deep);
+    const d = e.target.closest("button.del");
+    if (d) setHidden(d.dataset.del || d.dataset.restore, !!d.dataset.del);
   });
   $("list").addEventListener("change", (e) => {
     const sel = e.target.closest("select.st");
@@ -389,6 +416,27 @@ a.ln:hover{text-decoration:underline}
     persist();
     // The row now belongs to the other tab: let the select's change settle, then redraw.
     setTimeout(renderList, 250);
+  });
+
+  // Delete / restore. Statuses and reports are kept, so a restore brings the posting back as it was.
+  let toastTimer = null;
+  function setHidden(id, on) {
+    const j = jobs.find((x) => idOf(x) === id);
+    if (!j) return;
+    hidden[id] = on ? TODAY : false;
+    renderStats(); renderList(); persist();
+    clearTimeout(toastTimer);
+    $("toastmsg").textContent = `${j.company} 공고를 ${on ? "삭제했어요" : "복원했어요"}`;
+    $("undo").dataset.id = id;
+    $("undo").dataset.on = on ? "" : "1";
+    $("toast").hidden = false;
+    toastTimer = setTimeout(() => { $("toast").hidden = true; }, 6000);
+  }
+  $("undo").addEventListener("click", (e) => {
+    const { id, on } = e.currentTarget.dataset;
+    $("toast").hidden = true;
+    setHidden(id, !!on);
+    $("toast").hidden = true;
   });
 
   // ---------- 심층조사 (career-ops deep + gonggo A-H, custom report) ----------

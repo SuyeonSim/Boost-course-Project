@@ -157,3 +157,15 @@ dd { margin: 0 0 6px; color: var(--muted); font-size: 13px; }
 }
 .cov { font-size: 12px; color: var(--faint); margin-top: 4px; white-space: nowrap; }
 .tag { display: inline-block; font-size: 11px; color: #b4441b; border: 1px solid currentColor; border-radius: 4px; padding: 0 5px; margin-top: 6px; white-space: nowrap; }
+
+/* Delete / restore */
+.acts { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.acts.row { flex-direction: row; align-items: center; gap: 10px; }
+.acts.row .del { margin-left: 0; }
+.del { height: 26px; padding: 0 8px; margin-left: -8px; border: 0; border-radius: 6px; background: none; color: var(--muted); font: inherit; font-size: 13px; cursor: pointer; white-space: nowrap; }
+.del:hover { background: #fdeee8; color: #b4441b; }
+.del.restore { color: var(--accent); }
+.del.restore:hover { background: var(--accent-soft, #eef0fb); color: var(--accent); }
+.tabs .tdel { margin-left: auto; }
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); display: flex; gap: 12px; align-items: center; padding: 10px 12px 10px 16px; border-radius: 10px; background: var(--text); color: var(--bg, #fff); font-size: 14px; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18); z-index: 30; max-width: calc(100% - 32px); }
+.toast button { height: 30px; padding: 0 10px; border: 0; border-radius: 6px; background: var(--accent); color: #fff; font: inherit; font-weight: 600; cursor: pointer; white-space: nowrap; }

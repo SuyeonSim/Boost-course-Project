@@ -1,13 +1,13 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { STATUSES, compareNewest, jobId, type CareerLevel, type Grade, type Job, type Status, type StatusMap } from "@/lib/types";
+import { STATUSES, compareNewest, jobId, type CareerLevel, type Grade, type Job, type Status, type HiddenMap, type StatusMap } from "@/lib/types";
 
 const LS_KEY = "job-dashboard:status";
 const GRADES: Grade[] = ["A", "B", "C", "D"];
 type SortKey = "score" | "company" | "latest";
 type View = "table" | "card";
-type Tab = "explore" | "applied";
+type Tab = "explore" | "applied" | "hidden";
 const CAREER_FILTERS: [CareerLevel | "all", string][] = [["all", "전체"], ["신입", "신입·인턴·계약직"], ["1-2년", "1–2년차"], ["3년+", "3년차+"]];
 
 function todayKST(): string {
@@ -33,6 +33,14 @@ function readLocal(): StatusMap {
   } catch {
     return {};
   }
+}
+
+function DeleteButton({ job, hidden, onToggle }: { job: Job; hidden: boolean; onToggle: (job: Job, on: boolean) => void }) {
+  return hidden ? (
+    <button className="del restore" onClick={() => onToggle(job, false)}>복원</button>
+  ) : (
+    <button className="del" onClick={() => onToggle(job, true)} aria-label={`${job.company} 공고 삭제`}>삭제</button>
+  );
 }
 
 function GradeBadge({ grade }: { grade: Grade }) {
@@ -81,6 +89,8 @@ export default function Dashboard() {
   const [loading, setLoading] = useState(true);
   const [statuses, setStatuses] = useState<StatusMap>({});
   const [saveError, setSaveError] = useState(false);
+  const [hidden, setHiddenMap] = useState<HiddenMap>({});
+  const [toast, setToast] = useState<{ id: string; on: boolean; company: string } | null>(null);
 
   const [view, setView] = useState<View>("table");
   const [sort, setSort] = useState<SortKey>("score");
@@ -119,6 +129,12 @@ export default function Dashboard() {
       } catch {
         setSaveError(true);
       }
+      try {
+        const res = await fetch("/api/hidden", { cache: "no-store" });
+        if (res.ok) setHiddenMap(await res.json());
+      } catch {
+        setSaveError(true);
+      }
       const merged = { ...local, ...server };
       localStorage.setItem(LS_KEY, JSON.stringify(merged));
       setStatuses(merged);
@@ -143,7 +159,32 @@ export default function Dashboard() {
     }
   }, []);
 
+  const setHidden = useCallback(async (job: Job, on: boolean) => {
+    const id = jobId(job);
+    setHiddenMap((prev) => ({ ...prev, [id]: on ? todayKST() : false }));
+    setToast({ id, on, company: job.company });
+    try {
+      const res = await fetch("/api/hidden", {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ id, hidden: on }),
+      });
+      setSaveError(!res.ok);
+    } catch {
+      setSaveError(true);
+    }
+  }, []);
+
+  useEffect(() => {
+    if (!toast) return;
+    const t = setTimeout(() => setToast(null), 6000);
+    return () => clearTimeout(t);
+  }, [toast]);
+
+  const liveJobs = useMemo(() => jobs.filter((j) => !hidden[jobId(j)]), [jobs, hidden]);
+
   const summary = useMemo(() => {
+    const jobs = liveJobs;
     const counts: Record<Grade, number> = { A: 0, B: 0, C: 0, D: 0 };
     let sum = 0;
     for (const j of jobs) {
@@ -151,14 +192,16 @@ export default function Dashboard() {
       sum += j.score;
     }
     const applied = jobs.filter((j) => (statuses[jobId(j)] ?? "미지원") !== "미지원").length;
-    return { counts, avg: jobs.length ? sum / jobs.length : 0, applied };
-  }, [jobs, statuses]);
+    return { counts, avg: jobs.length ? sum / jobs.length : 0, applied, total: jobs.length };
+  }, [liveJobs, statuses]);
 
   const visible = useMemo(() => {
     const q = query.trim().toLowerCase();
     const list = jobs.filter((j) => {
+      const isHidden = !!hidden[jobId(j)];
+      if ((tab === "hidden") !== isHidden) return false;
       const isApplied = (statuses[jobId(j)] ?? "미지원") !== "미지원";
-      if ((tab === "applied") !== isApplied) return false;
+      if (tab !== "hidden" && (tab === "applied") !== isApplied) return false;
       if (career !== "all" && j.career_level !== career) return false;
       if (!grades.has(j.grade)) return false;
       if (!q) return true;
@@ -169,7 +212,8 @@ export default function Dashboard() {
       if (sort === "latest") return compareNewest(a, b);
       return b.score - a.score;
     });
-  }, [jobs, grades, query, sort, statuses, tab, career]);
+  }, [jobs, grades, query, sort, statuses, tab, career, hidden]);
+  const hiddenCount = jobs.length - liveJobs.length;
 
   const toggleGrade = (g: Grade) =>
     setGrades((prev) => {
@@ -192,7 +236,7 @@ export default function Dashboard() {
       <section className="stats">
         <div className="stat">
           <div className="label">총 공고</div>
-          <div className="value">{jobs.length}</div>
+          <div className="value">{summary.total}</div>
         </div>
         {GRADES.map((g) => (
           <div className="stat" key={g}>
@@ -213,10 +257,10 @@ export default function Dashboard() {
       </section>
 
       <nav className="tabs" role="tablist" aria-label="공고 구분">
-        {(["explore", "applied"] as Tab[]).map((k) => (
-          <button key={k} role="tab" aria-selected={tab === k} className={tab === k ? "on" : ""} onClick={() => setTab(k)}>
-            {k === "explore" ? "탐색 중" : "지원한 공고"}
-            <span className="n">{k === "explore" ? jobs.length - summary.applied : summary.applied}</span>
+        {(["explore", "applied", "hidden"] as Tab[]).filter((k) => k !== "hidden" || hiddenCount > 0 || tab === "hidden").map((k) => (
+          <button key={k} role="tab" aria-selected={tab === k} className={`${tab === k ? "on" : ""}${k === "hidden" ? " tdel" : ""}`} onClick={() => setTab(k)}>
+            {k === "explore" ? "탐색 중" : k === "applied" ? "지원한 공고" : "삭제됨"}
+            <span className="n">{k === "explore" ? summary.total - summary.applied : k === "applied" ? summary.applied : hiddenCount}</span>
           </button>
         ))}
       </nav>
@@ -261,7 +305,7 @@ export default function Dashboard() {
       {error && <p className="empty err">{error}</p>}
       {!loading && !error && visible.length === 0 && (
         <p className="empty">
-          {tab === "applied" && summary.applied === 0 ? "아직 지원한 공고가 없어요. 상태를 '지원'으로 바꾸면 여기로 옮겨져요." : "조건에 맞는 공고가 없어요."}
+          {tab === "hidden" ? "삭제한 공고가 없어요." : tab === "applied" && summary.applied === 0 ? "아직 지원한 공고가 없어요. 상태를 '지원'으로 바꾸면 여기로 옮겨져요." : "조건에 맞는 공고가 없어요."}
         </p>
       )}
 
@@ -276,7 +320,7 @@ export default function Dashboard() {
                 <th>매칭 이유</th>
                 <th>부족 키워드</th>
                 <th style={{ width: 112 }}>상태</th>
-                <th style={{ width: 56 }}></th>
+                <th style={{ width: 72 }}></th>
               </tr>
             </thead>
             <tbody>
@@ -295,7 +339,12 @@ export default function Dashboard() {
                     <td className="muted">{j.reason}</td>
                     <td className="muted">{j.missing_keywords}</td>
                     <td><StatusSelect value={statuses[id] ?? "미지원"} onChange={(s) => updateStatus(id, s)} /></td>
-                    <td><a className="link" href={j.url} target="_blank" rel="noreferrer">원본 ↗</a></td>
+                    <td>
+                      <div className="acts">
+                        <a className="link" href={j.url} target="_blank" rel="noreferrer">원본 ↗</a>
+                        <DeleteButton job={j} hidden={!!hidden[id]} onToggle={setHidden} />
+                      </div>
+                    </td>
                   </tr>
                 );
               })}
@@ -328,11 +377,28 @@ export default function Dashboard() {
                 </dl>
                 <div className="card-foot">
                   <StatusSelect value={statuses[id] ?? "미지원"} onChange={(s) => updateStatus(id, s)} />
-                  <a className="link" href={j.url} target="_blank" rel="noreferrer">원본 공고 ↗</a>
+                  <div className="acts row">
+                    <a className="link" href={j.url} target="_blank" rel="noreferrer">원본 공고 ↗</a>
+                    <DeleteButton job={j} hidden={!!hidden[id]} onToggle={setHidden} />
+                  </div>
                 </div>
               </article>
             );
           })}
+        </div>
+      )}
+      {toast && (
+        <div className="toast" role="status">
+          <span>{toast.company} 공고를 {toast.on ? "삭제했어요" : "복원했어요"}</span>
+          <button
+            onClick={() => {
+              const job = jobs.find((j) => jobId(j) === toast.id);
+              if (job) setHidden(job, !toast.on);
+              setToast(null);
+            }}
+          >
+            되돌리기
+          </button>
         </div>
       )}
     </main>
