@@ -1018,7 +1018,7 @@
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55660606",
     "score": 67.5,
     "grade": "B",
-    "reason": "오토·금융상품 사기 모니터링과 리포트 작성에 '간단한 데이터 분석'이 명시돼 데이터 역량이 바로 쓰임. 다만 자격요건에 '금융업권 경험자'가 있어 서류 허들 존재. 연봉 3,583만, 최대 2년 후 정규직 전환 검토",
+    "reason": "[경계선] '간단한 데이터 분석'은 있지만 주 업무는 사기조사·리포트 작성. 데이터를 어떤 도구로 다루는지 확인 필요. 오토·금융상품 사기 모니터링과 리포트 작성에 '간단한 데이터 분석'이 명시돼 데이터 역량이 바로 쓰임. 다만 자격요건에 '금융업권 경험자'가 있어 서류 허들 존재. 연봉 3,583만, 최대 2년 후 정규직 전환 검토",
     "missing_keywords": "금융업권 경력, 사기조사 경험, 여신/오토금융 상품 이해",
     "keyword_coverage": null,
     "jd_source": "본문",
@@ -1032,7 +1032,8 @@
     "career_text": "경력무관",
     "career_level": "신입",
     "deadline": "상시",
-    "collected": "2026-12-16"
+    "collected": "2026-12-16",
+    "flag": "경계선"
   },
   {
     "company": "한패스(주)",
@@ -1084,7 +1085,7 @@
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731959",
     "score": 60.0,
     "grade": "B",
-    "reason": "STR 이상거래 탐지·거래내역 추적·보고서 작성이 핵심이라 분석 역량과 맞닿음. 단 '금융권 업무 경력 1년 이상'이 필수라 비금융 CRM 경력만으로는 서류 통과가 어려움. 연봉 3,200만+복지 600만",
+    "reason": "[물경력 위험] KYC 1차 확인·증빙서류 검토·유선 안내 비중이 크고, SQL·모형 같은 분석 신호 없음. STR 이상거래 탐지·거래내역 추적·보고서 작성이 핵심이라 분석 역량과 맞닿음. 단 '금융권 업무 경력 1년 이상'이 필수라 비금융 CRM 경력만으로는 서류 통과가 어려움. 연봉 3,200만+복지 600만",
     "missing_keywords": "금융권 경력 1년, 은행 거래 흐름 이해, 대고객 유선 응대, AML 자격증",
     "keyword_coverage": null,
     "jd_source": "본문",
@@ -1098,7 +1099,8 @@
     "career_text": "신입/경력",
     "career_level": "신입",
     "deadline": "2026-12-31",
-    "collected": "2026-12-16"
+    "collected": "2026-12-16",
+    "flag": "물경력 위험"
   },
   {
     "company": "쿠팡(주) (쿠팡파이낸셜)",
@@ -1106,7 +1108,7 @@
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55769933",
     "score": 52.5,
     "grade": "C",
-    "reason": "KYC 서류 검토·STR 작성 지원 중심의 주니어 포지션. 'AML 업무 경험 6개월 이상' 필수 요건 미충족",
+    "reason": "[물경력 위험] 'KYC 정보 및 제출 서류 검토', 'STR 작성 지원' 위주의 운영 지원. KYC 서류 검토·STR 작성 지원 중심의 주니어 포지션. 'AML 업무 경험 6개월 이상' 필수 요건 미충족",
     "missing_keywords": "AML 실무 6개월, KYC 심사, CAMS/TPAC",
     "keyword_coverage": null,
     "jd_source": "본문",
@@ -1120,7 +1122,8 @@
     "career_text": "신입/경력",
     "career_level": "신입",
     "deadline": "채용시",
-    "collected": "2026-12-16"
+    "collected": "2026-12-16",
+    "flag": "물경력 위험"
   },
   {
     "company": "(주)비바리퍼블리카 (토스뱅크)",
@@ -1128,7 +1131,7 @@
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844043",
     "score": 60.0,
     "grade": "B",
-    "reason": "토스뱅크 KYC 운영 어시스턴트, 경력무관 계약직(월 240만). AML/KYC 실무 경력을 쌓는 진입용으로 의미 있음. 본문 이미지 미확인",
+    "reason": "[물경력 위험] KYC 운영 어시스턴트(제목 기준, 본문 이미지 미확인). 토스뱅크 KYC 운영 어시스턴트, 경력무관 계약직(월 240만). AML/KYC 실무 경력을 쌓는 진입용으로 의미 있음. 본문 이미지 미확인",
     "missing_keywords": "KYC/CDD 절차 이해, 금융 서류 검토",
     "keyword_coverage": null,
     "jd_source": "이미지-미확인",
@@ -1142,7 +1145,8 @@
     "career_text": "경력무관",
     "career_level": "신입",
     "deadline": "2027-02-13",
-    "collected": "2026-12-16"
+    "collected": "2026-12-16",
+    "flag": "물경력 위험"
   },
   {
     "company": "한패스(주)",
@@ -1194,7 +1198,7 @@
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55584259",
     "score": 52.5,
     "grade": "C",
-    "reason": "신입 가능, 연봉 4,035만 계약직. 보이스피싱·부정사용 의심거래 모니터링과 고객 아웃콜/인콜 위주라 분석보다 운영·응대 비중이 큼",
+    "reason": "[물경력 위험] '고객 본인 사용여부 확인 아웃콜 및 인콜' 등 콜 응대 중심 FDS 모니터링. 신입 가능, 연봉 4,035만 계약직. 보이스피싱·부정사용 의심거래 모니터링과 고객 아웃콜/인콜 위주라 분석보다 운영·응대 비중이 큼",
     "missing_keywords": "카드 부정사용 유형, 콜센터/고객응대 경험",
     "keyword_coverage": null,
     "jd_source": "본문",
@@ -1208,7 +1212,8 @@
     "career_text": "경력무관",
     "career_level": "신입",
     "deadline": "상시",
-    "collected": "2026-12-16"
+    "collected": "2026-12-16",
+    "flag": "물경력 위험"
   },
   {
     "company": "토스씨엑스(주)",
@@ -1238,7 +1243,7 @@
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55618752",
     "score": 50.0,
     "grade": "C",
-    "reason": "카드 부정사용 사고조사·보상처리. 경력무관 계약직(3,665만). 본문 이미지 미확인",
+    "reason": "[물경력 위험] '사고조사, 보상처리' 운영 업무(제목 기준, 본문 이미지 미확인). 카드 부정사용 사고조사·보상처리. 경력무관 계약직(3,665만). 본문 이미지 미확인",
     "missing_keywords": "카드 사고조사, 보상 처리 실무",
     "keyword_coverage": null,
     "jd_source": "이미지-미확인",
@@ -1252,7 +1257,8 @@
     "career_text": "경력무관",
     "career_level": "신입",
     "deadline": "2026-12-19",
-    "collected": "2026-12-16"
+    "collected": "2026-12-16",
+    "flag": "물경력 위험"
   },
   {
     "company": "(주)카카오뱅크",
@@ -1260,7 +1266,7 @@
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847672",
     "score": 45.0,
     "grade": "C",
-    "reason": "보이스피싱 의심거래 모니터링 + 고객·금융기관 IB/OB. 금융권 경력 1년 필수, 주말 포함 스케줄 근무",
+    "reason": "[물경력 위험] '고객 및 금융기관 IB/OB' 포함 보이스피싱 모니터링, 분석 신호 없음. 보이스피싱 의심거래 모니터링 + 고객·금융기관 IB/OB. 금융권 경력 1년 필수, 주말 포함 스케줄 근무",
     "missing_keywords": "금융권 실무 1년, 전기통신금융사기 대응, 영업점 창구 경력",
     "keyword_coverage": null,
     "jd_source": "본문",
@@ -1274,7 +1280,8 @@
     "career_text": "경력 1년 이상",
     "career_level": "1-2년",
     "deadline": "2026-12-28",
-    "collected": "2026-12-16"
+    "collected": "2026-12-16",
+    "flag": "물경력 위험"
   },
   {
     "company": "(주)케이티아이에스 (우리카드 FDS센터)",
@@ -1282,7 +1289,7 @@
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842362",
     "score": 45.0,
     "grade": "C",
-    "reason": "해외결제 chargeback 조사·이의제기 접수 중심, CS 성격이 강하고 데이터 분석 요소는 적음. 신입 가능, 월 274만+성과급",
+    "reason": "[물경력 위험] 'chargeback 조사', '브랜드사 이의제기 접수' 등 CS 성격 조사 업무. 해외결제 chargeback 조사·이의제기 접수 중심, CS 성격이 강하고 데이터 분석 요소는 적음. 신입 가능, 월 274만+성과급",
     "missing_keywords": "비자/마스터 chargeback 규정, 영어, CS 경험",
     "keyword_coverage": null,
     "jd_source": "본문",
@@ -1296,7 +1303,8 @@
     "career_text": "경력무관",
     "career_level": "신입",
     "deadline": "2026-12-30",
-    "collected": "2026-12-16"
+    "collected": "2026-12-16",
+    "flag": "물경력 위험"
   },
   {
     "company": "커리어커넥트(주) (대형저축은행)",
@@ -1304,7 +1312,7 @@
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55826768",
     "score": 45.0,
     "grade": "C",
-    "reason": "STR Rule 효과성 점검·신규 Rule 도출은 데이터 분석과 맞지만, '금융기관 AML 경력 1년 이상' 필수라 현재 지원 불가 수준. 아래 링크앤스카우트 2건과 같은 저축은행 포지션일 가능성 높음",
+    "reason": "[경계선] 'STR Monitoring Rule 효과성 점검·신규 Rule 도출'은 분석 성격이지만 AML 경력 필수. STR Rule 효과성 점검·신규 Rule 도출은 데이터 분석과 맞지만, '금융기관 AML 경력 1년 이상' 필수라 현재 지원 불가 수준. 아래 링크앤스카우트 2건과 같은 저축은행 포지션일 가능성 높음",
     "missing_keywords": "금융기관 AML 경력 1년, 특금법·FIU 규정, STR/WLF, TPAC/ACAMS",
     "keyword_coverage": null,
     "jd_source": "본문",
@@ -1318,7 +1326,8 @@
     "career_text": "경력 1~4년",
     "career_level": "1-2년",
     "deadline": "2026-12-28",
-    "collected": "2026-12-16"
+    "collected": "2026-12-16",
+    "flag": "경계선"
   },
   {
     "company": "(주)링크앤스카우트 (디지털저축은행)",
@@ -1326,7 +1335,7 @@
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55722517",
     "score": 45.0,
     "grade": "C",
-    "reason": "STR/WLF·Rule 개선 업무, AML 경력 필수. 오늘 마감",
+    "reason": "[경계선] 'STR Monitoring Rule 효과성 점검·신규 Rule 도출'은 분석 성격이지만 AML 경력 필수. STR/WLF·Rule 개선 업무, AML 경력 필수. 오늘 마감",
     "missing_keywords": "금융기관 AML 경력 1년, 특금법·FIU 규정, STR/WLF, TPAC/ACAMS",
     "keyword_coverage": null,
     "jd_source": "본문",
@@ -1340,7 +1349,8 @@
     "career_text": "경력 1~4년",
     "career_level": "1-2년",
     "deadline": "2026-12-16",
-    "collected": "2026-12-16"
+    "collected": "2026-12-16",
+    "flag": "경계선"
   },
   {
     "company": "(주)링크앤스카우트 (대형저축은행)",
@@ -1348,7 +1358,7 @@
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55722355",
     "score": 45.0,
     "grade": "C",
-    "reason": "STR/WLF·Rule 개선, AML 경력 필수. 오늘 마감",
+    "reason": "[경계선] 'STR Monitoring Rule 효과성 점검·신규 Rule 도출'은 분석 성격이지만 AML 경력 필수. STR/WLF·Rule 개선, AML 경력 필수. 오늘 마감",
     "missing_keywords": "금융기관 AML 경력 1년, 특금법·FIU 규정, STR/WLF, TPAC/ACAMS",
     "keyword_coverage": null,
     "jd_source": "본문",
@@ -1362,7 +1372,8 @@
     "career_text": "경력 1년 이상",
     "career_level": "1-2년",
     "deadline": "2026-12-16",
-    "collected": "2026-12-16"
+    "collected": "2026-12-16",
+    "flag": "경계선"
   },
   {
     "company": "알씨아이파이낸셜서비스코리아(주)",
@@ -1370,7 +1381,7 @@
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844565",
     "score": 45.0,
     "grade": "C",
-    "reason": "외국계 오토금융사 준법감시 인턴. 리스크·AML 분석보다는 법무/컴플라이언스 지원 업무. 금융권 경력 한 줄을 만드는 용도로는 의미 있음",
+    "reason": "[물경력 위험] 준법감시 어시스턴트 — 행정 지원(제목 기준, 본문 이미지 미확인). 외국계 오토금융사 준법감시 인턴. 리스크·AML 분석보다는 법무/컴플라이언스 지원 업무. 금융권 경력 한 줄을 만드는 용도로는 의미 있음",
     "missing_keywords": "준법감시/내부통제 이해, 영어",
     "keyword_coverage": null,
     "jd_source": "이미지-미확인",
@@ -1384,7 +1395,8 @@
     "career_text": "경력무관",
     "career_level": "신입",
     "deadline": "2026-12-22",
-    "collected": "2026-12-16"
+    "collected": "2026-12-16",
+    "flag": "물경력 위험"
   },
   {
     "company": "(주)케이티아이에스 (BC카드)",
@@ -1392,7 +1404,7 @@
     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847020",
     "score": 42.5,
     "grade": "C",
-    "reason": "BC카드 국내 FDS 모니터링 위탁 운영(월 235만, 고졸↑). 분석보다 모니터링·응대 업무",
+    "reason": "[물경력 위험] FDS 모니터링 위탁 운영(제목·조건 기준, 본문 이미지 미확인). BC카드 국내 FDS 모니터링 위탁 운영(월 235만, 고졸↑). 분석보다 모니터링·응대 업무",
     "missing_keywords": "FDS 모니터링, 고객응대",
     "keyword_coverage": null,
     "jd_source": "이미지-미확인",
@@ -1406,7 +1418,8 @@
     "career_text": "경력무관",
     "career_level": "신입",
     "deadline": "2026-12-21",
-    "collected": "2026-12-16"
+    "collected": "2026-12-16",
+    "flag": "물경력 위험"
   },
   {
     "company": "리딩에이스캐피탈(주)",

@@ -12,6 +12,8 @@ export interface Job {
   keyword_coverage?: number | null;
   /** where the JD came from: 본문, 본문(이미지), 외부검색, 이미지-미확인 */
   jd_source?: string;
+  /** risk-JD screening label: 물경력 위험 (ops-heavy) or 경계선 */
+  flag?: string;
   breakdown?: Record<string, number>;
   /** required experience bucket, from Saramin's 경력 field: 신입(신입·경력무관·신입/경력) / 1-2년 / 3년+ */
   career_level?: CareerLevel;

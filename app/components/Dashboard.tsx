@@ -61,6 +61,12 @@ function ScoreBar({ score, coverage }: { score: number; coverage?: number | null
   );
 }
 
+function FlagTag({ flag }: { flag?: string }) {
+  if (!flag) return null;
+  const warn = flag === "물경력 위험";
+  return <span className={`tag flag ${warn ? "fw" : "fb"}`}>{warn ? "⚠ " : ""}{flag}</span>;
+}
+
 function SourceTag({ source }: { source?: string }) {
   if (!source || !/미확인|외부/.test(source)) return null;
   return <span className="tag">{/미확인/.test(source) ? "본문 미확인" : "외부 정보 기준"}</span>;
@@ -333,7 +339,7 @@ export default function Dashboard() {
                       <div className="company">{j.company}</div>
                       <div className="title">{j.title}</div>
                       <MetaLine job={j} />
-                      <SourceTag source={j.jd_source} />
+                      <FlagTag flag={j.flag} /> <SourceTag source={j.jd_source} />
                     </td>
                     <td><ScoreBar score={j.score} coverage={j.keyword_coverage} /></td>
                     <td className="muted">{j.reason}</td>
@@ -365,7 +371,7 @@ export default function Dashboard() {
                     <div className="company">{j.company}</div>
                     <div className="title">{j.title}</div>
                     <MetaLine job={j} />
-                    <SourceTag source={j.jd_source} />
+                    <FlagTag flag={j.flag} /> <SourceTag source={j.jd_source} />
                   </div>
                 </div>
                 <ScoreBar score={j.score} coverage={j.keyword_coverage} />
