@@ -340,5 +340,53 @@
         "url": "https://view.asiae.co.kr/article/2026121610001350820"
       }
     ]
+  },
+  "55858408": {
+    "checked": "2026-12-17",
+    "facts": [
+      "2026년 3분기 누적 연결 순이익 8,656억 원(+12.6%), 보험손익 3,851억 원(+176%)",
+      "신계약 CSM 2조 860억 원(+40% 이상)",
+      "3분기 말 예상 K-ICS 171.0%(작년 말 157.5%)",
+      "3분기 누적 투자손익 1,073억 원 손실(환율·주식시장 변동), 3분기 단독 순손실",
+      "AI 조직을 보험AI팀·투자AI팀으로 재편, AI연구소·한화AI센터 운영"
+    ],
+    "sources": [
+      {
+        "label": "사람인 – 2027 한화생명 신입 특별채용",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55858408"
+      },
+      {
+        "label": "뉴스웨이 – 한화생명 3분기 누적 순이익 8,656억원",
+        "url": "https://newsway.co.kr/news/view?ud=2026111216323475284"
+      },
+      {
+        "label": "더퍼블릭 – 보험 본업 성장, K-ICS 171%",
+        "url": "https://www.thepublic.kr/news/articleView.html?idxno=326598"
+      },
+      {
+        "label": "인사이트코리아 – 신계약 CSM 2조 돌파",
+        "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=258795"
+      },
+      {
+        "label": "데일리경제 – 3분기 누적 투자손익 1,073억 손실",
+        "url": "https://www.kdpress.co.kr/news/articleView.html?idxno=209874"
+      },
+      {
+        "label": "MTN – 보험개발원 출신 임원 영입, 보험손익·CSM 관리",
+        "url": "https://news.mtn.co.kr/article/2026120416131363112"
+      },
+      {
+        "label": "비즈워치 – 한화생명 AI 조직 재편(2026-03)",
+        "url": "https://news.bizwatch.co.kr/article/finance/2026/03/05/0035"
+      },
+      {
+        "label": "디지털데일리 – 한화생명 AI 데이 2025, 보험 본업 전반 AI 적용",
+        "url": "https://www.ddaily.co.kr/page/view/2025091111232003470"
+      },
+      {
+        "label": "하이잡 – 한화생명 2024 하반기 자소서 문항",
+        "url": "https://www.haijob.co.kr/posting/2227"
+      }
+    ]
   }
 }
