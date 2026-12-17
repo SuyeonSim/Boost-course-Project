@@ -1538,5 +1538,277 @@
         "url": "https://view.asiae.co.kr/article/2026062507572759474"
       }
     ]
+  },
+  "55856884": {
+    "generated": "2026-12-17",
+    "by": "Claude Code (공고 원문 + 웹 조사)",
+    "verdict": {
+      "decision": "지원 강력 추천 — 지금까지 본 공고 중 CRM 경력과 리스크 목표가 가장 잘 겹치는 자리 (마감 2027-02-14, 서류는 연내 제출 권장)",
+      "reason": "업무가 '금융 고객 데이터 분석 + ML 예측모형 + 신용평가모형(CSS)·Cut-off 심사전략 + 금융 CRM'으로 짜여 있어요. 우대사항에 Random Forest·이탈예측·세그멘테이션·Journey 분석이 그대로 적혀 있어 현재 경력이 정면으로 맞고, 동시에 CSS·심사전략 실무를 배워 '금융 리스크 분석가'로 넘어가는 다리가 돼요. 걸리는 건 '경력 3년 이상'(약 2년 10개월)과 SAS·금융 도메인 경험이에요."
+    },
+    "tldr": "KS C&C(구 한국스코어링)는 개인신용평가(CSS)·CRM·FDS 금융 컨설팅을 해 온 직원 약 69명 규모의 회사로, 국내 최초 신용평가엔진 '스코어모델러'를 개발했어요. 이번 자리는 금융기관 프로젝트에서 고객 데이터 분석, ML 모델링, CSS 개발·고도화, 심사 Cut-off 전략, 금융 CRM을 하는 분석 컨설턴트예요. 이력서는 'Random Forest 이탈·재구매 예측 + 세그먼트·퍼널 분석 → 실행 전략'을 금융 고객 리스크 언어로 바꿔 쓰고, 2년 10개월의 차이는 프로젝트 깊이로 메우세요.",
+    "role": {
+      "archetype": "금융 데이터 분석·AI 모델링 컨설턴트 (신용평가·CRM·AI)",
+      "function": "금융기관 고객·거래·심사·행동 데이터 분석, ML 예측·분류모형 개발, 신용평가모형(CSS) 개발·고도화, 심사 Rule·Cut-off 전략, 금융 CRM 전략, 분석 컨설팅(과제 정의 → 방법론 → 실행 연결)",
+      "seniority": "경력 3년 이상 (금융 데이터 또는 고객 데이터 분석), 학사 이상, Python·SAS·SQL 중 2개 이상",
+      "work": "서울 종로구 인사동(하나로빌딩) 본사, 정규직(수습 3개월), 주 5일·주 40시간제. 컨설팅 특성상 고객사 상주 프로젝트 가능성은 면접에서 확인 필요",
+      "comp": "공고상 면접 후 결정. 잡플래닛 국민연금 기준 재직자 전체 평균 약 4,627만 원(참고용)"
+    },
+    "company": [
+      {
+        "axis": "사업·제품",
+        "points": [
+          "1999년 CRM 사업 시작, 2005년 한국스코어링으로 설립, 2023년 KS C&C로 사명 변경",
+          "개인신용평가(CSS)·CRM·FDS 금융 컨설팅 + 2010년 국내 최초 신용평가엔진 '스코어모델러(ScoreModeler)' 개발",
+          "최근에는 RPA·AI 자동화 솔루션과 데이터 기반 DX 교육까지 사업을 넓히는 중"
+        ]
+      },
+      {
+        "axis": "규모·실적",
+        "points": [
+          "매출 2023년 68.2억 → 2024년 68.3억 → 2025년 76.3억 원(나이스디엔비 기준, 인크루트)",
+          "직원 약 67~69명 규모의 중소 컨설팅사, NICE 기준 기업 신용등급 '양호'",
+          "잡플래닛 기준 2026년 입사 3명·퇴사 6명 — 인원 변동이 있는 편이라 팀 구성·업무량 확인 필요"
+        ]
+      },
+      {
+        "axis": "레퍼런스",
+        "points": [
+          "KB캐피탈 머신러닝 신청평점모형 개발 때 NICE평가정보와 함께 한국스코어링이 참여했다는 보도",
+          "CSS 컨설팅은 캐피탈·저축은행·카드 등 2금융권 프로젝트가 주력일 가능성이 높음(공식 사례 목록은 미확인)"
+        ]
+      },
+      {
+        "axis": "이 자리가 하는 일",
+        "points": [
+          "금융기관 고객 Segmentation·Journey·이탈/전환 분석과 Next Best Action",
+          "XGBoost·LightGBM·Random Forest 예측모형, SHAP 변수 영향도",
+          "CSS 개발·고도화, 승인율·부실률·수익성 기반 심사 Rule·Cut-off 전략 설계",
+          "고객사 이슈를 분석과제로 정의하고 결과를 정책·업무 프로세스로 연결(컨설팅)"
+        ]
+      },
+      {
+        "axis": "커리어 관점",
+        "points": [
+          "CRM 분석 → 금융 CRM → 신용위험·심사전략으로 자연스럽게 넘어가는 경로",
+          "여러 금융사 데이터를 프로젝트로 경험 → 이후 카드·캐피탈·인터넷은행 리스크/CSS팀 이직 때 '금융 데이터 모델링 경력'으로 인정받기 좋음",
+          "소규모 컨설팅사라 한 사람이 맡는 범위가 넓은 대신, 교육·멘토링 체계는 대기업보다 약할 수 있음"
+        ]
+      }
+    ],
+    "match": [
+      {
+        "requirement": "금융 또는 고객 데이터 분석 경력 3년 이상",
+        "importance": "critical",
+        "match": "partial",
+        "evidence": "CRM 데이터 분석 약 2년 10개월(스냅컴퍼니·블랭크·피티코퍼레이션) — 기준에 2개월 부족, 고객 데이터라는 점은 정확히 해당"
+      },
+      {
+        "requirement": "Python·SAS·SQL 중 2개 이상",
+        "importance": "critical",
+        "match": "strong",
+        "evidence": "Python, SQL(BigQuery) 실무 + SQLD"
+      },
+      {
+        "requirement": "통계분석 또는 ML 모델 개발",
+        "importance": "critical",
+        "match": "strong",
+        "evidence": "Random Forest 재구매 예측(AUC 0.7694), 코호트 분석 — 빅데이터분석기사·ADsP"
+      },
+      {
+        "requirement": "분석 결과를 전략·Action으로 연결",
+        "importance": "high",
+        "match": "strong",
+        "evidence": "예측 모델로 타깃 선별 → 발송비 57% 절감, 퍼널 진단 → 첫 구매 전환율 15.4%→44.7%"
+      },
+      {
+        "requirement": "CRM·고객 분석(세그멘테이션, Journey, Churn, 개인화)",
+        "importance": "high",
+        "match": "strong",
+        "evidence": "세그먼트 타겟팅 22회, 고객 여정 퍼널 분석, 휴면 예측, 생애주기 자동화"
+      },
+      {
+        "requirement": "신용평가모형(CSS)·심사전략·부실 예측",
+        "importance": "high",
+        "match": "missing",
+        "evidence": "직접 경험 없음 — 분류모형·임계값 선별 경험으로 구조적 유사성만 있음"
+      },
+      {
+        "requirement": "금융기관·컨설팅 프로젝트 경험",
+        "importance": "meaningful",
+        "match": "partial",
+        "evidence": "이커머스 고객사 20여 곳 대상 CRM 컨설팅·운영(AM) — 클라이언트 커뮤니케이션 경험 있음, 금융기관은 아님"
+      },
+      {
+        "requirement": "SAS",
+        "importance": "meaningful",
+        "match": "missing",
+        "evidence": "없음"
+      }
+    ],
+    "gaps": [
+      {
+        "gap": "경력 3년 이상 요건(약 2개월 부족)",
+        "blocker": false,
+        "mitigation": "이력서에 개월 수를 정확히 쓰되 '고객 데이터 분석 2년 10개월 + 모델링 프로젝트'로 깊이를 보여주기. 연차보다 '실제 대규모 데이터 가공·모델 개발' 요건을 충족한다는 점을 앞세우기"
+      },
+      {
+        "gap": "CSS·신용위험 도메인 경험 없음",
+        "blocker": false,
+        "mitigation": "지원 전 1~2주 동안 CSS 기본(신청평점/행동평점, Good/Bad 정의, KS·AUC·PSI, Cut-off와 승인율·부실률 trade-off) 정리. 공개 데이터(예: Kaggle 신용 데이터)로 부도 예측 미니 프로젝트를 만들어 포트폴리오에 추가하면 가장 강력한 보완책"
+      },
+      {
+        "gap": "SAS 미사용",
+        "blocker": false,
+        "mitigation": "요건은 '3개 중 2개'라 필수 아님. SAS 기본 문법(DATA step, PROC) 학습 의지를 면접에서 언급"
+      },
+      {
+        "gap": "소규모 컨설팅사 리스크(인원 변동, 상주 가능성)",
+        "blocker": false,
+        "mitigation": "면접에서 프로젝트 구성·상주 여부·평균 프로젝트 기간·교육 체계를 확인"
+      }
+    ],
+    "resume_edits": [
+      {
+        "section": "Summary (요약)",
+        "current": "고객 데이터를 분석해 세그먼트를 정의하고 … 개인화 CRM으로 전환과 재구매를 개선하는 CRM 마케터",
+        "proposed": "고객 행동 데이터로 세그먼트를 정의하고 머신러닝 예측모형(Random Forest, AUC 0.77)으로 타깃을 선별해 실행 전략까지 연결해 온 고객 데이터 분석가 — Python·SQL, 빅데이터분석기사·ADsP·SQLD. 고객 분석 역량을 금융 고객 리스크·신용평가로 확장하고자 함",
+        "why": "'마케터'보다 '고객 데이터 분석가 + 모델링'을 첫 줄에. 공고 이름이 '분석·AI 모델링 컨설턴트'예요"
+      },
+      {
+        "section": "블랭크코퍼레이션 – 재구매 예측",
+        "current": "재구매 예측 모델(Random Forest, AUC 0.7694)로 휴면 고객 타겟 선별, 발송 비용 57% 절감",
+        "proposed": "Python Random Forest 분류모형으로 휴면 고객 재구매 확률 예측(AUC 0.7694), 변수 중요도로 핵심 행동변수 해석, 점수 기준(Cut-off)으로 타깃 선별 → 발송 비용 57% 절감",
+        "why": "'Cut-off', '변수 영향도'는 공고에 그대로 있는 단어예요. 신용평가 심사전략과 같은 구조라는 점을 읽히게"
+      },
+      {
+        "section": "블랭크코퍼레이션 – 코호트 분석",
+        "current": "코호트 기반 재구매 주기 분석(중앙값 27일) → 자동화 시나리오, 재구매 매출 비중 2.5% → 18.69%",
+        "proposed": "코호트 기반 재구매 주기 분석(중앙값 27일)으로 고객 생애주기 구간을 정의하고 구간별 자동화 전략 설계 → 재구매 매출 비중 2.5% → 18.69%",
+        "why": "공고의 '고객 Journey 및 단계별 이탈·전환 요인 분석', '분석결과를 비즈니스 Action으로'와 맞춤"
+      },
+      {
+        "section": "스냅컴퍼니 – 고객사 운영",
+        "current": "20여 개 이커머스 고객사 CRM 전략·캠페인 운영, 이탈률 20% 미만",
+        "proposed": "이커머스 고객사 20여 곳의 CRM 분석·전략 컨설팅: 고객사별 데이터로 과제를 정의하고 생애주기 자동화 전략 제안·실행 → 고객사 매출 +153%, 고객사 이탈률 20% 미만",
+        "why": "우대사항 '클라이언트와 직접 커뮤니케이션하며 분석과제를 수행한 경험'에 해당하는 유일한 경력이라 '컨설팅'으로 명명"
+      },
+      {
+        "section": "Skills",
+        "current": "CRM (Expert), Excel (Expert), Python, SQL, BigQuery, …",
+        "proposed": "모델링: Python(scikit-learn, Random Forest), 분류·예측모형, 변수 중요도 해석 · 데이터: SQL(BigQuery), 대규모 데이터 가공 · 분석: 세그멘테이션, 코호트, 퍼널/Journey, A/B 테스트 · 자격: 빅데이터분석기사, ADsP, SQLD",
+        "why": "CRM 툴명(Cafe24, Laplace, 카카오메시지)은 뒤로 빼고 공고 요건 순서로 재배치"
+      },
+      {
+        "section": "Projects (신규)",
+        "current": "(없음)",
+        "proposed": "신용 부도 예측 미니 프로젝트: 공개 신용 데이터로 XGBoost/LightGBM 부도 예측, SHAP 해석, Cut-off별 승인율·부실률 trade-off 분석",
+        "why": "CSS·심사전략 경험 공백을 지원 전에 직접 메울 수 있는 가장 확실한 방법"
+      }
+    ],
+    "keywords_to_add": [
+      "신용평가모형(CSS)",
+      "Cut-off 전략",
+      "승인율·부실률",
+      "XGBoost·LightGBM",
+      "SHAP",
+      "고객 Segmentation",
+      "Churn Prediction",
+      "Next Best Action",
+      "분석과제 정의",
+      "금융 CRM"
+    ],
+    "stories": [
+      {
+        "requirement": "ML 예측모형 + Cut-off 전략",
+        "title": "재구매 예측 모형으로 타깃 선별, 비용 57% 절감",
+        "s": "휴면 고객 전체 발송은 비용 대비 반응이 낮았음",
+        "t": "반응 가능성이 높은 고객만 선별",
+        "a": "Python Random Forest로 재구매 확률 점수화(AUC 0.7694), 변수 중요도로 핵심 행동변수 해석, 점수 기준선을 정해 대상 선별",
+        "r": "발송 비용 57% 절감",
+        "reflection": "신용평가의 '점수화 → Cut-off → 승인율·부실률 trade-off'와 같은 구조예요"
+      },
+      {
+        "requirement": "고객 Journey·이탈/전환 분석 → Action",
+        "title": "퍼널 이탈 진단으로 첫 구매 전환율 3배",
+        "s": "회원 첫 구매 전환율 15.4%",
+        "t": "이탈 구간과 원인을 찾아 개선",
+        "a": "GA4·Cafe24·카카오비즈니스 데이터로 방문→가입→구매 퍼널을 진단하고 KPI 정의, 온사이트 개선안 실행",
+        "r": "첫 구매 전환율 44.7%",
+        "reflection": "공고의 '고객 Journey 및 단계별 이탈·전환 요인 분석 → 비즈니스 Action'과 정확히 같은 일이에요"
+      },
+      {
+        "requirement": "클라이언트 컨설팅",
+        "title": "이커머스 고객사 20곳 CRM 분석·전략 제안",
+        "s": "고객사마다 데이터·성과 편차가 큼",
+        "t": "고객사별 문제를 정의하고 성과 개선",
+        "a": "생애주기 지표로 과제를 정의하고 자동화 시나리오·A/B 테스트를 설계·제안",
+        "r": "고객사 매출 +153%, 이탈률 20% 미만",
+        "reflection": "금융기관 고객사에 분석과제를 정의해 주는 컨설턴트 역할의 축소판이에요"
+      }
+    ],
+    "interview_questions": [
+      {
+        "q": "CRM 마케터인데 왜 금융 신용평가·리스크 컨설팅인가요?",
+        "strategy": "'고객 행동을 예측해 누구에게 무엇을 할지 정하는 일'이 CRM과 신용평가의 공통점 → 같은 모델링 역량을 금융 고객 리스크로 넓히고 싶다는 동기. 이 회사가 CSS와 CRM을 함께 하는 곳이라 지원했다는 점 강조"
+      },
+      {
+        "q": "신용평가모형(CSS)이 무엇이고, 좋은 모형은 어떻게 평가하나요?",
+        "strategy": "신청·행동평점, Good/Bad 정의, 변별력(KS·AUC·Gini), 안정성(PSI), 운영 후 모니터링까지 짧게. 본인 AUC 0.77 모델을 예시로"
+      },
+      {
+        "q": "Cut-off를 어떻게 정하겠어요?",
+        "strategy": "점수 구간별 승인율·부실률·수익성 표를 만들고 목표 부실률 또는 수익 극대화 지점에서 결정, 정책 Rule(연령·소득 등)과 함께 운용 — 재구매 모형 기준선 설정 경험과 연결"
+      },
+      {
+        "q": "Random Forest 말고 XGBoost/LightGBM을 써 봤나요? 모형 해석은?",
+        "strategy": "정직하게 RF 경험 + 부스팅 모델 학습(미니 프로젝트) 언급, SHAP으로 금융권 설명가능성 요구에 대응하는 방법 설명"
+      },
+      {
+        "q": "고객사가 분석 결과를 받아들이지 않으면?",
+        "strategy": "스냅컴퍼니 AM 경험 — 고객사 지표로 근거 제시, 작은 A/B 테스트로 검증 후 확대한 사례"
+      }
+    ],
+    "legitimacy": {
+      "assessment": "High Confidence",
+      "notes": "2005년 설립(구 한국스코어링), 매출 약 76억 원·직원 약 69명으로 확인되는 실재 회사이고 공고 업무가 회사의 CSS·CRM 컨설팅 사업과 일치해요. 다만 회사가 최근 RPA·AI 자동화 쪽으로 사업을 넓히고 있어, 입사 후 실제로 금융 분석·CSS 프로젝트에 배치되는지 면접에서 확인하세요."
+    },
+    "questions_to_ask": [
+      "입사 후 첫 6개월 동안 어떤 프로젝트(CSS 개발 / 금융 CRM / ML 분석)에 투입되나요?",
+      "프로젝트는 주로 어떤 금융권(은행·카드·캐피탈·저축은행)이고, 고객사 상주 비중은 어느 정도인가요?",
+      "분석 환경은 SAS 중심인가요, Python 중심인가요?",
+      "CSS 경험이 없는 분석가를 위한 교육·멘토링 방식이 있나요?",
+      "2년 10개월 고객 데이터 분석 경력도 '3년 이상' 요건으로 검토 가능한가요? (지원 전 문의 가능)"
+    ],
+    "sources": [
+      {
+        "label": "사람인 – KSCNC 금융 데이터 분석·AI 모델링 컨설턴트 공고",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856884"
+      },
+      {
+        "label": "KS C&C 회사소개",
+        "url": "https://www.kscnc.co.kr/comp/companyIntro.ks"
+      },
+      {
+        "label": "KS C&C 연혁",
+        "url": "https://www.kscnc.co.kr/comp/companyHistory.ks?lang=en"
+      },
+      {
+        "label": "인크루트 – 케이에스씨앤씨 기업정보(매출·사원수, 나이스디엔비 기준)",
+        "url": "https://www.incruit.com/company/2121364/"
+      },
+      {
+        "label": "잡코리아 – KSC&C 기업정보",
+        "url": "https://m.jobkorea.co.kr/company/45585649"
+      },
+      {
+        "label": "이투데이 – KB캐피탈 머신러닝 신용평가시스템(한국스코어링 참여)",
+        "url": "https://www.etoday.co.kr/news/view/1368649"
+      },
+      {
+        "label": "잡플래닛 – 케이에스씨앤씨 연봉",
+        "url": "https://www.jobplanet.co.kr/companies/3451/salaries/%EC%BC%80%EC%9D%B4%EC%97%90%EC%8A%A4%EC%94%A8%EC%95%A4%EC%94%A8"
+      }
+    ]
   }
 }
