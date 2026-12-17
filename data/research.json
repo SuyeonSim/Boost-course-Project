@@ -296,5 +296,49 @@
         "url": "https://www.jobplanet.co.kr/companies/3451/salaries/%EC%BC%80%EC%9D%B4%EC%97%90%EC%8A%A4%EC%94%A8%EC%95%A4%EC%94%A8"
       }
     ]
+  },
+  "55482765": {
+    "checked": "2026-12-17",
+    "facts": [
+      "2017년 설립, 외국인 대상 해외송금·결제 핀테크, 2026년 3월 코스닥 상장",
+      "2026년 10월 월 외환거래액 4,600억 원(연 환산 5.5조), 월 활성 회원 64만 명",
+      "3분기 매출 180억 원, 영업손실 10억 원으로 축소, 4분기 흑자전환 전망(리서치알음)",
+      "상장 후 주가 하락, 대표 개인 회사 내부거래·공시 관련 제재 절차 보도",
+      "FIU 2027년 고위험 금융사 집중 검사, AML 위반 매출 3% 과징금 도입 추진"
+    ],
+    "sources": [
+      {
+        "label": "사람인 – 한패스 자금세탁방지 올라운더 신입 공고",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55482765"
+      },
+      {
+        "label": "아시아경제 – 한패스 해외송금 1위, 연 환산 거래액 5.5조원(2026-11)",
+        "url": "https://view.asiae.co.kr/article/2026110309322595261"
+      },
+      {
+        "label": "톱데일리 – 한패스 3분기 실적·시장 경쟁",
+        "url": "https://www.topdaily.kr/articles/113155"
+      },
+      {
+        "label": "매일일보 – 리서치알음 4분기 흑자전환 전망",
+        "url": "https://www.m-i.kr/news/articleView.html?idxno=2028125"
+      },
+      {
+        "label": "더팩트 – 외국인 금융 플랫폼 한패스 코스닥 출사표",
+        "url": "https://news.tf.co.kr/read/economy/2301578.htm"
+      },
+      {
+        "label": "MTN – 한패스 IPO 분석",
+        "url": "https://news.mtn.co.kr/news-detail/2026031213270281626"
+      },
+      {
+        "label": "아주경제 – FIU 2027년 자금세탁 고위험 금융사 집중 검사",
+        "url": "https://www.ajunews.com/view/20261215093921093"
+      },
+      {
+        "label": "아시아경제 – AML 중대 위반 시 매출 3% 과징금 추진",
+        "url": "https://view.asiae.co.kr/article/2026121610001350820"
+      }
+    ]
   }
 }
