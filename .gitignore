@@ -1,0 +1,16 @@
+# 데이터: 캐글 규칙상 재배포 불가 + 용량 큼
+projects/fraud-detection/data/*
+!projects/fraud-detection/data/README.md
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# 모델·중간 산출물
+*.pkl
+*.joblib
+*.parquet
+submissions/
