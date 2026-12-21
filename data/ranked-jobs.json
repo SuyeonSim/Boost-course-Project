@@ -1619,5 +1619,27 @@
     "career_level": "1-2년",
     "deadline": "2027-01-31",
     "collected": "2026-12-18"
+  },
+  {
+    "company": "(주)아이샵케어 (토스플레이스 자회사)",
+    "title": "[토스플레이스 자회사/iShopCARE] Data Analyst (데이터분석가) — Growth Division Data팀",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55709745",
+    "score": 87.5,
+    "grade": "A",
+    "reason": "핀테크(토스 계열) 결제 단말기 회사 Data팀. 업무가 '리드→단말기 설치 퍼널 분석', '가설 수립·실험 설계·성과 측정', '핵심 KPI 설계·증감 원인 분석' 중심이라 리포트 작성형이 아닌 분석 직무이고, CRM에서 하던 퍼널·코호트 분석과 거의 그대로 겹침. 필수는 SQL(1차 인터뷰에 15분 SQL 테스트). 요구 경력 '데이터 분석 또는 유관 경험 3년 이상'에 약 2년 11개월이라 살짝 모자람. 원문: ninehire 채용 페이지(같은 공고가 사람인에도 게시)",
+    "missing_keywords": "Snowflake, Airflow·dbt 데이터 마트, Tableau, 오프라인 결제·VAN·카드사 청약 프로세스 이해",
+    "keyword_coverage": null,
+    "jd_source": "외부검색",
+    "breakdown": {
+      "직무적합도": 5,
+      "기술스택": 4,
+      "경력연차": 3,
+      "근무조건": 5,
+      "성장성": 4
+    },
+    "career_text": "경력 3~5년 (유관 경험 3년 이상)",
+    "career_level": "3년+",
+    "deadline": "2026-12-31",
+    "collected": "2026-12-21"
   }
 ]

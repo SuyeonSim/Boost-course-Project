@@ -388,5 +388,41 @@
         "url": "https://www.haijob.co.kr/posting/2227"
       }
     ]
+  },
+  "55709745": {
+    "checked": "2026-12-21",
+    "facts": [
+      "토스플레이스(비바리퍼블리카 계열) 자회사, 지분 약 96.43%",
+      "매출 2023년 37억 → 2024년 82억 → 2025년 194억 원",
+      "2026년 8월 30억 원 유상증자, 토스플레이스가 21억 원 채무보증",
+      "13만 개 이상 매장, 인원 50→100→150명 확대 중",
+      "Data팀: Snowflake·SQL, 1차 인터뷰에 15분 SQL 테스트"
+    ],
+    "sources": [
+      {
+        "label": "아이샵케어 채용 페이지 – Data Analyst",
+        "url": "https://ishopcare.ninehire.site/job_posting/vM91YuEr"
+      },
+      {
+        "label": "사람인 – 아이샵케어 Data Analyst",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55709745"
+      },
+      {
+        "label": "다음(MTN) – 토스플레이스 매출 2배…단말기 선투자로 외형 확장",
+        "url": "https://v.daum.net/v/20260330103016664"
+      },
+      {
+        "label": "IB토마토 – 토스플레이스, 가맹점 늘리다 자금 부담",
+        "url": "https://www.ibtomato.com/ExternalView.aspx?type=1&no=19759"
+      },
+      {
+        "label": "잡코리아 – 아이샵케어 기업정보",
+        "url": "https://www.jobkorea.co.kr/recruit/co_read/c/kcl4223"
+      },
+      {
+        "label": "THE VC – 아이샵케어",
+        "url": "https://thevc.kr/ishopcare"
+      }
+    ]
   }
 }
