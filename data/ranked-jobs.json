@@ -1708,5 +1708,27 @@
     "deadline": "2026-12-30",
     "collected": "2026-12-22",
     "flag": "경계선"
+  },
+  {
+    "company": "콘센트릭스서비스코리아(유)",
+    "title": "데이터 분석 · AI 컨설턴트 (AX 프로젝트 매니저)",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55482812",
+    "score": 70.0,
+    "grade": "B",
+    "reason": "같은 회사의 5년 이상 '데이터 분석가'(55391885)보다 연차 문턱이 낮은 3~8년 포지션. '가설 검증을 위한 분석·실험 설계', 'Python·SQL 추출·가공·분석', '생성형 AI 업무 자동화'가 맞고, 면접에서 AI 활용 사례 설명 시간이 있어 Claude Code 활용 경험이 강점. 다만 고객사 과제를 맡는 컨설팅·PM 자리라 'AX PoC·일정·산출물 관리', '정기·수시 분석 보고서 작성 및 고객사 보고' 비중이 있고 GEO·SEO 실무를 요구해 순수 분석 직무보다는 넓음. 금융 리스크 방향과는 거리가 있음",
+    "missing_keywords": "GEO·SEO 실무, AI PoC·AX 프로젝트 리딩, LLM Agent 설계(MCP 연동), 글로벌 브랜드 마케팅 프로젝트",
+    "keyword_coverage": null,
+    "jd_source": "본문",
+    "breakdown": {
+      "직무적합도": 3,
+      "기술스택": 4,
+      "경력연차": 4,
+      "근무조건": 4,
+      "성장성": 3
+    },
+    "career_text": "경력 3~8년",
+    "career_level": "3년+",
+    "deadline": "2026-12-31",
+    "collected": "2026-12-22"
   }
 ]
