@@ -228,7 +228,7 @@ a.ln:hover{text-decoration:underline}
   const LS = "job-dashboard";
   const $ = (id) => document.getElementById(id);
   const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const idOf = (j) => { const u = String(j.url), m = u.match(/rec_idx=(\d+)/); if (m) return m[1]; const g = u.match(/greetinghr\.com\/(?:[a-z]{2}\/)?o\/(\d+)/); return g ? "g" + g[1] : u; };
+  const idOf = (j) => { const u = String(j.url), m = u.match(/rec_idx=(\d+)/); if (m) return m[1]; const g = u.match(/greetinghr\.com\/(?:[a-z]{2}\/)?o\/(\d+)/); if (g) return "g" + g[1]; const k = u.match(/jobkorea\.co\.kr\/Recruit\/GI_Read\/(\d+)/i); return k ? "jk" + k[1] : u; };
   const newer = (a, b) => String(b.collected || "").localeCompare(String(a.collected || "")) || Number(idOf(b).replace(/\D/g, "")) - Number(idOf(a).replace(/\D/g, ""));
   const safeUrl = (u) => (/^https:\/\//.test(u) ? u : "#");
   const ls = {

@@ -34,12 +34,14 @@ export type StatusMap = Record<string, Status>;
 /** Deleted postings: id -> date deleted, or false once restored. */
 export type HiddenMap = Record<string, string | false>;
 
-/** Saramin rec_idx is the job id; postings from a company's Greeting careers page get "g" + their opening id. */
+/** Saramin rec_idx is the job id; Greeting careers postings get "g" + their opening id, JobKorea postings "jk" + their GI_Read number. */
 export function jobId(job: Job): string {
   const m = job.url.match(/rec_idx=(\d+)/);
   if (m) return m[1];
   const g = job.url.match(/greetinghr\.com\/(?:[a-z]{2}\/)?o\/(\d+)/);
-  return g ? `g${g[1]}` : job.url;
+  if (g) return `g${g[1]}`;
+  const k = job.url.match(/jobkorea\.co\.kr\/Recruit\/GI_Read\/(\d+)/i);
+  return k ? `jk${k[1]}` : job.url;
 }
 
 /** Newest first: by collection date, then by posting id (Saramin rec_idx grows with posting time). */

@@ -424,5 +424,53 @@
         "url": "https://thevc.kr/ishopcare"
       }
     ]
+  },
+  "jk50451306": {
+    "checked": "2026-12-23",
+    "facts": [
+      "보람상조개발 2025년 별도 매출 1,221억 원·영업이익 45억 원",
+      "그룹 선수금 1조 6,817억 원, 업계 3위(2020년 1위)",
+      "본업 상조 부문 2년 연속 영업 적자",
+      "CRM 고객 DB 관리 소홀로 개인정보 유출 과징금 약 5.4억 원",
+      "같은 CRM 데이터분석 직무를 2026년 6월에도 채용"
+    ],
+    "sources": [
+      {
+        "label": "잡코리아 – [보람그룹] CRM 데이터분석(DA) 채용",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50451306?Oem_Code=C1&sc=7&positionId=0SCPYRYV9WVYX"
+      },
+      {
+        "label": "잡코리아 – 같은 직무 이전 공고(2026년 6월)",
+        "url": "https://m.jobkorea.co.kr/Recruit/GI_Read/49346658"
+      },
+      {
+        "label": "내외경제TV – 상조 1위 보람그룹의 뼈아픈 추락",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4025004"
+      },
+      {
+        "label": "뉴스(네이트) – 뒤바뀌는 상조업계 순위…'전환서비스'가 결정",
+        "url": "https://news.nate.com/view/20260205n02355"
+      },
+      {
+        "label": "뉴스(네이트) – 2030 외면에 오너리스크까지…사면초가 보람그룹",
+        "url": "https://m.news.nate.com/view/20260913n08983"
+      },
+      {
+        "label": "토요경제 – 보람그룹, 컨벤션 흑자·바이오…상조 밖 이익",
+        "url": "http://sateconomy.co.kr/news/view/1065582227712580"
+      },
+      {
+        "label": "디지털데일리 – 보람그룹 상무 인터뷰 (CRM·AI 토탈 라이프)",
+        "url": "https://www.ddaily.co.kr/page/view/2026091723441133993"
+      },
+      {
+        "label": "데일리안 – 개인정보 2만7000여 건 유출, 보람상조 과징금",
+        "url": "https://www.dailian.co.kr/news/view/1644245/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-2%EB%A7%8C7000%EC%97%AC%EA%B1%B4-%EC%9C%A0%EC%B6%9C%EB%B3%B4%EB%9E%8C%EC%83%81%EC%A1%B0-2026"
+      },
+      {
+        "label": "잡코리아 – 보람상조개발 기업정보",
+        "url": "https://www.jobkorea.co.kr/recruit/co_read/c/wedday"
+      }
+    ]
   }
 }
