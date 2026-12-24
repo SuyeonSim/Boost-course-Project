@@ -472,5 +472,44 @@
         "url": "https://www.jobkorea.co.kr/recruit/co_read/c/wedday"
       }
     ]
+  },
+  "55921324": {
+    "checked": "2026-12-24",
+    "facts": [
+      "2025년 순이익 968억 원(전년 457억 원 대비 +112%), 2년 연속 흑자",
+      "고객 1,423만 명, 여신 15.35조·수신 30.07조 원, 연체율 1.11%, BIS 16.24%",
+      "분석가는 제품 스쿼드에 배치, 대출 퍼널 튜토리얼 실험으로 실행률 29%→33%",
+      "전형: 서류→직무 인터뷰→문화적합성 인터뷰→레퍼런스 체크→처우 협의, 탈락 후 6개월 재지원 제한"
+    ],
+    "sources": [
+      {
+        "label": "사람인 – 토스뱅크 Data Analyst (7년 미만)",
+        "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55921324"
+      },
+      {
+        "label": "토스 채용 – Data Analyst (7년 미만) (이 환경에서는 접속 불가)",
+        "url": "https://toss.im/career/job-detail?gh_jid=4103438003"
+      },
+      {
+        "label": "토스 커리어 – 토스뱅크 데이터 분석가 인터뷰 2 (개인대출 퍼널 실험)",
+        "url": "https://toss.im/career/article/tossbank-data-analyst-interview2"
+      },
+      {
+        "label": "토스 커리어 – 토스뱅크 데이터 분석가 인터뷰",
+        "url": "https://toss.im/career/article/tossbank-data-analyst-interview"
+      },
+      {
+        "label": "헤럴드경제 – 토스뱅크, 지난해 순익 968억 2년 연속 흑자",
+        "url": "https://www.heraldk.com/article/2026033118280142130"
+      },
+      {
+        "label": "잡코리아 – 토스 기업 분석(전형·인터뷰 방식)",
+        "url": "https://m.jobkorea.co.kr/company/16154461/Analysis/View?News_No=18465"
+      },
+      {
+        "label": "토스 NEXT 2024 채용 안내(재지원 6개월 규정)",
+        "url": "https://toss.im/career/next-developer-2024"
+      }
+    ]
   }
 }
