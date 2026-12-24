@@ -1776,5 +1776,49 @@
     "career_level": "3년+",
     "deadline": "2027-01-18",
     "collected": "2026-12-24"
+  },
+  {
+    "company": "토스뱅크(주)",
+    "title": "Data Analyst (7년 미만)",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55921324",
+    "score": 95.0,
+    "grade": "A",
+    "reason": "인터넷은행 정규직 데이터 분석가, 신입/경력(7년 미만). 업무가 \"비즈니스 이면의 '진짜 문제'를 정의하고 가설을 수립\", \"인과추론, A/B 테스트 등으로 가설을 검증\", \"데이터 마트 설계 및 정합성 검증\", \"AI·LLM으로 반복 업무 효율화\"라 리포트형이 아닌 분석 직무이고 금융 도메인. 필수는 복잡한 비즈니스 로직을 SQL로 구조화, Python/R 분석과 통계적 실험 해석. [알아둘 점] 접수 12/24~12/27 23:59로 4일뿐(마감 임박), 토스 채용 홈페이지로 지원, 제출 서류 이력서·자기소개서. 같은 직무의 최근 재게시 여부는 사람인 수집분에서 확인 못 함",
+    "missing_keywords": "인과추론(DID·성향점수 등), 데이터 마트 설계, 금융(여신·수신) 데이터 도메인",
+    "keyword_coverage": null,
+    "jd_source": "본문",
+    "breakdown": {
+      "직무적합도": 5,
+      "기술스택": 4,
+      "경력연차": 5,
+      "근무조건": 5,
+      "성장성": 5
+    },
+    "career_text": "신입/경력 (7년 미만)",
+    "career_level": "신입",
+    "deadline": "2026-12-27",
+    "collected": "2026-12-24"
+  },
+  {
+    "company": "(주)이마트",
+    "title": "Data Scientist 경력사원",
+    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55917601",
+    "score": 77.5,
+    "grade": "B",
+    "reason": "대기업 정규직 DS. '온·오프라인 고객 데이터를 활용한 상품 추천 알고리즘', '구매 과정 문제를 분류·예측으로 해결하는 ML 모델', '점포·온라인 구매 및 앱 행동 데이터 분석'이라 모델링 중심이고, BigQuery(GCP) 환경이 BigQuery 경험과 맞음. 필수 요건에 'DS·AI Engineer·Data Analyst 또는 유사 직무 3년 이상', 'Preprocessing·Feature Engineering', 'LLM 이해와 RAG·MCP 활용 경험'이 있어 LLM 실무가 약점. LLM 기반 B2B·사내 AI 프로덕트 개발도 업무에 포함",
+    "missing_keywords": "추천 알고리즘, RAG·MCP 활용 경험, LLM API 프로덕트, Feature Engineering 심화",
+    "keyword_coverage": null,
+    "jd_source": "본문",
+    "breakdown": {
+      "직무적합도": 4,
+      "기술스택": 3,
+      "경력연차": 4,
+      "근무조건": 5,
+      "성장성": 4
+    },
+    "career_text": "경력 3년 이상 (유사 직무 포함)",
+    "career_level": "3년+",
+    "deadline": "2027-01-03",
+    "collected": "2026-12-24"
   }
 ]
