@@ -185,6 +185,7 @@ a.ln:hover{text-decoration:underline}
     <div class="seg" id="careers" role="group" aria-label="요구 연차 필터"></div>
     <div class="seg" id="grades" role="group" aria-label="등급 필터"></div>
     <select id="sort" aria-label="정렬">
+      <option value="deadline">마감 임박순</option>
       <option value="score">점수순</option>
       <option value="company">회사순</option>
       <option value="latest">최신순</option>
@@ -246,8 +247,15 @@ a.ln:hover{text-decoration:underline}
   const research = DATA.research || {};
   const jdText = DATA.jd || {};
   const deepBtn = (id) => `<button class="deep${reports[id] ? " has" : ""}" data-deep="${esc(id)}">${reports[id] ? "보고서 보기" : "심층조사"}</button>`;
-  const ui = { q: "", sort: "score", view: "table", grades: [...GRADES], career: "all", tab: "explore", ...ls.get("ui", {}) };
+  const ui = { q: "", sort: "deadline", view: "table", grades: [...GRADES], career: "all", tab: "explore", ...ls.get("ui", {}) };
+  if (!ui.dueSort) { ui.sort = "deadline"; ui.dueSort = 1; }
   const applied = (j) => (statuses[idOf(j)] || "미지원") !== "미지원";
+  // 마감 임박순: 날짜 있는 공고(오늘 이후) → 상시·채용시 → 마감 지난 공고
+  const dueKey = (j) => {
+    const d = j.deadline || "";
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) return "1";
+    return d < TODAY ? "2" + d : "0" + d;
+  };
   const closed = (j) => /^\d{4}-\d{2}-\d{2}$/.test(j.deadline || "") && j.deadline < TODAY;
   const metaLine = (j) => {
     const bits = [];
@@ -333,6 +341,7 @@ a.ln:hover{text-decoration:underline}
       .sort((a, b) =>
         ui.sort === "company" ? strip(a.company).localeCompare(strip(b.company), "ko")
         : ui.sort === "latest" ? newer(a, b)
+        : ui.sort === "deadline" ? dueKey(a).localeCompare(dueKey(b)) || b.score - a.score
         : b.score - a.score);
   }
 
