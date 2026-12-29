@@ -1,0 +1,6 @@
+[쿠팡/계약직] Data Analyst (잡코리아 50329673, 요약) — Data Analytics & Science 팀
+담당업무: 카테고리·고객·이니셔티브 성장 기회 발굴과 임팩트 정량화 / Root Cause Analysis / 모호한 이슈를 구조화된 분석·액션 플랜으로 / A/B 테스트·실험 결과 분석 / 고객·퍼널 단위 분석 / Incrementality·Uplift·Attribution·Baseline Effect·iROAS 해석 / 성장·마케팅 효과 측정 체계 / 분석 자산·AI Knowledge Repository / Self-service 분석 환경
+자격요건: 계약직 1년 6개월 / 정량 분야 학사 이상 / BI·데이터 분석·Product·Growth Analytics 등 경력 4년 이상 / 우수한 SQL / 실험 설계·성과 측정 방법론의 깊은 이해 / 스토리텔링
+우대: 커머스·마켓플레이스·리테일, Customer Journey·Attribution·Funnel Analytics, LLM 생산성 도구, Python·R 자동화
+조건: 계약직 18개월(수습 12주), 상시채용, 근무지 광진구 아차산로 420 (회사 위치 표기는 송파구로 불일치)
+전형: 서류 > 면접 > 최종합격
