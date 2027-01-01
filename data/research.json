@@ -626,5 +626,69 @@
         "url": "https://www.ddaily.co.kr/page/view/2023082807043590482"
       }
     ]
+  },
+  "jk50331052": {
+    "checked": "2027-01-01",
+    "facts": [
+      "2024년 매출 1조 3,783억·영업이익 9,824억(창사 최대), 2025년 매출 1조 727억(−22%)·영업이익 7,347억(−25%), 영업이익률 68.5%",
+      "중국 매출 약 30% 감소, 던파 모바일 중국 라이브 운영권 텐센트 이관",
+      "카잔 부진으로 개발진 재배치, 신작 오버킬 텐센트 퍼블리싱 계약",
+      "2025년 6월 게임업계 첫 전면 파업, 9월 준법투쟁 전환(성과급·PS 쟁점)",
+      "전형: 서류→과제→면접/레퍼런스→처우협의, 제주 본사 한정, 주거 지원은 처우협의 때 안내"
+    ],
+    "sources": [
+      {
+        "label": "잡코리아 – 네오플 [전략분석실] 데이터분석가(50331052)",
+        "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50331052"
+      },
+      {
+        "label": "인벤 – 네오플 2025년 매출 1조 727억, 전년 대비 22% 감소",
+        "url": "https://www.inven.co.kr/webzine/news/?news=315310&site=df"
+      },
+      {
+        "label": "다음(뉴스) – 네오플 2025년 매출, 던파모바일 중국 흥행 반영",
+        "url": "https://v.daum.net/v/20260413143545119"
+      },
+      {
+        "label": "뉴데일리 – 던파 작년 중국 매출 30% 감소",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2026/04/13/2026041300109.html"
+      },
+      {
+        "label": "MTN – 네오플 2024년 매출 1조 3,783억 창사 최대",
+        "url": "https://news.mtn.co.kr/news-detail/2025041017155816449"
+      },
+      {
+        "label": "EBN – '카잔' 흥행 부진, 개발진 재배치",
+        "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1704834"
+      },
+      {
+        "label": "한국신용신문 – 던파 신작 '오버킬' 텐센트 중국 퍼블리싱 계약",
+        "url": "https://www.creditnews.kr/news/articleView.html?idxno=32494"
+      },
+      {
+        "label": "CEO스코어데일리 – 네오플 노조 전면 파업(업계 첫 사례)",
+        "url": "https://www.ceoscoredaily.com/page/view/2025062615085738510"
+      },
+      {
+        "label": "CEO스코어데일리 – 전면파업 종료, 준법투쟁 전환",
+        "url": "https://ceoscoredaily.com/page/view/2025090814142442952"
+      },
+      {
+        "label": "디지털데일리 – 전면파업 중에도 절반은 출근, 네오플 파업의 이면",
+        "url": "https://www.ddaily.co.kr/page/view/2025081109353744390"
+      },
+      {
+        "label": "디스이즈게임 – 네오플 노사 단체교섭 결렬",
+        "url": "https://m.thisisgame.com/webzine/news/nboard/4/?n=211151"
+      },
+      {
+        "label": "인디스워크 – 같은 공고 전문(주거 지원 안내 포함)",
+        "url": "https://inthiswork.com/archives/388204"
+      },
+      {
+        "label": "잡코리아 굿잡 – 네오플에서 던파 유저 데이터를 분석한 경험 인터뷰",
+        "url": "https://www.jobkorea.co.kr/GoodJob/Tip/View?News_No=22652"
+      }
+    ]
   }
 }
