@@ -64,6 +64,8 @@ tbody tr:hover{background:var(--panel)}
 .co{font-weight:600}
 .ti{color:var(--muted);margin-top:2px}
 .mu{color:var(--muted);font-size:14px}
+.rp{margin:0;padding-left:16px}.rp li{margin:0 0 4px;line-height:1.45}.rp li.w{color:var(--ink,inherit)}
+.rn{margin-top:6px;font-size:12.5px}.rn b{display:block;font-weight:600;margin-bottom:2px}.rn ul{margin:0;padding-left:16px}.rn li{margin:0 0 2px}
 .tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:28px 0 0}
 .tabs button{height:40px;padding:0 14px;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;background:none;color:var(--muted);cursor:pointer;font-weight:500}
 .tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--acc);font-weight:600}
@@ -270,7 +272,7 @@ a.ln:hover{text-decoration:underline}
   say(DATA.updated ? `데이터 기준 ${DATA.updated}` : "");
 
   // Lead line: the finding, derived from the data.
-  const top = live().sort((a, b) => b.score - a.score)[0];
+  const top = (live().filter((j) => !applied(j)).length ? live().filter((j) => !applied(j)) : live()).sort((a, b) => b.score - a.score)[0];
   if (top) {
     const lead = $("lead");
     lead.textContent = "";
@@ -329,6 +331,35 @@ a.ln:hover{text-decoration:underline}
     ? `<button class="del rs" data-restore="${esc(idOf(j))}">복원</button>`
     : `<button class="del" data-del="${esc(idOf(j))}" aria-label="${esc(j.company)} 공고 삭제">삭제</button>`;
 
+
+  // 매칭 이유를 불릿으로: 문장 단위로 나누고, [알아둘 점]은 항목별로 따로 묶음
+  const splitTop = (s, seps) => {
+    const out = []; let buf = "", depth = 0, q = false;
+    for (let i = 0; i < s.length;) {
+      const c = s[i];
+      if (c === "'") q = !q;
+      else if (c === "(" || c === "“") depth++;
+      else if ((c === ")" || c === "”") && depth) depth--;
+      const hit = !depth && !q && seps.find((sp) => s.startsWith(sp, i));
+      if (hit) { out.push(buf); buf = ""; i += hit.length; continue; }
+      buf += c; i++;
+    }
+    out.push(buf);
+    return out.map((x) => x.trim().replace(/^[.\s]+|[.\s]+$/g, "")).filter(Boolean);
+  };
+  function reasonHtml(j) {
+    const r = String(j.reason || "").replace(/^\[[^\]]*\]\s*/, "");
+    const [main, note = ""] = r.split("[알아둘 점]");
+    const mp = splitTop(main, [". ", ".\n"]);
+    const nts = [];
+    for (const part of splitTop(note, [". "])) {
+      if (/^[^,'(]{1,14}:\s/.test(part)) nts.push(part);
+      else nts.push(...splitTop(part, [", "]));
+    }
+    const li = (x) => /^(다만|하지만|그러나)\s/.test(x)
+      ? `<li class="w">⚠ ${esc(x.replace(/^(다만|하지만|그러나)\s+/, ""))}</li>` : `<li>${esc(x)}</li>`;
+    return `<ul class="rp">${mp.map(li).join("")}</ul>${nts.length ? `<div class="rn"><b>알아둘 점</b><ul>${nts.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}`;
+  }
   function visible() {
     const q = ui.q.trim().toLowerCase();
     const strip = (s) => s.replace(/\(주\)|㈜|\(유\)/g, "").trim();
@@ -354,13 +385,13 @@ a.ln:hover{text-decoration:underline}
     if (ui.view === "table") {
       $("list").innerHTML = `<div class="tw"><table class="stack"><thead><tr><th>등급</th><th>회사 · 직무</th><th style="width:150px">점수</th><th>매칭 이유</th><th>부족 키워드</th><th>상태</th><th style="width:120px"></th></tr></thead><tbody>${list.map((j) => {
         const id = idOf(j);
-        return `<tr><td><span class="g g${esc(j.grade)}">${esc(j.grade)}</span></td><td><div class="co">${esc(j.company)}</div><div class="ti">${esc(j.title)}</div>${metaLine(j)}${flagTag(j)}${srcTag(j)}</td><td>${scoreCell(j)}</td><td class="mu">${esc(j.reason)}</td><td class="mu">${esc(j.missing_keywords)}</td><td>${statusSel(id)}</td><td class="lnk"><div class="acts">${deepBtn(id)}<a class="ln" href="${esc(safeUrl(j.url))}" target="_blank" rel="noreferrer">원본 ↗</a>${delBtn(j)}</div></td></tr>`;
+        return `<tr><td><span class="g g${esc(j.grade)}">${esc(j.grade)}</span></td><td><div class="co">${esc(j.company)}</div><div class="ti">${esc(j.title)}</div>${metaLine(j)}${flagTag(j)}${srcTag(j)}</td><td>${scoreCell(j)}</td><td class="mu">${reasonHtml(j)}</td><td class="mu">${esc(j.missing_keywords)}</td><td>${statusSel(id)}</td><td class="lnk"><div class="acts">${deepBtn(id)}<a class="ln" href="${esc(safeUrl(j.url))}" target="_blank" rel="noreferrer">원본 ↗</a>${delBtn(j)}</div></td></tr>`;
       }).join("")}</tbody></table></div>`;
     } else {
       $("list").innerHTML = `<div class="cards">${list.map((j) => {
         const id = idOf(j);
         const bd = j.breakdown ? `<div class="bd">${Object.entries(j.breakdown).map(([k, v]) => `<span><b>${esc(v)}</b>${esc(k.replace("적합도", "").replace("스택", ""))}</span>`).join("")}</div>` : "";
-        return `<article class="card"><div class="ch"><span class="g g${esc(j.grade)}">${esc(j.grade)}</span><div><div class="co">${esc(j.company)}</div><div class="ti">${esc(j.title)}</div>${metaLine(j)}${flagTag(j)}${srcTag(j)}</div></div>${scoreCell(j)}${bd}<dl><dt>매칭 이유</dt><dd>${esc(j.reason)}</dd><dt>부족 키워드</dt><dd>${esc(j.missing_keywords)}</dd></dl><div class="cf">${statusSel(id)}<div class="acts">${deepBtn(id)}<a class="ln" href="${esc(safeUrl(j.url))}" target="_blank" rel="noreferrer">원본 ↗</a>${delBtn(j)}</div></div></article>`;
+        return `<article class="card"><div class="ch"><span class="g g${esc(j.grade)}">${esc(j.grade)}</span><div><div class="co">${esc(j.company)}</div><div class="ti">${esc(j.title)}</div>${metaLine(j)}${flagTag(j)}${srcTag(j)}</div></div>${scoreCell(j)}${bd}<dl><dt>매칭 이유</dt><dd>${reasonHtml(j)}</dd><dt>부족 키워드</dt><dd>${esc(j.missing_keywords)}</dd></dl><div class="cf">${statusSel(id)}<div class="acts">${deepBtn(id)}<a class="ln" href="${esc(safeUrl(j.url))}" target="_blank" rel="noreferrer">원본 ↗</a>${delBtn(j)}</div></div></article>`;
       }).join("")}</div>`;
     }
   }
